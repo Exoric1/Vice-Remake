@@ -1,0 +1,68 @@
+{
+  "control_positions": {
+    "1T": {
+      "callsign": "BOI_TWR",
+      "frequency": 118100,
+      "radio_name": "Boise Tower"
+    },
+    "1G": {
+      "callsign": "BOI_APP",
+      "frequency": 119600,
+      "radio_name": "Big Sky Approach"
+    },
+    "1F": {
+      "callsign": "BOI_F_APP",
+      "frequency": 126900,
+      "radio_name": "Big Sky Approach"
+    }
+  },
+  "facility_adaptations": {
+    "lists": { "ssa": { "system_altimeter": "KBOI" } },
+    "configurations": {
+      "STD": {
+        "inbound_assignments": {
+          "KOURT4": "1G",
+          "KYAAN4": "1G",
+          "SADYL4": "1G",
+          "SPUUD4": "1G",
+          "BEWTE4": "1G",
+          "BEWTE4.COLLR": "1G"
+        },
+        "departure_assignments": {
+          "KBOI": "1G"
+        },
+        "default_consolidation": {
+          "1G": ["1F"]
+        }
+      }
+    },
+    "center": "KBOI",
+    "scratchpads": {},
+    "video_map_file": "videomaps/ZLC-stars.mappack",
+    "areas": {
+      "1": {
+        "video_maps": [
+          "BOI_001S - RWY 10 EAST FLOW",
+          "BOI_002S - RWY 28 WEST FLOW",
+          "BOI_005S - MOUNTAIN HOME SHELF",
+          "BOI_006S - ZLC SECTORS AND MILITARY DATA",
+          "STARS-BOI_MVA__MVA",
+          "STARS-BOI_EOVM__EOVM",
+          "STARS-BOI_VFR__VFR Video Map ",
+          "BOI_003S - BOI TOWER AIRSPACE RWY 10",
+          "BOI_004S - BOI TOWER AIRSPACE RWY 28"
+        ]
+      }
+    }
+  },
+  "handoff_ids": [
+    {
+      "id": "MUO",
+      "prefix": "1"
+    },
+    {
+      "id": "ZLC",
+      "prefix": "C"
+    }
+  ]
+}

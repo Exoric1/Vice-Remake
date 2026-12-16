@@ -1,0 +1,113 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release tag to build (for example v2026.12.16)'
+        required: true
+        default: 'v2026.12.16'
+
+permissions:
+  contents: write
+
+jobs:
+  release-macos:
+    name: Build macOS installer and publish release
+    runs-on: macos-latest
+    env:
+      MACOSX_DEPLOYMENT_TARGET: '13.4'
+      CGO_CFLAGS: '-mmacosx-version-min=13.4'
+      CGO_LDFLAGS: '-mmacosx-version-min=13.4'
+      REMAKE_TAG: ${{ inputs.version || github.ref_name }}
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v6
+        with:
+          submodules: true
+          fetch-depth: 0
+
+      - name: Setup Go
+        uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          cache-dependency-path: go.sum
+
+      - name: Install macOS dependencies
+        run: brew install sdl2 pkg-config glfw jq
+
+      - name: Stamp release version
+        run: |
+          perl -pi -e 's/^var RemakeVersion = .*/var RemakeVersion = "$ENV{REMAKE_TAG}"/' cmd/vice/update.go
+          VERSION="${REMAKE_TAG#v}"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString ${VERSION}" osx/Info.plist
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${VERSION}" osx/Info.plist
+          grep -n '^var RemakeVersion' cmd/vice/update.go
+
+      - name: Generate embedded resources manifest
+        run: |
+          go run ./cmd/bundleresources -no-upload
+          mkdir -p util
+          cp manifest.json util/manifest.json
+
+      - name: Run updater tests
+        run: go test ./cmd/vice -run 'TestRemake|TestSelectRemake|TestFetchRemake|TestExtractMacUpdate|TestWriteMacUpdate' -count=1
+
+      - name: Build universal macOS binaries
+        run: ./build.sh --release --universal
+
+      - name: Create and ad-hoc sign apps
+        run: ./osx/make-apps.sh
+
+      - name: Create macOS installer assets
+        run: |
+          codesign --verify --deep --strict Vice.app
+          zip -qry Vice-Remake-macOS.zip Vice.app
+          rm -rf dmg-staging
+          mkdir dmg-staging
+          cp -R Vice.app dmg-staging/Vice.app
+          ln -s /Applications dmg-staging/Applications
+          hdiutil create -volname "Vice Remake" -srcfolder dmg-staging -ov -format UDZO Vice-Remake-macOS.dmg
+          ls -lh Vice-Remake-macOS.zip Vice-Remake-macOS.dmg
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.REMAKE_TAG }}
+          name: Vice Remake ${{ env.REMAKE_TAG }}
+          generate_release_notes: false
+          body: |
+            ## Vice Remake ${{ env.REMAKE_TAG }}
+
+            ### macOS installer
+            - `Vice-Remake-macOS.dmg` — drag `Vice.app` into Applications.
+            - `Vice-Remake-macOS.zip` — zip of `Vice.app` (also used by the built-in auto-updater).
+
+            This build is **ad-hoc signed** because no Apple Developer ID is available. macOS Gatekeeper will show a warning the first time it is opened.
+
+            **First-launch warning bypass (macOS only):**
+            1. Open **Finder → Applications**, right-click **Vice.app**, choose **Open**, then click **Open** again.
+            2. If macOS still blocks it, run in Terminal:
+               ```sh
+               xattr -dr com.apple.quarantine /Applications/Vice.app
+               ```
+            3. Open Vice.app again.
+
+            The installed Mac app checks this release feed on startup and offers **Install update and restart** when a newer release is published. Warnings are never shown in the app UI.
+
+            ### Windows
+            The locally built `vice.exe` is attached to this release for Windows. Replace your local `vice.exe` with it; it runs the updated version directly.
+          files: |
+            Vice-Remake-macOS.zip
+            Vice-Remake-macOS.dmg
+
+      - name: Upload installer artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: Vice-Remake-macOS
+          path: |
+            Vice-Remake-macOS.zip
+            Vice-Remake-macOS.dmg

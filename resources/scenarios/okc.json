@@ -1,0 +1,1368 @@
+{
+  "tracon": "OKC",
+  "airports": {
+    "KOKC": {
+      "approaches": {
+        "I7L": {
+          "cifp_id": "I17L"
+        },
+        "I7R": {
+          "cifp_id": "I17R"
+        },
+        "I5L": {
+          "cifp_id": "I35L"
+        },
+        "I5R": {
+          "cifp_id": "I35R"
+        },
+        "R13": {
+          "cifp_id": "R13"
+        },
+        "R31": {
+          "cifp_id": "R31"
+        },
+        "Y7L": {
+          "cifp_id": "RY17L"
+        },
+        "Y7R": {
+          "cifp_id": "RY17R"
+        },
+        "Y5L": {
+          "cifp_id": "RY35L"
+        },
+        "Y5R": {
+          "cifp_id": "RY35R"
+        },
+        "Z5L": {
+          "cifp_id": "RZ35L"
+        },
+        "Z5R": {
+          "cifp_id": "RZ35R"
+        },
+        "Z7L": {
+          "cifp_id": "RZ17L"
+        },
+        "Z7R": {
+          "cifp_id": "RZ17R"
+        }
+      },
+      "departure_routes": {
+        "17L": {
+          "PHARA,FUNNL": {
+            "cleared_altitude": 5000,
+            "sid": "FUNNL3"
+          },
+          "WICKS,KRMSN": {
+            "cleared_altitude": 5000,
+            "sid": "KRMSN4"
+          },
+          "OLFRD,MOOSE,MUDDE": {
+            "cleared_altitude": 5000,
+            "sid": "MUDDE3"
+          },
+          "YOUSE,GRUVN,OLGUY": {
+            "cleared_altitude": 5000,
+            "sid": "OLGUY3"
+          },
+          "HOLLE,RDHWK": {
+            "cleared_altitude": 5000,
+            "sid": "RDHWK3"
+          },
+          "KAYOS,SSYKO": {
+            "cleared_altitude": 5000,
+            "sid": "SSYKO3"
+          },
+          "ZEEWE,BFFFY,STPHN": {
+            "cleared_altitude": 5000,
+            "sid": "STPHN3"
+          },
+          "ATOKA,TEBRD": {
+            "cleared_altitude": 5000,
+            "sid": "TEBRD3"
+          },
+          "FLECH,GGOLD,THRPE": {
+            "cleared_altitude": 5000,
+            "sid": "THRPE3"
+          },
+          "COORT,DRLER,GTYER,TRUPR": {
+            "cleared_altitude": 5000,
+            "sid": "TRUPR3"
+          },
+          "BELMN,HNGER,LARKO,WENDY": {
+            "cleared_altitude": 5000,
+            "sid": "WENDY3"
+          }
+        },
+        "17R": {
+          "PHARA,FUNNL": {
+            "cleared_altitude": 5000,
+            "sid": "FUNNL3"
+          },
+          "WICKS,KRMSN": {
+            "cleared_altitude": 5000,
+            "sid": "KRMSN4"
+          },
+          "OLFRD,MOOSE,MUDDE": {
+            "cleared_altitude": 5000,
+            "sid": "MUDDE3"
+          },
+          "YOUSE,GRUVN,OLGUY": {
+            "cleared_altitude": 5000,
+            "sid": "OLGUY3"
+          },
+          "HOLLE,RDHWK": {
+            "cleared_altitude": 5000,
+            "sid": "RDHWK3"
+          },
+          "KAYOS,SSYKO": {
+            "cleared_altitude": 5000,
+            "sid": "SSYKO3"
+          },
+          "ZEEWE,BFFFY,STPHN": {
+            "cleared_altitude": 5000,
+            "sid": "STPHN3"
+          },
+          "ATOKA,TEBRD": {
+            "cleared_altitude": 5000,
+            "sid": "TEBRD3"
+          },
+          "FLECH,GGOLD,THRPE": {
+            "cleared_altitude": 5000,
+            "sid": "THRPE3"
+          },
+          "COORT,DRLER,GTYER,TRUPR": {
+            "cleared_altitude": 5000,
+            "sid": "TRUPR3"
+          },
+          "BELMN,HNGER,LARKO,WENDY": {
+            "cleared_altitude": 5000,
+            "sid": "WENDY3"
+          }
+        },
+        "35L": {
+          "PHARA,FUNNL": {
+            "cleared_altitude": 5000,
+            "sid": "FUNNL3"
+          },
+          "WICKS,KRMSN": {
+            "cleared_altitude": 5000,
+            "sid": "KRMSN4"
+          },
+          "OLFRD,MOOSE,MUDDE": {
+            "cleared_altitude": 5000,
+            "sid": "MUDDE3"
+          },
+          "YOUSE,GRUVN,OLGUY": {
+            "cleared_altitude": 5000,
+            "sid": "OLGUY3"
+          },
+          "HOLLE,RDHWK": {
+            "cleared_altitude": 5000,
+            "sid": "RDHWK3"
+          },
+          "KAYOS,SSYKO": {
+            "cleared_altitude": 5000,
+            "sid": "SSYKO3"
+          },
+          "ZEEWE,BFFFY,STPHN": {
+            "cleared_altitude": 5000,
+            "sid": "STPHN3"
+          },
+          "ATOKA,TEBRD": {
+            "cleared_altitude": 5000,
+            "sid": "TEBRD3"
+          },
+          "FLECH,GGOLD,THRPE": {
+            "cleared_altitude": 5000,
+            "sid": "THRPE3"
+          },
+          "COORT,DRLER,GTYER,TRUPR": {
+            "cleared_altitude": 5000,
+            "sid": "TRUPR3"
+          },
+          "BELMN,HNGER,LARKO,WENDY": {
+            "cleared_altitude": 5000,
+            "sid": "WENDY3"
+          }
+        },
+        "35R": {
+          "PHARA,FUNNL": {
+            "cleared_altitude": 5000,
+            "sid": "FUNNL3"
+          },
+          "WICKS,KRMSN": {
+            "cleared_altitude": 5000,
+            "sid": "KRMSN4"
+          },
+          "OLFRD,MOOSE,MUDDE": {
+            "cleared_altitude": 5000,
+            "sid": "MUDDE3"
+          },
+          "YOUSE,GRUVN,OLGUY": {
+            "cleared_altitude": 5000,
+            "sid": "OLGUY3"
+          },
+          "HOLLE,RDHWK": {
+            "cleared_altitude": 5000,
+            "sid": "RDHWK3"
+          },
+          "KAYOS,SSYKO": {
+            "cleared_altitude": 5000,
+            "sid": "SSYKO3"
+          },
+          "ZEEWE,BFFFY,STPHN": {
+            "cleared_altitude": 5000,
+            "sid": "STPHN3"
+          },
+          "ATOKA,TEBRD": {
+            "cleared_altitude": 5000,
+            "sid": "TEBRD3"
+          },
+          "FLECH,GGOLD,THRPE": {
+            "cleared_altitude": 5000,
+            "sid": "THRPE3"
+          },
+          "COORT,DRLER,GTYER,TRUPR": {
+            "cleared_altitude": 5000,
+            "sid": "TRUPR3"
+          },
+          "BELMN,HNGER,LARKO,WENDY": {
+            "cleared_altitude": 5000,
+            "sid": "WENDY3"
+          }
+        }
+      },
+      "departures": [
+        {
+          "exit": "DRLER",
+          "destination": "KMDW",
+          "altitude": 39000,
+          "waypoints": "TRUPR3 DRLER MAGOO ENDEE8",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 15000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MOOSE",
+          "destination": "KAUS",
+          "altitude": 35000,
+          "waypoints": "MUDDE3 MOOSE BROBB WINDU SEWZY6",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "ZEEWE",
+          "destination": "KDEN",
+          "altitude": 36000,
+          "waypoints": "STPHN3 ZEEWE ROLLS HALEN NIIXX4",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "TRUPR",
+          "destination": "KORD",
+          "altitude": 29000,
+          "waypoints": "TRUPR3 TRUPR TUL EOS WELTS TRTLL6",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "ZEEWE",
+          "destination": "KSEA",
+          "altitude": 34000,
+          "waypoints": "STPHN3 ZEEWE ROLLS TOTOE KD54W BQZ KU84M PDT CHINS5",
+          "airlines": [
+            {
+              "icao": "ASA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "YOUSE",
+          "destination": "KAMA",
+          "altitude": 30000,
+          "waypoints": "OLGUY3 YOUSE PNH",
+          "airlines": [
+            {
+              "icao": "SKW",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 15000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "TRUPR",
+          "destination": "KORD",
+          "altitude": 29000,
+          "waypoints": "TRUPR3 TRUPR TUL EOS WELTS TRTLL6",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 23000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "short"
+            }
+          ]
+        },
+        {
+          "exit": "MOOSE",
+          "destination": "KAUS",
+          "altitude": 35000,
+          "waypoints": "MUDDE3 MOOSE BROBB WINDU SEWZY6",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "ZEEWE",
+          "destination": "KDEN",
+          "altitude": 36000,
+          "waypoints": "STPHN3 ZEEWE ROLLS HALEN NIIXX4",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "PHARA",
+          "destination": "KBNA",
+          "altitude": 39000,
+          "waypoints": "FUNNL3 PHARA KM33G LOPPY CHSNE3",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "PHARA",
+          "destination": "KCLT",
+          "altitude": 33000,
+          "waypoints": "FUNNL3 PHARA ARG BNA TAZZA FILPZ7",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "short"
+            }
+          ]
+        },
+        {
+          "exit": "MOOSE",
+          "destination": "KSAT",
+          "altitude": 35000,
+          "waypoints": "MUDDE3 MOOSE WINDU QERVO3",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "ZEEWE",
+          "destination": "KDEN",
+          "altitude": 34000,
+          "waypoints": "STPHN3 ZEEWE KK36A HALEN NIIXX4",
+          "airlines": [
+            {
+              "icao": "FFT",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "DRLER",
+          "destination": "KDCA",
+          "altitude": 39000,
+          "waypoints": "TRUPR3 DRLER FAM J78 HVQ TRUPS6",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "YOUSE",
+          "destination": "KLAS",
+          "altitude": 40000,
+          "waypoints": "OLGUY3 YOUSE PNH GUP HAHAA RKSTR4",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 21000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "ZEEWE",
+          "destination": "KDEN",
+          "altitude": 32000,
+          "waypoints": "STPHN3 ZEEWE KK36A HALEN NIIXX4",
+          "airlines": [
+            {
+              "icao": "SKW",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "HOLLE",
+          "destination": "KMCO",
+          "altitude": 37000,
+          "waypoints": "RDHWK3 HOLLE MEEOW MERDN DEFUN GRNCH5",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "TRUPR",
+          "destination": "KORD",
+          "altitude": 37000,
+          "waypoints": "TRUPR3 TRUPR TUL EOS WELTS TRTLL6",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 21000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "short"
+            }
+          ]
+        },
+        {
+          "exit": "OLFRD",
+          "destination": "KHOU",
+          "altitude": 35000,
+          "waypoints": "MUDDE3 OLFRD CVE ELLVR NNEAL KIDDZ5",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 21000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "YOUSE",
+          "destination": "KPHX",
+          "altitude": 36000,
+          "waypoints": "OLGUY3 YOUSE PNH ZUN EAGUL6",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "PHARA",
+          "destination": "KATL",
+          "altitude": 37000,
+          "waypoints": "FUNNL3 PHARA FSM MEMFS HUTCC KNSAW RUSSA GLAVN2",
+          "airlines": [
+            {
+              "icao": "DAL",
+              "fleet": "b73x"
+            }
+          ]
+        },
+        {
+          "exit": "YOUSE",
+          "destination": "KLAS",
+          "altitude": 36000,
+          "waypoints": "OLGUY3 YOUSE PNH GUP HAHAA RKSTR4",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "HOLLE",
+          "destination": "KMIA",
+          "altitude": 33000,
+          "waypoints": "RDHWK3 HOLLE PONYY JODOX WINAP MEI MVC DEFUN BAGGS Y290 THMPR MARCI FROGZ5",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "PHARA",
+          "destination": "KCLT",
+          "altitude": 35000,
+          "waypoints": "FUNNL3 PHARA ARG BNA TAZZA FILPZ7",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "ZEEWE",
+          "destination": "KDEN",
+          "altitude": 36000,
+          "waypoints": "STPHN3 ZEEWE ROLLS HALEN NIIXX4",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "DRLER",
+          "destination": "KMDW",
+          "altitude": 37000,
+          "waypoints": "TRUPR3 DRLER MAGOO ENDEE8",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 23000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "a321"
+            }
+          ]
+        },
+        {
+          "exit": "DRLER",
+          "destination": "KSTL",
+          "altitude": 37000,
+          "waypoints": "TRUPR3 DRLER SGF KAYLA3",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "GTYER",
+          "destination": "KORD",
+          "altitude": 37000,
+          "waypoints": "TRUPR3 GTYER WELTS TRTLL6",
+          "airlines": [
+            {
+              "icao": "SKW",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 23000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "OLFRD",
+          "destination": "KHOU",
+          "altitude": 39000,
+          "waypoints": "MUDDE3 OLFRD CVE ELLVR NNEAL KIDDZ5",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "YOUSE",
+          "destination": "KPHX",
+          "altitude": 40000,
+          "waypoints": "OLGUY3 YOUSE PNH ZUN EAGUL6",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "PHARA",
+          "destination": "KMEM",
+          "altitude": 31000,
+          "waypoints": "FUNNL3 PHARA LIT HOBRK4",
+          "airlines": [
+            {
+              "icao": "FDX",
+              "fleet": "eddf25R"
+            }
+          ]
+        },
+        {
+          "exit": "DRLER",
+          "destination": "KSDF",
+          "altitude": 35000,
+          "waypoints": "TRUPR3 DRLER RZC FAM J112 PLESS ALENN DAMEN5",
+          "airlines": [
+            {
+              "icao": "UPS",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 23000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "SKW",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 21000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 15000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MOOSE",
+          "destination": "KAUS",
+          "altitude": 35000,
+          "waypoints": "MUDDE3 MOOSE BROBB WINDU SEWZY6",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "YOUSE",
+          "destination": "KPHX",
+          "altitude": 34000,
+          "waypoints": "OLGUY3 YOUSE PNH ZUN EAGUL6",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "ZEEWE",
+          "destination": "KDEN",
+          "altitude": 36000,
+          "waypoints": "STPHN3 ZEEWE ROLLS HALEN NIIXX4",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "PHARA",
+          "destination": "KCLT",
+          "altitude": 33000,
+          "waypoints": "FUNNL3 PHARA ARG BNA TAZZA FILPZ7",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 21000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "PHARA",
+          "destination": "KBNA",
+          "altitude": 39000,
+          "waypoints": "FUNNL3 PHARA KM33G LOPPY CHSNE3",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "short"
+            }
+          ]
+        },
+        {
+          "exit": "HOLLE",
+          "destination": "KMCO",
+          "altitude": 37000,
+          "waypoints": "RDHWK3 HOLLE MEEOW MERDN DEFUN GRNCH5",
+          "airlines": [
+            {
+              "icao": "SWA",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "ZEEWE",
+          "destination": "KDEN",
+          "altitude": 32000,
+          "waypoints": "STPHN3 ZEEWE KK36A HALEN NIIXX4",
+          "airlines": [
+            {
+              "icao": "SKW",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "MUDDE",
+          "destination": "KDFW",
+          "altitude": 21000,
+          "waypoints": "MUDDE3 MUDDE RBUKL VKTRY2",
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "default"
+            }
+          ]
+        },
+        {
+          "exit": "TRUPR",
+          "destination": "KORD",
+          "altitude": 37000,
+          "waypoints": "TRUPR3 TRUPR TUL EOS WELTS TRTLL6",
+          "airlines": [
+            {
+              "icao": "ENY",
+              "fleet": "default"
+            }
+          ]
+        }
+      ],
+      "exit_categories": {
+        "PHARA": "East",
+        "FUNNL": "East",
+        "WICKS": "East",
+        "KRMSN": "East",
+        "OLFRD": "East",
+        "MOOSE": "East",
+        "MUDDE": "East",
+        "YOUSE": "West",
+        "GRUVN": "West",
+        "OLGUY": "West",
+        "HOLLE": "East",
+        "RDHWK": "East",
+        "KAYOS": "West",
+        "SSYKO": "West",
+        "ZEEWE": "West",
+        "BFFFY": "West",
+        "STPHN": "West",
+        "ATOKA": "East",
+        "TEBRD": "East",
+        "FLECH": "West",
+        "GGOLD": "West",
+        "THRPE": "West",
+        "COORT": "East",
+        "DRLER": "East",
+        "GTYER": "East",
+        "TRUPR": "East",
+        "BELMN": "West",
+        "HNGER": "West",
+        "LARKO": "West",
+        "WENDY": "West"
+      },
+      "tower_list": 1
+    }
+  },
+  "inbound_flows": {
+    "CAMET3": {
+      "arrivals": [
+        {
+          "waypoints": "SCUFF/dvs/ho CAMET/a10000-15000/s250 DAWKS",
+          "runway_waypoints": {
+            "KOKC": {
+              "13": "DAWKS WABUT/a4000/s210",
+              "17L": "DAWKS FLAPP/a5000/s210",
+              "17R": "DAWKS FLAPP/a5000/s210",
+              "35L": "DAWKS TERNE/a8000+ ADWOW/a7000+/s220 QWAKE/a6000/s210 NICOM/flyover/t176",
+              "35R": "DAWKS TERNE/a8000+ ADWOW/a7000+/s220 QWAKE/a6000/s210 NICOM/flyover/t176"
+            }
+          },
+          "star": "CAMET3",
+          "initial_controller": "C35",
+          "initial_altitude": 12000,
+          "initial_speed": 250,
+          "expect_approach": null,
+          "airlines": {
+            "KOKC": [
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SKW",
+                "airport": "KSLC"
+              },
+              {
+                "icao": "SKW",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "FFT",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "N",
+                "fleet": "fastGA",
+                "airport": "KAPA"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSEA"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "GHOST3": {
+      "arrivals": [
+        {
+          "waypoints": "BROMA/dvs/ho GHOST/a10000-15000/s250 CCASH",
+          "runway_waypoints": {
+            "KOKC": {
+              "17L": "CCASH DIGHT/a8000+ WALLS/a7000+ WWILL/a6000/s210 ADWOW/flyover/t356",
+              "17R": "CCASH DIGHT/a8000+ WALLS/a7000+ WWILL/a6000/s210 ADWOW/flyover/t356",
+              "35L": "CCASH ODOUR/a6000+ LEVEE/a4000/s210",
+              "35R": "CCASH ODOUR/a6000+ LEVEE/a4000/s210"
+            }
+          },
+          "star": "GHOST3",
+          "initial_controller": "C35",
+          "initial_altitude": 14000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airlines": {
+            "KOKC": [
+              {
+                "icao": "UPS",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "N",
+                "fleet": "fastGA",
+                "airport": "KTDW"
+              },
+              {
+                "icao": "SKW",
+                "airport": "KLAX"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPHX"
+              },
+              {
+                "icao": "AAY",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "SKW",
+                "airport": "KPHX"
+              },
+              {
+                "icao": "BBQ",
+                "airport": "KIWA"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "MURAH3": {
+      "arrivals": [
+        {
+          "waypoints": "FEDRL/dvs/ho MURAH/a11000-17000/s280 JASKA/a9000+/s250",
+          "runway_waypoints": {
+            "KOKC": {
+              "17L": "JASKA/a9000+/s250 BECTA/a6000+ GOLFS/a4000/s210",
+              "17R": "JASKA/a9000+/s250 BECTA/a6000+ ROHAA/a4000/s210",
+              "35L": "JASKA/a9000+/s250 BOSHY/a9000+ HEDIK/a8000+ MOVIE/a7000+/s220 IMAGE/a6000/s210 HALTO/flyover/t176",
+              "35R": "JASKA/a9000+/s250 BOSHY/a9000+ HEDIK/a8000+ MOVIE/a7000+/s220 IMAGE/a6000/s210 HALTO/flyover/t176"
+            }
+          },
+          "star": "MURAH3",
+          "initial_controller": "K62",
+          "initial_altitude": 14000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airlines": {
+            "KOKC": [
+              {
+                "icao": "FDX",
+                "airport": "KTUL"
+              },
+              {
+                "icao": "UPS",
+                "airport": "KTUL"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KCLT"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KBNA"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KMDW"
+              },
+              {
+                "icao": "SKW",
+                "airport": "KORD"
+              },
+              {
+                "icao": "RPA",
+                "airport": "KLGA"
+              },
+              {
+                "icao": "EDV",
+                "airport": "KMSP"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "TSDEL3": {
+      "arrivals": [
+        {
+          "waypoints": "FIGET/dvs/ho TSDEL/a10000-15000/s250 WAYMN",
+          "runway_waypoints": {
+            "KOKC": {
+              "17L": "WAYMN BAISS/a8000+ DIGSE/a7000+/s220 PALMR/a6000/s210 ISAKE/flyover/t356",
+              "17R": "WAYMN BAISS/a8000+ DIGSE/a7000+/s220 PALMR/a6000/s210 ISAKE/flyover/t356",
+              "35L": "WAYMN YUKKY/a9000- NUTRE/a4000/s210",
+              "35R": "WAYMN YUKKY/a9000- CROPE/a4000/s210"
+            }
+          },
+          "star": "TSDEL3",
+          "initial_controller": "C53",
+          "initial_altitude": 15000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airlines": {
+            "KOKC": [
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KDFW"
+              },
+              {
+                "icao": "ENY",
+                "airport": "KMIA"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KHOU"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KDFW"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAH"
+              },
+              {
+                "icao": "EJA",
+                "airport": "KDAL"
+              },
+              {
+                "icao": "UCA",
+                "airport": "KIAH"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KDAL"
+              },
+              {
+                "icao": "ASH",
+                "airport": "KIAH"
+              },
+              {
+                "icao": "AAY",
+                "airport": "KJKA"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "YUCKS3": {
+      "arrivals": [
+        {
+          "star": "YUCKS3",
+          "spawn": "FOYER",
+          "waypoint_actions": { "FOYER": "ho/dvs", "ADWOW": "t356" },
+          "initial_controller": "C35",
+          "initial_altitude": 15000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airlines": {
+            "KOKC": [
+              {
+                "icao": "N",
+                "fleet": "fastGA",
+                "airport": "KMAF"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "RIFFL3": {
+      "arrivals": [
+        {
+          "star": "RIFFL3",
+          "initial_controller": "C38",
+          "initial_altitude": 14000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "waypoints": "DIMPL/a11000-17000/s280/ho RIFFL/a10000-15000/s250 FAKEY AACES/a6000/t269",
+          "airlines": {
+            "KOKC": [
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KATL"
+              },
+              {
+                "icao": "FDX",
+                "airport": "KMEM"
+              },
+              {
+                "icao": "UPS",
+                "airport": "KSDF"
+              },
+              {
+                "icao": "AAY",
+                "airport": "KSFB"
+              },
+              {
+                "icao": "AAY",
+                "airport": "KVPS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KMCO"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "DFW-SWO": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "arrival_airport": "KSWO",
+              "departure_airport": "KDFW",
+              "icao": "SKW",
+              "types": ["CRJ7"]
+            }
+          ],
+          "initial_altitude": 20000,
+          "initial_controller": "C53",
+          "assigned_altitude": 16000,
+          "initial_speed": 270,
+          "description": "SWO arrival",
+          "waypoints": "N034.40.33.361,W097.07.33.378/ho KRMSN KSWO/delete"
+        }
+      ]
+    },
+    "ENDOKC38": {
+      "arrivals": [
+        {
+          "flight_strip_route": "ALCEM..IRW",
+          "initial_controller": "21W",
+          "initial_altitude": 13000,
+          "initial_speed": 300,
+          "expect_approach": null,
+          "airports": ["KOKC"],
+          "waypoints": "BOZCO/ho ALCEM IRW",
+          "airlines": {
+            "KOKC": [
+              {
+                "icao": "SHOOT",
+                "airport": "KEND"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "default_scenario": "KOKC South",
+  "name": "KOKC",
+  "scenarios": {
+    "KOKC South": {
+      "arrival_runways": [
+        {
+          "airport": "KOKC",
+          "runway": "17L"
+        },
+        {
+          "airport": "KOKC",
+          "runway": "17R"
+        }
+      ],
+      "inbound_rates": {
+        "CAMET3": {
+          "KOKC": 5
+        },
+        "GHOST3": {
+          "KOKC": 5
+        },
+        "MURAH3": {
+          "KOKC": 7
+        },
+        "TSDEL3": {
+          "KOKC": 7
+        },
+        "YUCKS3": {
+          "KOKC": 1
+        },
+        "RIFFL3": {
+          "KOKC": 5
+        },
+        "ENDOKC38": {
+          "KOKC": 2
+        },
+        "DFW-SWO": {
+          "overflights": 1
+        }
+      },
+      "configuration": "KO1",
+      "default_maps": ["OKC012S SOUTH FLOW"],
+      "departure_runways": [
+        {
+          "airport": "KOKC",
+          "rate": 15,
+          "runway": "17R",
+          "category": "West"
+        },
+        {
+          "airport": "KOKC",
+          "rate": 15,
+          "runway": "17L",
+          "category": "East"
+        }
+      ],
+      "wind": {
+        "direction": "140-200"
+      }
+    },
+    "KOKC North": {
+      "arrival_runways": [
+        {
+          "airport": "KOKC",
+          "runway": "35L"
+        },
+        {
+          "airport": "KOKC",
+          "runway": "35R"
+        }
+      ],
+      "inbound_rates": {
+        "CAMET3": {
+          "KOKC": 5
+        },
+        "GHOST3": {
+          "KOKC": 5
+        },
+        "MURAH3": {
+          "KOKC": 7
+        },
+        "TSDEL3": {
+          "KOKC": 7
+        },
+        "YUCKS3": {
+          "KOKC": 1
+        },
+        "RIFFL3": {
+          "KOKC": 5
+        },
+        "ENDOKC38": {
+          "KOKC": 2
+        },
+        "DFW-SWO": {
+          "overflights": 1
+        }
+      },
+      "configuration": "KOK",
+      "default_maps": ["OKC013S NORTH FLOW"],
+      "departure_runways": [
+        {
+          "airport": "KOKC",
+          "rate": 15,
+          "runway": "35L",
+          "category": "West"
+        },
+        {
+          "airport": "KOKC",
+          "rate": 15,
+          "runway": "35R",
+          "category": "East"
+        }
+      ],
+      "wind": {
+        "direction": "320-20"
+      }
+    }
+  }
+}

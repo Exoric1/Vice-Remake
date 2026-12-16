@@ -1,0 +1,271 @@
+{
+  "control_positions": {
+    "1Z": {
+      "callsign": "OKC_TWR",
+      "frequency": 119350,
+      "radio_name": "Rogers Tower"
+    },
+    "1W": {
+      "callsign": "OKC_W_APP",
+      "frequency": 124600,
+      "radio_name": "Oke City Approach"
+    },
+    "1F": {
+      "callsign": "OKC_F_APP",
+      "frequency": 133600,
+      "radio_name": "Oke City Approach"
+    },
+    "1E": {
+      "callsign": "OKC_E_APP",
+      "frequency": 124200,
+      "radio_name": "Oke City Approach"
+    },
+    "1D": {
+      "callsign": "OKC_D_APP",
+      "frequency": 120450,
+      "radio_name": "Oke City Approach"
+    },
+    "1S": {
+      "callsign": "OKC_S_APP",
+      "frequency": 126650,
+      "radio_name": "Oke City Approach"
+    }
+  },
+  "facility_adaptations": {
+    "lists": { "ssa": { "system_altimeter": "KOKC" } },
+    "configurations": {
+      "KOK": {
+        "inbound_assignments": {
+          "CAMET3": "1W",
+          "GHOST3": "1S",
+          "MURAH3": "1E",
+          "TSDEL3": "1D",
+          "YUCKS3": "1S",
+          "RIFFL3": "1D",
+          "ENDOKC38": "1W",
+          "DFW-SWO": "1D"
+        },
+        "departure_assignments": {
+          "KOKC/SSYKO3": "1E",
+          "KOKC/WENDY3": "1E",
+          "KOKC/TRUPR3": "1E",
+          "KOKC/FUNNL3": "1E",
+          "KOKC/RDHWK3": "1E",
+          "KOKC/TEBRD3": "1E",
+          "KOKC/KRMSN4": "1E",
+          "KOKC/STPHN3": "1W",
+          "KOKC/OLGUY3": "1W",
+          "KOKC/THRPE3": "1W",
+          "KOKC/MUDDE3": "1W"
+        },
+        "default_consolidation": {
+          "1E": ["1D"],
+          "1W": ["1E", "1F", "1S"]
+        }
+      },
+      "KO1": {
+        "inbound_assignments": {
+          "CAMET3": "1W",
+          "GHOST3": "1S",
+          "MURAH3": "1E",
+          "TSDEL3": "1D",
+          "YUCKS3": "1S",
+          "RIFFL3": "1D",
+          "ENDOKC38": "1W",
+          "DFW-SWO": "1D"
+        },
+        "departure_assignments": {
+          "KOKC/SSYKO3": "1S",
+          "KOKC/WENDY3": "1S",
+          "KOKC/TRUPR3": "1D",
+          "KOKC/FUNNL3": "1D",
+          "KOKC/RDHWK3": "1D",
+          "KOKC/TEBRD3": "1D",
+          "KOKC/KRMSN4": "1D",
+          "KOKC/STPHN3": "1S",
+          "KOKC/OLGUY3": "1S",
+          "KOKC/THRPE3": "1S",
+          "KOKC/MUDDE3": "1S"
+        },
+        "default_consolidation": {
+          "1E": ["1D"],
+          "1W": ["1E", "1F", "1S"]
+        }
+      }
+    },
+    "center": "KOKC",
+    "filters": {
+      "inhibit_ca": [
+        {
+          "id": "OKCNOCA",
+          "description": "OKC CONFLICT SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 5000,
+          "vertices": [
+            "N035.36.52.893,W097.38.44.569",
+            "N035.36.59.458,W097.32.38.065",
+            "N035.13.02.597,W097.33.13.716",
+            "N035.13.33.331,W097.38.58.934"
+          ]
+        }
+      ]
+    },
+    "datablocks": {
+      "allow_long_scratchpad": true,
+      "scratchpad1": {
+        "display_exit_gate": true
+      }
+    },
+    "significant_points": {
+      "ATOKA": { "abbreviation": "B" },
+      "BELMN": { "abbreviation": "P" },
+      "BFFFY": { "abbreviation": "S" },
+      "COORT": { "abbreviation": "T" },
+      "DRLER": { "abbreviation": "T" },
+      "FLECH": { "abbreviation": "G" },
+      "FUNNL": { "abbreviation": "F" },
+      "GGOLD": { "abbreviation": "G" },
+      "GRUVN": { "abbreviation": "Y" },
+      "GTYER": { "abbreviation": "T" },
+      "HNGER": { "abbreviation": "P" },
+      "HOLLE": { "abbreviation": "H" },
+      "KAYOS": { "abbreviation": "V" },
+      "KRMSN": { "abbreviation": "K" },
+      "LARKO": { "abbreviation": "P" },
+      "MOOSE": { "abbreviation": "M" },
+      "MUDDE": { "abbreviation": "M" },
+      "OLFRD": { "abbreviation": "M" },
+      "OLGUY": { "abbreviation": "Y" },
+      "PHARA": { "abbreviation": "F" },
+      "RDHWK": { "abbreviation": "H" },
+      "SSYKO": { "abbreviation": "V" },
+      "STPHN": { "abbreviation": "S" },
+      "TEBRD": { "abbreviation": "B" },
+      "THRPE": { "abbreviation": "G" },
+      "TRUPR": { "abbreviation": "T" },
+      "WENDY": { "abbreviation": "P" },
+      "WICKS": { "abbreviation": "K" },
+      "YOUSE": { "abbreviation": "Y" },
+      "ZEEWE": { "abbreviation": "S" }
+    },
+    "video_map_file": "videomaps/ZFW-stars.mappack",
+    "airspace_awareness": [
+      {
+        "fixes": ["MUDDE", "KRMSN"],
+        "altitude_range": [0, 999999],
+        "receiving_controller": "C53"
+      },
+      {
+        "fixes": ["FUNNL", "RDHWK", "TEBRD"],
+        "altitude_range": [0, 999999],
+        "receiving_controller": "C38"
+      },
+      {
+        "fixes": ["STPHN", "OLGUY", "THRPE"],
+        "altitude_range": [0, 999999],
+        "receiving_controller": "C35"
+      },
+      {
+        "fixes": ["WENDY", "TRUPR"],
+        "altitude_range": [0, 999999],
+        "receiving_controller": "K62"
+      }
+    ],
+    "coordination_fixes": {
+      "CAMET": [
+        {
+          "type": "route",
+          "to": "OKC",
+          "from": "ZFW"
+        }
+      ],
+      "GHOST": [
+        {
+          "type": "route",
+          "to": "OKC",
+          "from": "ZFW"
+        }
+      ],
+      "MURAH": [
+        {
+          "type": "route",
+          "to": "OKC",
+          "from": "ZFW"
+        }
+      ],
+      "TSDEL": [
+        {
+          "type": "route",
+          "to": "OKC",
+          "from": "ZFW"
+        }
+      ],
+      "YUCKS": [
+        {
+          "type": "route",
+          "to": "OKC",
+          "from": "ZFW"
+        }
+      ],
+      "RIFFL": [
+        {
+          "type": "route",
+          "to": "OKC",
+          "from": "ZFW"
+        }
+      ]
+    },
+    "areas": {
+      "1": {
+        "video_maps": [
+          "OKC010S ZFW ATCO",
+          "OKC011S LOW SECTORS",
+          "OKC012S SOUTH FLOW",
+          "OKC013S NORTH FLOW",
+          "OKC014S VFR",
+          "OKC015S 3NM MVA",
+          "OKC016S END SOUTH FLOW",
+          "OKC017S END NORTH FLOW",
+          "OKC018S TIK_LOC",
+          "OKC021S FINAL APPROACH FIXES",
+          "OKC025S 5NM MVA",
+          "OKC110S OUN ILS",
+          "OKC130S RWY 17L GPS",
+          "OKC134S VOR_13",
+          "OKC151S STADIUMS",
+          "OKC137S RNAV (RNP) Z RWY 17L",
+          "OKC138S RNAV (RNP) Z RWY 17R",
+          "OKC140S RNAV (RNP) Z RWY 35R",
+          "OKC139S RNAV (RNP) Z RWY 35L",
+          "OKC141S OUN_SFC",
+          "OKC143S APCH_GT",
+          "OKC145S OKC_S",
+          "OKC144S OKC_N",
+          "OKC147S STARS_S",
+          "OKC146S STARS_N",
+          "OKC152S ODO",
+          "OKC MTRs"
+        ]
+      }
+    }
+  },
+  "handoff_ids": [
+    {
+      "id": "END",
+      "prefix": "2"
+    },
+    {
+      "id": "FSI",
+      "prefix": "1"
+    },
+    {
+      "id": "ZFW",
+      "prefix": "C"
+    },
+    {
+      "id": "ZKC",
+      "prefix": "K"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+- Scenario updates: I90 (Ethan Hawes), S56 (Elliott B)
+- Added support for IFR to uncontrolled airports (release requests, void times, etc.)
+- Bug fix: skip flights with malformed callsigns with historical traffic
+- Added the `RWY` command to assign an arrival's runway (which may set a STAR transition)
+- Flight model
+  - Fixed bugs with "direct (fix), descend/climb via..."
+  - Fixed bug where the wrong route could be chosen with STARs that serve multiple airports
+- STARS
+  - Fixed a few alignment bugs with datablock fields
+  - Fixed rendering of target extent symbols in SINGLE radar mode
+  - Entered flight plan is kept in preview area when creation fails (e.g., DUP NEW ID)
+  - Allow editing flight plans of tracks owned by another facility that will be handed off
+  - Allow editing flight plans of handoffs to external facilities after the handoff
+  - Slewing an interfacility track before handoff now takes control of it
+  - ATPA no longer draws monitor cones for filtered aircraft
+- ERAM
+  - Fixed multiple bugs in drawing QU routes (Christopher Murphy)
+- Facility engineering
+  - Added "expect_runway" for arrivals
+  - ATPA scratchpads starting with "+" now match scratchpad 2

@@ -1,0 +1,72 @@
+{
+  "time": "2026-11-24T00:22:40.314319016Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "57BRP7SXDOUAROJWVUIBR77V7T",
+  "transcript": "american six seventeen ah tango departure radar contact climb maintain one two thousand say altitude",
+  "retry_transcript": "American Six Seventeen Tampa Departure radar contact climb maintain one two thousand say altitude",
+  "whisper_duration_ms": 356.445,
+  "audio_duration_ms": 5192,
+  "processor": "GPU: NVIDIA GeForce RTX 3070 (8232MB)",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0",
+  "callsign": "SWA617",
+  "command": "C120 SA",
+  "stt_aircraft": {
+    "Southwest six 17": {
+      "Callsign": "SWA617",
+      "AircraftType": "B738",
+      "Fixes": {
+        "Frogs": "FROGZ",
+        "Murdo": "MURDO",
+        "Pairs": "PAIRS",
+        "Sabe": "SABEE",
+        "Tampa": "KTPA",
+        "gandy": "GANDY"
+      },
+      "SID": "GANDY8",
+      "Route": [
+        "GANDY",
+        "PAIRS",
+        "MURDO",
+        "SABEE",
+        "FROGZ",
+        "KMIA"
+      ],
+      "RouteWaypoints": [
+        {
+          "Fix": "GANDY",
+          "Location": "N027.46.05.251,W082.34.26.995"
+        },
+        {
+          "Fix": "PAIRS",
+          "Location": "N027.34.09.094,W082.28.47.243"
+        },
+        {
+          "Fix": "MURDO",
+          "Location": "N027.19.07.453,W082.19.45.919"
+        },
+        {
+          "Fix": "SABEE",
+          "Location": "N027.05.16.200,W082.11.29.337"
+        },
+        {
+          "Fix": "FROGZ",
+          "Location": "N025.54.47.438,W081.02.13.209"
+        },
+        {
+          "Fix": "KMIA",
+          "Location": "N025.47.43.298,W080.17.24.415"
+        }
+      ],
+      "Position": "N027.57.17.979,W082.32.53.007",
+      "HeadingLeg": true,
+      "Altitude": 1529,
+      "Heading": 203,
+      "Speed": 177,
+      "State": "departure",
+      "ControllerFrequency": "1G",
+      "TrackingController": "1G"
+    }
+  },
+  "report": "2026-11-24/002240.314-3535"
+}

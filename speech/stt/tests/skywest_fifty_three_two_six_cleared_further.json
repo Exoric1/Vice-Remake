@@ -1,0 +1,38 @@
+{
+  "time": "2026-11-23T23:58:34.196219162Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "LIMUEJLEZPTGWDZA3KHTCUUW3E",
+  "transcript": "skywest fifty three two six cleared further",
+  "retry_transcript": "skywest fifty three two six cleared direct further",
+  "whisper_duration_ms": 207.671,
+  "audio_duration_ms": 2632,
+  "processor": "GPU: NVIDIA GeForce RTX 5080 (15977MB)",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0",
+  "callsign": "SKW5386",
+  "command": "DFETHR",
+  "stt_aircraft": {
+    "SkyWest 53 86": {
+      "Callsign": "SKW5386",
+      "AircraftType": "E75L",
+      "Fixes": {
+        "Boise Air Terminal/Gowen": "KBOI",
+        "Feather": "FETHR"
+      },
+      "Route": [
+        "FETHR",
+        "DBS",
+        "CZI",
+        "KORD"
+      ],
+      "Altitude": 10993,
+      "Heading": 100,
+      "Speed": 348,
+      "AssignedHeading": 100,
+      "State": "departure",
+      "ControllerFrequency": "1G",
+      "TrackingController": "1G"
+    }
+  },
+  "report": "2026-11-23/235834.196-3233"
+}

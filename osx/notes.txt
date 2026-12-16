@@ -1,0 +1,12 @@
+# making the icon: see cmd/vice/icons/macos/BUILD-icns.txt
+
+# dmg, maybe someday
+~/create-dmg/create-dmg --volname "Vice-${VERSION}" \
+           --volicon Vice.app/Contents/Resources/icon.icns \
+           --icon-size 100 \
+           --icon "Vice.app" 10 180 \
+           --app-drop-link 350 180 \
+           --window-size 570 420 \
+           --background dmg-background.png  \
+           Vice.dmg \
+           Vice.app

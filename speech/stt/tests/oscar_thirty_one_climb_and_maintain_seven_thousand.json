@@ -1,0 +1,124 @@
+{
+  "time": "2026-11-27T01:35:40.983244604Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "HT3YLMVL6R3IY45VQFIMFSRG7W",
+  "transcript": "oscar thirty one, climb and maintain seven thousand",
+  "retry_transcript": "alaska thirty one climb and maintain seven thousand",
+  "whisper_duration_ms": 440.906,
+  "audio_duration_ms": 3016,
+  "processor": "GPU: Apple M4 Pro, 14 CPU / 20 GPU cores, 48GB",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0",
+  "callsign": "ASA31",
+  "command": "C70",
+  "stt_aircraft": {
+    "Alaska 31": {
+      "Callsign": "ASA31",
+      "AircraftType": "B739",
+      "Fixes": {
+        "Coate": "COATE",
+        "D Graf": "DGRAF",
+        "J F K": "KJFK",
+        "Kennedy": "KJFK",
+        "Lake": "LAAYK",
+        "Matcaf": "MTCAF",
+        "Yost": "YYOST"
+      },
+      "SID": "JFK5",
+      "Route": [
+        "COATE",
+        "LAAYK",
+        "YYOST",
+        "DGRAF",
+        "MTCAF",
+        "REBBL",
+        "REXXY",
+        "HERBA",
+        "KSEA"
+      ],
+      "Altitude": 931,
+      "Heading": 110,
+      "Speed": 184,
+      "State": "departure",
+      "ControllerFrequency": "2J",
+      "TrackingController": "2J"
+    },
+    "American 16 10 heavy": {
+      "Callsign": "AAL1610",
+      "AircraftType": "B772",
+      "Fixes": {
+        "Door": "DOORE",
+        "J F K": "KJFK",
+        "Kennedy": "KJFK",
+        "Pucky": "PUCKY",
+        "Vader": "VADDR"
+      },
+      "CandidateApproaches": {
+        "ILS Runway 13L": "I3L",
+        "Parkway Visual Runway 13 Left": "PVL",
+        "RNAV Z Runway 13 Left": "R3L",
+        "VOR Runway 13 Left": "V3L",
+        "Visual Runway 13 Left": "VIS13L"
+      },
+      "CandidateVisualApproaches": {
+        "visual approach runway one three left": "13L",
+        "visual one three left": "13L",
+        "visual runway one three left": "13L"
+      },
+      "ApproachFixes": {
+        "I3L": {
+          "Buzz-on": "BUZON",
+          "Caxun": "CAXUN",
+          "Covir": "COVIR",
+          "Kimchi": "KMCHI",
+          "Telex": "TELEX"
+        },
+        "PVL": {
+          "CANARSIE": "CRI"
+        },
+        "R3L": {
+          "Assault": "ASALT",
+          "Canarsie": "CNRSE",
+          "Lisa": "LEISA",
+          "Robje": "ROBJE",
+          "Silgy": "SILJY"
+        },
+        "V3L": {
+          "Assault": "ASALT",
+          "CANARSIE": "CRI",
+          "Demyhl": "DMYHL"
+        },
+        "VIS13L": {
+          "Assault": "ASALT",
+          "Buzz-on": "BUZON",
+          "Canarsie": "CNRSE",
+          "Caxun": "CAXUN",
+          "Lisa": "LEISA",
+          "Robje": "ROBJE",
+          "Silgy": "SILJY",
+          "Telex": "TELEX"
+        }
+      },
+      "STAR": "PUCKY1",
+      "Route": [
+        "DOORE",
+        "PUCKY",
+        "VADDR",
+        "KJFK"
+      ],
+      "Altitude": 19000,
+      "Heading": 226,
+      "Speed": 339,
+      "State": "arrival",
+      "ControllerFrequency": "2E",
+      "TrackingController": "2E",
+      "LAHSORunways": [
+        "4L",
+        "22R",
+        "4R",
+        "22L"
+      ]
+    }
+  },
+  "report": "2026-11-27/013540.983-78"
+}

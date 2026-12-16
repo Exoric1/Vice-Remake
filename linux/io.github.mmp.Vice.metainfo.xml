@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mmp.Vice</id>
+  
+  <name>Vice</name>
+  <summary>Air Traffic Control Simulator</summary>
+  
+  <metadata_license>MIT</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  
+  <description>
+    <p>Vice is an air traffic control simulator, focused on TRACON. It presents a STARS-like interface, but with simulated traffic and other controllers. It also supports multiple users, where each person controls a different position at a facility.</p>
+    <p>Vice supports departure and arrival control scenarios in numerous TRACONs and ATCT/TRACONs, currently: A11, A80, A90, AAC, ABE, ABQ, AGS, ALB, ASE, AUS, AVL, BGR, BHM, BIL, BNA, BOI, BTV, BUF, C90, CHS, CID, CLE, CLT, COS, CPR, D01, D10, D21, DAB, EWR, F11, GSO, GSP, GTF, I90, IND, JAX, L30, M98, MCI, MDT, MIA, MKE, N90, NCT, OKC, P31, P50, P80, PCT, PHL, PIT, PVD, PWM, R90, RDU, S46, S56, SAV, SBA, SBN, SCT, SDF, SGF, SYR, TPA, and Y90. New scenarios are regularly added.</p>
+  </description>
+
+  <developer id="io.github.mmp">
+    <name>Matt Pharr</name>
+  </developer>
+
+  <launchable type="desktop-id">io.github.mmp.Vice.desktop</launchable>
+  <!-- backshop, the facility engineering tool, ships in the same flatpak;
+       it is for developing scenarios rather than for flying them. -->
+  <launchable type="desktop-id">io.github.mmp.Vice.Backshop.desktop</launchable>
+
+  <url type="homepage">https://pharr.org/vice/</url>
+  <url type="vcs-browser">https://github.com/mmp/vice</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://i.imgur.com/ZeqnWqm.png</image>
+      <caption>Boston Approach Consolidated</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://i.imgur.com/r8mlorU.png</image>
+      <caption>New York Center Area C</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://i.imgur.com/XfmZKcs.png</image>
+      <caption>Scenario Selection Menu</caption>
+    </screenshot>
+  </screenshots>
+  
+  <content_rating type="oars-1.0" />
+  
+  <branding>
+    <color type="primary" scheme_preference="light">#b9d6ed</color>
+    <color type="primary" scheme_preference="dark">#004b71</color>
+  </branding>
+
+  <releases>
+    <release version="0.15.5" date="2026-12-08">
+      <url type="details">https://pharr.org/vice/#release-0.15.5</url>
+      <description>
+        <ul>
+          <li>New scenarios: ZOA (Crepe), LEX (Grandpa Rex), ZMA (Owen)</li>
+          <li>Scenario updates: OKC (Alex Rueffer), ORF (Jake), GTF (Austin J), C90 (Mike Fries), NCT B (Ketan K), F11 (Jud Lopez), TPA (Nelson Tieku), MIA (Owen)</li>
+          <li>TTS: improve handling of foreign country registration codes and callsigns (Christopher Murphy)</li>
+          <li>Replaced STT transcription model with more accurate and more efficient alternative</li>
+          <li>Fixed push-to-talk recordings that cut off the last word</li>
+          <li>Updated CIFP to Nov 26 release</li>
+          <li>Flight model: Fixed bug with &quot;resume the STAR&quot; after a direct to one of its fixes</li>
+          <li>Flight model: Fixed inbound aircraft spawning above their filed altitude</li>
+          <li>Flight model: Various improvements to center holding arrivals (can take back unaccepted handoffs, etc.)</li>
+	  <li>Greatly expanded the set of supported speech to text control instructions</li>
+          <li>ERAM: QB assigns new beacon codes and sets equipment suffixes</li>
+          <li>Facility engineering: Scenarios can set an arrival's holding fix with &quot;holding_fix&quot;</li>
+          <li>Facility engineering: &quot;star_feeds&quot; is set automatically when possible based on common transition fixes</li>
+          <li>Facility engineering: Added a /cfiled route action to clear altitude assignments / allow clearing aircraft to their filed altitude</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.4" date="2026-11-28">
+      <url type="details">https://pharr.org/vice/#release-0.15.4</url>
+      <description>
+        <ul>
+          <li>New scenario: ZTL consolidated (Asian Evxn)</li>
+          <li>Scenario updates: BIL (Ryan C), ZAB, NCT, P50 (Ketan K), F11 (Jud Lopez and Michael Knight), D01, C90 (Mike Fries)</li>
+          <li>Major rewrite of speech-to-text processing as well as opt-in transmission recording</li>
+          <li>Push-to-talk can be bound to a side mouse button</li>
+          <li>Center can now be asked to hold arrivals</li>
+          <li>Flight model: CWT separation is enforced when spawning arrivals and overflights</li>
+          <li>Flight model: Improved visual approach intercepts when feeder legs are present</li>
+          <li>Flight model: Aircraft downwinds can be cleared for a visual approach</li>
+          <li>Flight model: Altitude assignments cancel approach clearances</li>
+          <li>Flight model: Added support for &quot;cleared approach&quot; w/o &quot;expect&quot; if the route joins it</li>
+          <li>Flight model: Added support for &quot;At (fix), cleared approach runway (runway)&quot; is understood</li>
+          <li>Flight model: CVA alone clears a visual to the expected runway</li>
+          <li>Flight model: Fixed various bugs with route-selection for real-world traffic</li>
+          <li>STARS: Multi-track selection is supported when DWELL is off</li>
+          <li>ERAM: Pending handoffs blink in the data block again</li>
+          <li>Facility engineering: Arrivals and overflights can give an &quot;assigned_altitude&quot; per &quot;initial_altitude&quot;</li>
+          <li>Facility engineering: Added is &quot;is_star&quot; to arrivals; false allows keeping hand-written route &quot;waypoints&quot; even if they match a STAR</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.3" date="2026-11-03">
+      <url type="details">https://pharr.org/vice/#release-0.15.3</url>
+      <description>
+        <ul>
+          <li>New scenario: ZFW Dallas/Bonham (Seth)</li>
+          <li>Scenario updates: HNL (Mike Fries), CLT (anguse), S56 (Elliott B), P50 (Ketan K), ZLC (Ryan C)</li>
+          <li>Fixed multiple bugs with flight strip ownership</li>
+          <li>Release requests that are not in a STARS coordination list now appear in Messages and atop Launch Control</li>
+          <li>Flight Model / Control: Pilot response delays can be set to &quot;Brief&quot;, &quot;Realistic&quot; (longer), or custom values when creating a sim</li>
+          <li>Flight Model / Control: Improved support for LDA approaches (don't just fly the extended centerline)</li>
+          <li>Flight Model / Control: An aircraft intercepting the approach from a heading can be cleared for the approach at a fix on the approach course</li>
+          <li>Flight Model / Control: Aircraft ignore frequency change instructions if earlier instructions were &quot;unable&quot; or &quot;say again&quot;</li>
+          <li>Flight Model / Control: Fixed a number of bugs related to handling Mach speeds in instructions</li>
+          <li>Flight Model / Control: VFR aircraft routes now avoid special use airspace</li>
+          <li>Flight Model / Control: Improved VFR aircraft terrain avoidance to use more accurate terrain data than MVAs</li>
+          <li>Flight Model / Control: VFR airwork now includes stalls, steep turns, chandelles, S-turns, and other training maneuvers</li>
+          <li>STARS: Default ATPA volumes now follow each final approach course rather than the runway's extended centerline.</li>
+          <li>ERAM: Documentation is much more complete: https://pharr.org/vice/#section-eram</li>
+          <li>ERAM: Virtual TRACON controllers no longer enter altitudes in ERAM data blocks</li>
+          <li>ERAM: Local interim altitudes are kept separately from interim and procedure altitudes; QQ L clears them</li>
+          <li>ERAM: Unpaired LDBs show the beacon code; BCAST FLID switches them to the callsign</li>
+          <li>ERAM: Unpaired Mode C targets at or above the conflict alert floor are drawn with the MCI I-beam</li>
+          <li>ERAM: Point outs are acknowledged one sector at a time in the point out pop-up</li>
+          <li>ERAM: Point outs may be made to other facilities</li>
+          <li>ERAM: Fixed a number of differences between the toolbars and the manual</li>
+          <li>ERAM: Added support for dwell emphasis</li>
+          <li>ERAM: Added the CFR, Conflict Alert, DEPT LIST, FLIGHT EVENT, SAA FILTER, Range, STATUS, and OUTAGE views</li>
+          <li>ERAM: Added the DRAW menu for rectangle, circle, line, and text annotations</li>
+          <li>ERAM: Preference sets are saved, invoked, and deleted from the PREFSET menu rather than the settings window</li>
+          <li>ERAM: Added the horizontal, left, and right support toolbars</li>
+          <li>ERAM: Data block menus open with the cursor on the current value (when appropriate)</li>
+          <li>ERAM: LC shows the change in ground speed needed to cross the fix at the given time</li>
+          <li>ERAM: LD reads out when an aircraft reaches each fix on its route through a given fix; LE reads out the speed change to cross a fix at a given time</li>
+          <li>ERAM: LF with a picked point creates a CRR group there</li>
+          <li>ERAM: QF shows routes in the NAS form, as in KATL./.ROA205050..ROA..HAR..KPIT</li>
+          <li>ERAM: QN and QZ prefixes are accepted on handoffs, data block offsets, and //</li>
+          <li>ERAM: QP &lt;FLID&gt; switches another sector's track between an FDB and an LDB</li>
+          <li>ERAM: QP A acknowledges a single point out, or those from the sectors given, as in QP A 2B 3C AAL123</li>
+          <li>ERAM: QS takes a heading and speed together, as in QS 330/81, and Mach speeds such as M.75</li>
+          <li>ERAM: QZ assigns VFR and VFR-on-top altitudes</li>
+          <li>ERAM: SG creates and edits conflict alert suppression groups, which the GROUP SUP view lists</li>
+          <li>ERAM: WR takes up to three stations</li>
+          <li>ERAM: Suppressing a view closes its menu; a view's pick areas are outlined under the cursor, and picks on them no longer reach the MCA</li>
+          <li>ERAM: Torn-off SAA labels are moved by their bars and picked for deletion like the other tear-offs</li>
+          <li>ERAM: Fixed bug where list entries could be invisible</li>
+          <li>Facility Engineering: Added support for using a user-supplied resources directory to override shipped scenarios/configs/etc.</li>
+          <li>Facility Engineering: Overflights' &quot;assigned_speed&quot; and the &quot;eram&quot; &quot;speed&quot; may be given as a Mach number (&quot;M78&quot;); &quot;eram&quot; &quot;mach&quot; has been removed.</li>
+          <li>Facility Engineering: &quot;atpa_volumes&quot; is now &quot;atpa&quot;; its &quot;runway_threshold&quot;, &quot;heading&quot;, and &quot;id&quot; fields have been removed</li>
+          <li>Facility Engineering: &quot;reduced_separation&quot; in &quot;atpa&quot; replaces &quot;enable_2.5nm&quot; and &quot;2.5nm_distance&quot;</li>
+          <li>Facility Engineering: &quot;altitude_range&quot; gives the altitudes of a controller's airspace (default 10,000-60,000'); ERAM displays only the active special use airspace that overlaps it</li>
+          <li>Facility Engineering: &quot;conflict_alert_floor&quot; sets the ERAM conflict alert floor (default 6,000')</li>
+          <li>Facility Engineering: VFR &quot;routes&quot; are flown as written; they are no longer checked against the terrain</li>
+          <li>Facility Engineering: Departures' &quot;route&quot; is now &quot;waypoints&quot;, since it is what the aircraft flies after the exit fix</li>
+          <li>Facility Engineering: Arrivals' &quot;route&quot; is now &quot;flight_strip_route&quot;, since it is shown on flight strips and does not affect navigation</li>
+          <li>Facility Engineering: &quot;stars_macros&quot; may now also be given per configuration</li>
+          <li>Facility Engineering: &quot;atis_airports&quot; chooses the airports shown in the scenario information window's ATIS / METAR section</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.2" date="2026-10-05">
+      <url type="details">https://pharr.org/vice/#release-0.15.2</url>
+      <description>
+        <ul>
+          <li>Scenario updates: IND (Ethan Hawes), D01 (Mike Fries), S56 (Elliott B), N90 (Flying High), M98 (Shane, Logan Schmidt), D10 (Alexander Rueffer), S46 (Alex L), NCT, ZLA (Ketan K), ZLC (Ryan C)</li>
+          <li>Added delay before launching subsequent same-exit departures</li>
+          <li>Fixed bugs with handling of TAS, IAS, and aircraft speed constraints</li>
+          <li>Fixed bugs with sequencing aircraft pilot transmissions</li>
+          <li>Updated to Oct 1 AIRAC cycle (Mike Fries)</li>
+          <li>Flight model: Added &quot;climb via SID/descend via STAR, except maintain (altitude)&quot; instructions (CVS/A100, DVS/A120) and by voice.</li>
+          <li>Flight model: Traffic calls ending &quot;has you in sight and will maintain visual separation&quot; (TRAFFIC/INSIGHT) now get just &quot;roger&quot; responses</li>
+          <li>Flight model: Aircraft can be told to join an airway: &quot;join Victor 1&quot; (JV1) (and verbally)</li>
+          <li>Flight model: Aircraft can be told to rejoin a SID or STAR (RSID, RSTAR) (and verbally)</li>
+          <li>Flight model: Fixed vectored aircraft given &quot;intercept localizer&quot; then flying procedure turns after being cleared for the approach</li>
+          <li>Flight model: Fixed multiple bugs with airspeed handling and altitude/temperature</li>
+          <li>Flight model: VFRs are better at scud-running under B and C airspace shelves</li>
+          <li>Flight model: Fixed VFR airwork descending below the ground</li>
+          <li>Flight model: Adjusted delays for pilots to follow control instructions</li>
+          <li>STARS: Polished up some of the details of middle-click dragging of system lists</li>
+          <li>ERAM: Altitudes that virtual controllers assign along a route are now entered in the datablock:/d and /c amend the assigned altitude and /dv//cv set interim altitude</li>
+          <li>ERAM: Add datablock portal fence option</li>
+          <li>ERAM: Add support for altitude limits, including the QD command</li>
+          <li>ERAM: Added support for block altitudes, including the QZ command</li>
+          <li>ERAM: HSF indicator is now on FDB line 2 and can be clicked to toggle HSF data</li>
+          <li>ERAM: Show - rather than + in the FDB when below the datablock altitude</li>
+          <li>ERAM: QU now allows multiple fixes to be given; it also adds a FRD to the route for the a/c position when QU was used</li>
+          <li>ERAM: Fix bugs with overly-cautious CAs for aircraft controlled by virtual controllers</li>
+          <li>Facility engineering: Added &quot;historical_scenario&quot;: true to allow manually authored retired STAR arrivals without checking them against current FAA procedures (Logan Schmidt)</li>
+          <li>Facility engineering: ERAM altitude limits can be specified per-controller and/or per-scenario</li>
+          <li>Facility engineering: Added /cvs and /dvs waypoint actions for virtual controllers to issue &quot;climb via SID&quot;/&quot;descend via STAR&quot;</li>
+          <li>Facility engineering: Added /cv and /dv waypoint actions for &quot;climb via SID/descend via STAR, except maintain (altitude)&quot;</li>
+          <li>Facility engineering: Added an &quot;eram&quot; object to allow specifying ERAM datablock entries for assigned altitudes, etc.</li>
+          <li>Facility engineering: An arrival's &quot;cleared_altitude&quot; now stops its descent, as documented; scenarios that expect the descent to continue must use /dvs.</li>
+          <li>Facility engineering: Charted visual approaches may now give multiple routes in &quot;waypoints&quot;, e.g. for procedures with several feeder legs</li>
+          <li>Facility engineering: Charted visual approaches may now give &quot;reporting_points&quot;: landmarks that pilots can be told to look for and report in sight</li>
+          <li>Facility engineering: Locations in scenarios can be given as fix-radial-distances (FRDs), e.g. JFK090020 (JFK 090 radial, 20 nm)</li>
+          <li>Facility engineering: Added &quot;listed_positions&quot; to specify the controllers in the scenario information window and their roles</li>
+          <li>Facility engineering: Added optional &quot;timetables&quot; to specify applicable timetables in a scenario group.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.1" date="2026-09-21">
+      <url type="details">https://pharr.org/vice/#release-0.15.1</url>
+      <description>
+        <ul>
+          <li>New scenarios: ILM, HSV (Jake), ZFW (rome, Asian Evxn), ZME (Noah Hunt)</li>
+          <li>Scenario updates: PCT SHD, HCF, SCT, L30, NCT (Ketan K), MYR (Jake), I90 (Ethan Hawes), ZME (Noah Hunt), CLT (Gus Agostinho), STL (Ryan H), M98 (Logan S, Shane), ANC, P80, S46 (Mike Fries), N90 (FlyingHigh), TPA (Nelson Tieku), D10 (Seth), A80 (McNugget)</li>
+          <li>Flight model improvements: Added: IFIX/RADIAL: intercept a fix's radial; also available by voice (&quot;intercept the WAVEY 050 radial inbound&quot;, etc.)</li>
+          <li>Flight model improvements: Departures are held when a recent departure from another runway is flying an initial route that crosses their departure path</li>
+          <li>Flight model improvements: Two departures to the same fix are now spaced from each other whichever runways they leave from</li>
+          <li>Flight model improvements: Published traffic is split across the runways that can fly it in proportion to the scenario's departure rates</li>
+          <li>Flight model improvements: More accurately model departures' 400' AGL rollout</li>
+          <li>Bug fixes: Fixed bugs in checks for whether called traffic is in sight</li>
+          <li>Bug fixes: Fixed bug with aircraft turning away from the localizer</li>
+          <li>Bug fixes: Fixed a few bugs with joining visual approaches</li>
+          <li>Bug fixes: Fixed published traffic launching all of an airport's departures from a single runway when several could fly them</li>
+          <li>Bug fixes: Fixed bugs with aircraft cleared for charted visual approaches not descending</li>
+          <li>ERAM: Fixed bug with cutoff &quot;8&quot; characters in datablocks</li>
+          <li>STARS: Fixed bug where saving prefs handled the pref set name incorrectly </li>
+          <li>Facility engineering: Added backshop, a new standalone tool for facility engineering: </li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.0" date="2026-08-26">
+      <url type="details">https://pharr.org/vice/#release-0.15.0</url>
+      <description>
+        <ul>
+          <li>New scenarios: ZJX Central-Geneva (manaphy), ZTL (AsianEvxn), ZME (Noah Hunt), ZDC (Ryan H), ZAU (Zach Styka), ZFW (obmna), ZTL (Gus Agostinho), FAR, LTS (Peyton)</li>
+          <li>Scenario updates: ZNY, ZAU, C90, Y90 (manaphy), T75 (Ryan H), M98 (Shane, Logan S), ZLA, SCT, ZLA, PCT (Ketan K), F11 (Michael Knight), C90 (Shane, Zach Styka), I90 (Ethan Hawes), EWR (aq86_), OKC (obmna), TPA (Jake), N90, PHL (Matt P), P80 (boganbruce)</li>
+          <li>Added support for using real-world flight data in scenarios) (Shane, Logan S)</li>
+          <li>Added support for fix pairs for controller assignment (radarcontacto)</li>
+          <li>Improve logic for launching aircraft with intersection departures: ignore CWT if not aloft at the intersection</li>
+          <li>Fixed bug with departures climbing past restrictions in their SID</li>
+          <li>Fixed bug where aircraft cleared for an approach would descend through the earlier altitude restrictions on it</li>
+          <li>Fixed bug where departures would climb to cruise altitude even if they had /cALT in their upcoming route</li>
+          <li>Fixed bug where virtual controllers wouldn't accept redirected handoffs</li>
+          <li>Fixed bug where VFR aircraft could end up swarming an airport</li>
+          <li>Fixed bug where overflights would check in with the ATIS</li>
+          <li>Fixed bug with some departures not checking in</li>
+          <li>Fixed bug where aircraft would report the field in sight and then be unable to accept a visual approach</li>
+          <li>Fixed a number of STT bugs</li>
+          <li>Updated to AIRAC 260806</li>
+          <li>STT: fixed few bugs with fixes in an aircraft's route not being recognized</li>
+          <li>STARS: Fixed bugs with redirected handoff datablocks and recalling redirected handoffs</li>
+          <li>STARS: &quot;Outside owned airspace&quot; alerts are no longer shown in datablocks by default. (Can be reenabled in settings.)</li>
+          <li>ERAM: Added confict alert detection (Michael Trokel)</li>
+          <li>ERAM: Fix leader line alignment with datablocks (Jud Lopez)</li>
+          <li>ERAM: Added support for middle-click of callsign in datablock running QF command</li>
+          <li>ERAM: Added support for always-displayed maps (must re-run crc2vice on source maps)</li>
+          <li>Facility engineering: For STARS scenarios, aircraft are culled by default at 200nm now (was 125nm)</li>
+          <li>Facility engineering: Scenarios may now specify &quot;default_consolidation&quot;, overriding the config's consolidation (radarcontacto)</li>
+          <li>Facility engineering: Coordination lists may specify &quot;owner_tcp&quot; to split one airport's release entries by assigned departure TCP (radarcontacto)</li>
+          <li>Facility engineering: Added &quot;handoff&quot; filters to adapt automatic handoff volumes and conditions (radarcontacto)</li>
+          <li>Facility engineering: Added pseudo-ERAM coordination: a center's &quot;arts_coordination&quot; and &quot;restrictions&quot; derive each flight's entry/exit fixes at spawn, as the enroute host would (radarcontacto)</li>
+          <li>Facility engineering: Added &quot;fix_pair_configuration&quot; to assign a flight's initial owning position from its entry/exit fix pair, per configuration plan, with reassignment rules (altitude, aircraft class, callsign, active runway) and RNAV route designation (radarcontacto)</li>
+          <li>Facility engineering: Added &quot;tcp_assignment_classes&quot; and &quot;automatic_handoff_classes&quot; to name aircraft classes for fix-pair and handoff-filter matching (radarcontacto)</li>
+          <li>Facility engineering: Added &quot;automatic_scratchpad_assignment&quot; to default a flight's scratchpads from its fixes, altitude, and flight type (radarcontacto)</li>
+          <li>Facility engineering: Added &quot;traffic_routes&quot; to airports, giving the routes traffic between them and specific other airports flies when a scenario is flown from a timetable or historical data</li>
+          <li>Facility engineering: Added &quot;aircraft&quot; to arrivals, restricting which classes of aircraft an arrival carries</li>
+          <li>Facility engineering: &quot;departure_routes&quot; may specify an array of routes with individual ones using &quot;aircraft&quot; to limit valid aircraft types </li>
+          <li>Facility engineering: Removed &quot;primary_airport&quot;; replaced with facility &quot;weather_station&quot;, &quot;lists&quot;.&quot;ssa&quot;.&quot;system_altimeter&quot; (overridable per area)</li>
+          <li>Facility engineering: Arrivals must now give the airports they serve in &quot;airports&quot; unless they name a &quot;star&quot; the FAA CIFP charts</li>
+          <li>Facility engineering: An arrival's &quot;star&quot; must be charted for at least one of the airports it serves, whether or not it supplies the waypoints</li>
+          <li>Facility engineering: Per-area adaptations of scratchpads and airspace awareness now override facility-level, don't augment.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.6" date="2026-07-05">
+      <url type="details">https://pharr.org/vice/#release-0.14.6</url>
+      <description>
+        <ul>
+          <li>New scenarios: T75 (Ryan H), RSW (Nelson Tieku)</li>
+          <li>Scenario update: F11 (manaphy)</li>
+          <li>ERAM: Added support for Nexrad weather radar (Michael Trokel)</li>
+          <li>ERAM: Added FDB altitude, speed, and free-form text menus (Michael Trokel)</li>
+          <li>ERAM: Added support for point outs (QP commands)</li>
+          <li>ERAM: Added support for quicklook (QL commands)</li>
+          <li>ERAM: Fixed bug with placement of dwell boxes with leader line length 0</li>
+          <li>ERAM: Fixed bugs in LA/LB commands, added LC command</li>
+          <li>ERAM: Added support for setting leader line position and length together: #/# [FLID]</li>
+          <li>ERAM: Fixed bugs with left vs. middle click of tracks behaving differently when entering commands</li>
+          <li>ERAM: Added support for pop-up menus to configure more views</li>
+          <li>ERAM: Added checklist views</li>
+          <li>ERAM: Adjusted scrollwheel sensitivity for zooming into scope</li>
+          <li>ERAM: Fixed bug with ERAM cursors not being drawn</li>
+          <li>ERAM: Added support for F-key shortcuts (F1 -&gt; QF, etc.)</li>
+          <li>STARS: Fixed bug with &quot;create / modify interfacility VFR flight plan&quot; command (e.g. N123AB LAS*SAN C172 165)</li>
+          <li>Slightly reduced TTS readback speed, added slider to control it.</li>
+          <li>STT: fixed a bug where fixes in the expected approach weren't considered for matching fix names in instructions</li>
+          <li>Facility engineering: Added &quot;flight_following_request_rate&quot; to scenario specifications (10/hour by default)</li>
+          <li>Facility engineering: Allow arrays of altitudes for &quot;cruise_altitude&quot; for arrivals/overflights</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.5" date="2026-06-17">
+      <url type="details">https://pharr.org/vice/#release-0.14.5</url>
+      <description>
+        <ul>
+          <li>Fixed bug with downloading resources that prevented launching vice.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.4" date="2026-06-16">
+      <url type="details">https://pharr.org/vice/#release-0.14.4</url>
+      <description>
+        <ul>
+          <li>New scenarios: ZBW Nantucket 17 (Ryan G), M03 (manaphy, Ryan G), ZJX West combined (manaphy), PBI (Ketan K), ORF (Ryan H)</li>
+          <li>Scenario updates: BOI (Elliot B), MIA, ZJX (manaphy), PCT, NCT (Ketan K), ZNY (Ryan G), BTV (EkimWasHere), BOS (radarcontacto), I90 (Ethan Hawes), Y90 (CiceroIsBack)</li>
+          <li>Pronunciation fixes: I90 (Ethan Hawes)</li>
+          <li>Added support for scenario briefings (only JFK and LGA for now)</li>
+          <li>Improve handling of arrival airport winds on final approach (radarcontacto)</li>
+          <li>Fixed bug where aircraft would speed up after missing an approach intercept</li>
+          <li>STT: Fixed handling of &quot;maintain best forward speed&quot;</li>
+          <li>STT: Added support for &quot;cross (fix) at or below (altitude)&quot;</li>
+          <li>Visual approaches: Fixed bugs where aircraft cleared for approaches would still report the field in sight</li>
+          <li>Visual approaches: Fixed descent profile for aircraft cleared for visual approaches</li>
+          <li>STARS: Fixed bug where aircraft on visual approaches could have unwanted MSAW alerts</li>
+          <li>STARS: Fixed bugs with cursor disappearing at inopportune times</li>
+          <li>ERAM: Fixed bugs with drawing map annotations and map brightness handling</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.3" date="2026-05-08">
+      <url type="details">https://pharr.org/vice/#release-0.14.3</url>
+      <description>
+        <ul>
+          <li>New scenarios: EUG, MFR (Mike Fries)</li>
+          <li>Scenario updates: ZNY, Y90 (Ryan G), SCT (Ketan K), ZJX, F11, N90 (manaphy), MIA (Gecko)</li>
+          <li>Updated radio static/muffling model (radarcontacto)</li>
+          <li>Added support for visual approaches (Jordan Williams)</li>
+          <li>Fixed bugs with localizer intercept and approach clearance</li>
+          <li>Fixed bug where aircraft would sometimes spontaneously leave holds (Jud Lopez)</li>
+          <li>Handle &quot;at or above/at or below&quot; speed restrictions more reasonably (don't treat them all as &quot;at&quot;)</li>
+          <li>Added support for &quot;join the approach&quot; for non-ILS/LOC approaches</li>
+          <li>Fixed a few bugs with &quot;at {fix}, cleared straight in {approach}&quot;</li>
+          <li>Added &quot;after {fix}, climb/descend and maintain {altitude}&quot;</li>
+          <li>Added &quot;after {fix}, reduce/maintain/increase {speed}&quot;</li>
+          <li>Added &quot;speed {speed1} until {fix1}, then {speed2} until {fix2}, then {speed3}&quot;, etc.</li>
+          <li>Added &quot;cross {fix} {miles} miles {direction} of {fix}&quot;</li>
+          <li>Added &quot;good rate&quot; for climbs/descents: &quot;descend and maintain 3,000, good rate through 5,000&quot;, etc.</li>
+          <li>Added optional altitudes to expedite to: &quot;expedite through 5,000&quot;, etc.</li>
+          <li>Added &quot;cross {miles} DME at {altitude/speed}&quot; instruction for visual approaches</li>
+          <li>Aircraft now ask for an altitude if vectored off an arrival without being assigned one (Michael Knight)</li>
+          <li>Added UI option to force (realistic) square windows for STARS/ERAM radar displays</li>
+          <li>Fixed bug where aircraft would be at bogus altitudes/speeds after prespawn</li>
+          <li>ERAM: Added ALTIM SET and WX REPORT floating windows, including AR/WR keyboard commands (Michael Knight)</li>
+          <li>ERAM: Fixed bug where far-away fixes weren't known for control instructions</li>
+          <li>STARS: Added support for &quot;Create interfacility VFR flight plan from active local track&quot;</li>
+          <li>STARS: GI and ATIS text in the SSA list is managed by the server (so updates are shared among controllers)</li>
+          <li>STARS: Allow scrolling the DCB if it's too big to fit the screen (Jud Lopez)</li>
+          <li>Facility engineering: Support &quot;at or above/at or below&quot; speed restrictions</li>
+          <li>Facility engineering: Added &quot;flight_type&quot; for overflights so aircraft flight types can be specified as &quot;departure&quot; or &quot;arrival&quot; (rather than always being &quot;overflight&quot;)</li>
+          <li>Facility engineering: Added support for actions at waypoints until reaching an altitude or DME from a fix, e.g. &quot;FIX/h090@a30/h120&quot; departs fix at an 090 heading until reaching 3,000', then flies 120.</li>
+          <li>Facility engineering: Candidate visual approach courses can be specified in scenarios as &quot;type&quot;: &quot;Visual&quot; (we now use &quot;ChartedVisual&quot; for charted visual approaches)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.2" date="2026-03-29">
+      <url type="details">https://pharr.org/vice/#release-0.14.2</url>
+      <description>
+        <ul>
+          <li>New scenario: LBB (Gecko), ZNY E/F (Ryan G), TYS (Jake Magee / manaphy), FAT (Ketan K), ZJX 88 (manaphy)</li>
+          <li>Scenario updates: NCT, SCT, ZLA (Ketan K), N90 (manaphy, Ryan G), MIA (Gecko), ZNY, PHL, BOS (Ryan G), BOS, DCA (radarcontacto), I90 (Ketan K), ZJX (manaphy)</li>
+          <li>Updated to AIRAC 260319 (Ketan K)</li>
+          <li>Adjusted radio noise simulation to reduce muffling of pilot responses</li>
+          <li>Added pin in subwindow top bars to control whether they stay on top of the main radar scope window (all are pinned by default)</li>
+          <li>Flight simulation: Added &quot;left/right direct {fix}&quot; instruction (LDFIX, RDFIX if you're not using stt)</li>
+          <li>Flight simulation: Improved pilot initial contact messages to include SIDs/STARs, altitude/speed restrictions, assigned headings, etc.</li>
+          <li>Flight simulation: Aircraft will continue to descend after reaching the end of a STAR</li>
+          <li>Flight simulation: Fixed some bugs with meeting altitude restrictions on STARs</li>
+          <li>STT: &quot;Negative, ...&quot; actually causes the aircraft that misheard the instruction to ignore it.</li>
+          <li>STT: &quot;Negative, (updated instructions)&quot; is allowed when an aircraft reads back the wrong instructions (i.e., the callsign isn't required).</li>
+          <li>STT: If a VFR calls in with a request, replying &quot;(callsign), XYZ approach&quot; is treated as &quot;go ahead&quot;</li>
+          <li>STT: Added support for &quot;expect direct (fix)&quot; / &quot;expect to rejoin the arrival at (fix)&quot;</li>
+          <li>STT: Fixed some issues with &quot;at (fix), cleared (approach)&quot;</li>
+          <li>Facility engineering: Added support for per-area and per-controller &quot;altimeters&quot; lists</li>
+          <li>Facility engineering: Added &quot;cleared_altitude&quot; for arrivals/overflights: this is like &quot;cleared_altitude&quot; for departures--aircraft try to get to that altitude when able, but obey altitude restrictions in their route while doing so.</li>
+          <li>Facility engineering: When specifying routes, you can now use &quot;/t&quot; to specify departing a fix on a track heading, and &quot;/lt&quot; and &quot;/rt&quot; with a heading to specify a left/right turn to the given track heading.</li>
+          <li>Facility engineering: When specifying routes, you can use &quot;/ld&quot; to specify to turn left when proceeding to the next fix, and similarly for &quot;/rd&quot; for turning right.</li>
+          <li>STARS: improved realism of datablock clock phases, add FE controls to specify cycle and lengths</li>
+          <li>Added pipeline to ingest and use historical TFRs (alongside wx)</li>
+          <li>Facility engineering: Improved restriction area specification in configs: RA numbers are now part of the specification, and auto-RAs-from-TFRs can be disabled</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.1" date="2026-03-09">
+      <url type="details">https://pharr.org/vice/#release-0.14.1</url>
+      <description>
+        <ul>
+          <li>New scenario: ZJX Consolidated (Jake Magee)</li>
+          <li>Text to speech now runs locally on your computer rather than in the cloud</li>
+          <li>Lots of small improvements to speech-to-text</li>
+          <li>Flight strips have been reworked; right click to get a menu to push them to the next controller</li>
+        </ul>
+        <p>Long requested: you can actually move sub-windows outside of the main window</p>
+        <ul>
+          <li>The flight strip and messages windows are now sub-windows and now its just the radar scope in the main window</li>
+        </ul>
+        <p>Added ATIS simulation: see the ATIS/METAR tab in the scenario info window for what's current</p>
+        <ul>
+          <li>Aircraft will call in with the current ATIS; if it's changed and they call in with the old one, STT supports "information X is now current," "advise you have information X", etc., or with the keyboard you can issue the command <code>ATIS/X</code> to tell them X is current</li>
+        </ul>
+        <p>ERAM updates:</p>
+        <ul>
+          <li>Added support for giving aircraft speeds in mach (Michael Trokel)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.0" date="2026-02-06">
+      <url type="details">https://pharr.org/vice/#release-0.14.0</url>
+      <description>
+        <p>Adds text to speech, scenario updates, and other minor improvements</p>
+        <ul>
+          <li>Added speech-to-text support (Michael Trokel / Matt P)</li>
+          <li>New Scenarios: ZLC Area C (JY_SUPn't), ZJX 30 (Jake Magee), CVG (manaphy), ZDV Area 3 (Andrew S)</li>
+          <li>Scenario updates: BOS, ACK, MHT (radarcontacto), P50 (Ketan K), COS (Andrew S), BGR (Ryan G), M98 (Logan S), F11, ZJX 50 (Jud Lopez), DAB, F11 (Michael Knight), MIA (Gecko)</li>
+          <li>Added search box to filter scenarios</li>
+          <li>Improved pilot readbacks to be more natural / cohesive</li>
+          <li>VFRs are better about not flying into terrain</li>
+          <li>Added "at fix, intercept the localizer" command: <code>AFIX/I</code></li>
+          <li>Fixed bug with multi-controller scenarios where controllers could be locked out of issuing aircraft commands.</li>
+        </ul>
+        <p>STARS updates:</p>
+        <ul>
+          <li>Fixed bug where interfacility handoffs would get a FORMAT error</li>
+          <li>Fixed keyboard input for DCB button values (e.g. RANGE)</li>
+        </ul>
+        <p>ERAM updates:</p>
+        <ul>
+          <li>Added QF and QU commands</li>
+          <li>Added tearoffs, cursors, and clock</li>
+          <li>Added HSF data</li>
+          <li>Switched tertiary/primary mouse clicks to primary/secondary</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.3" date="2025-12-29">
+      <url type="details">https://pharr.org/vice/#release-0.13.3</url>
+      <description>
+        <p>Adds new scenarios, updates to STARS/ERAM, and bug fixes</p>
+        <ul>
+          <li>New scenarios: PCT consolidated (Ketan K), MYR (Jud Lopez)</li>
+          <li>Scenario updates: A80, C90, D01, D10, DAB, F11, JAX, MKE, ZJX (Jud Lopez), SAV (manaphy), DelRey, SNA, P50, L30 (Ketan K), ISP, ZNY Area D (Ryan G), P80 (Mike Fries), BOS (radarcontacto)</li>
+        </ul>
+        <p>STARS updates:</p>
+          <ul>
+            <li>Added support for changing position consolidation during the sim: [multifunc]1A1B+[enter], etc.</li>
+            <li>ATPA improvements: added enable/disable commands, improved various details.</li>
+            <li>Added support for middle-click-drag to move lists.</li>
+            <li>Also, middle clicking anywhere that's not inside a list or on a track shows the bounds of all visible lists.</li>
+            <li>Fixed bug with DCB spinners not disabling after a click.</li>
+          </ul>
+        <p>ERAM updates:</p>
+        <ul>
+          <li>Added CRR (continuous range readout).</li>
+          <li>Added <code>.drawroute</code></li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+
+
+</component>

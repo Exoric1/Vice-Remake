@@ -1,0 +1,234 @@
+{
+  "artcc": "ZTL",
+  "area": "ZTL Area 2",
+  "name": "ZTL Locas 30",
+  "default_scenario": "ZTL 30 Locas Low - CLT South",
+  "airports": {
+    "KCLT": {
+      "departure_controller": "C1W",
+      "departure_routes": {
+        "18": {
+          "BEAVY": {
+            "cleared_altitude": 16000,
+            "sid": "BEAVY9",
+            "handoff_controller": "30",
+            "waypoint_actions": { "UGANG": "ho" }
+          },
+          "ICONS": {
+            "cleared_altitude": 16000,
+            "sid": "ICONS8",
+            "handoff_controller": "30",
+            "waypoint_actions": { "GILFN": "ho" }
+          },
+          "KWEEN": {
+            "cleared_altitude": 16000,
+            "sid": "KWEEN8",
+            "handoff_controller": "30",
+            "waypoint_actions": { "HMMPY": "ho" }
+          },
+          "LILLS": {
+            "cleared_altitude": 13000,
+            "sid": "LILLS6",
+            "waypoints": "N035.08.40.504,W080.54.03.850/ho LAMDE",
+            "handoff_controller": "30"
+          },
+          "BARMY": {
+            "cleared_altitude": 16000,
+            "sid": "BATTA1",
+            "handoff_controller": "30",
+            "waypoint_actions": { "MESHY": "ho" }
+          },
+          "KILNS": {
+            "cleared_altitude": 16000,
+            "sid": "DURST1",
+            "handoff_controller": "30",
+            "waypoint_actions": { "MUNBE": "ho" }
+          }
+        },
+        "1R": {
+          "BEAVY": {
+            "cleared_altitude": 16000,
+            "sid": "BEAVY9",
+            "handoff_controller": "30",
+            "waypoint_actions": { "UGANG": "ho" }
+          },
+          "ICONS": {
+            "cleared_altitude": 16000,
+            "sid": "ICONS8",
+            "handoff_controller": "30",
+            "waypoint_actions": { "GILFN": "ho" }
+          },
+          "KWEEN": {
+            "cleared_altitude": 16000,
+            "sid": "KWEEN8",
+            "handoff_controller": "30",
+            "waypoint_actions": { "HMMPY": "ho" }
+          },
+          "LILLS": {
+            "cleared_altitude": 13000,
+            "sid": "LILLS6",
+            "waypoints": "N035.16.16.300,W080.55.00.265/ho LAMDE",
+            "handoff_controller": "30"
+          },
+          "BARMY": {
+            "cleared_altitude": 16000,
+            "sid": "BATTA1",
+            "handoff_controller": "30",
+            "waypoint_actions": { "MESHY": "ho" }
+          },
+          "KILNS": {
+            "cleared_altitude": 16000,
+            "sid": "DURST1",
+            "handoff_controller": "30",
+            "waypoint_actions": { "MUNBE": "ho" }
+          }
+        }
+      },
+      "departures": [
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            }
+          ],
+          "altitude": [36000],
+          "destination": "KMIA",
+          "exit": "ICONS",
+          "waypoints": "ICONS NOOKS WURFL/c36000 Q83 JEVED Q97 DEBRL/delete CSTAL3"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            },
+            {
+              "icao": "FFT"
+            }
+          ],
+          "altitude": [38000],
+          "destination": "KMIA",
+          "exit": "ICONS",
+          "waypoints": "ICONS NOOKS WURFL/c38000 Q83 JEVED Q97 DEBRL/delete CSTAL3"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            }
+          ],
+          "altitude": [23000],
+          "destination": "KMYR",
+          "exit": "KWEEN",
+          "waypoints": "KWEEN UNJAM/c23000 KMYR/delete"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            },
+            {
+              "icao": "FFT"
+            }
+          ],
+          "altitude": [37000],
+          "destination": "KMIA",
+          "exit": "KWEEN",
+          "waypoints": "KWEEN PITRW/c37000 Y436 OGGRE DUUNK Y313 HOAGG/delete BNFSH3"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            }
+          ],
+          "altitude": [36000],
+          "destination": "KMSY",
+          "exit": "BEAVY",
+          "waypoints": "BEAVY JENDO/c36000 MAVRC ALLMA CEW J2 SJI/delete MNSTR2"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            },
+            {
+              "icao": "EDV"
+            }
+          ],
+          "altitude": [35000],
+          "destination": "KJFK",
+          "exit": "BARMY",
+          "waypoints": "BARMY TYI/c35000 Q64 SAWED Q108 SIE/delete CAMRN5"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            },
+            {
+              "icao": "SWA"
+            },
+            {
+              "icao": "FFT"
+            }
+          ],
+          "altitude": [33000],
+          "destination": "KBWI",
+          "exit": "BARMY",
+          "waypoints": "BARMY RDU/c33000 THHMP/delete RAVNN9"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            },
+            {
+              "icao": "JIA"
+            }
+          ],
+          "altitude": [31000],
+          "destination": "KDCA",
+          "exit": "KILNS",
+          "waypoints": "KILNS AUDII/c31000 WAVES/delete CAPSS4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "PDT"
+            }
+          ],
+          "altitude": [13000],
+          "destination": "KFAY",
+          "exit": "LILLS",
+          "waypoints": "LILLS V296 FAY/delete"
+        }
+      ]
+    }
+  },
+  "scenarios": {
+    "ZTL 30 Locas Low - CLT South": {
+      "default_map_group": "ZTL",
+      "departure_runways": [
+        {
+          "airport": "KCLT",
+          "rate": 34,
+          "runway": "18"
+        }
+      ],
+      "arrival_runways": [],
+      "configuration": "L30"
+    },
+    "ZTL 30 Locas Low - CLT North": {
+      "default_map_group": "ZTL",
+      "departure_runways": [
+        {
+          "airport": "KCLT",
+          "rate": 34,
+          "runway": "1R"
+        }
+      ],
+      "arrival_runways": [],
+      "configuration": "L30"
+    }
+  }
+}

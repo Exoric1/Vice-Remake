@@ -1,0 +1,4509 @@
+{
+  "tracon": "SCT",
+  "airports": {
+    "KFUL": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KAVX": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KRAL": {
+      "vfr": {
+        "random_routes": {
+          "rate": 5
+        }
+      }
+    },
+    "KTOA": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KLGB": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      },
+      "hold_for_release": true
+    },
+    "KVNY": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KWHP": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KEMT": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KCNO": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KHMT": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KRIR": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KAJO": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KPOC": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KSMO": {
+      "vfr": {
+        "random_routes": {
+          "rate": 5
+        }
+      },
+      "hold_for_release": true
+    },
+    "KHHR": {
+      "approaches": {
+        "L25": {
+          "cifp_id": "L25"
+        },
+        "R7": {
+          "cifp_id": "R7"
+        },
+        "R25": {
+          "cifp_id": "R25"
+        },
+        "V25": {
+          "cifp_id": "S25"
+        }
+      },
+      "hold_for_release": true
+    },
+    "KLAX": {
+      "approaches": {
+        "I6L": {
+          "cifp_id": "I6L"
+        },
+        "RY6L": {
+          "cifp_id": "RY6L"
+        },
+        "RZ6L": {
+          "cifp_id": "RZ6L"
+        },
+        "I6R": {
+          "cifp_id": "I6R"
+        },
+        "RY6R": {
+          "cifp_id": "RY6R"
+        },
+        "RZ6R": {
+          "cifp_id": "RZ6R"
+        },
+        "I7R": {
+          "cifp_id": "I7R"
+        },
+        "RY7R": {
+          "cifp_id": "RY7R"
+        },
+        "RZ7R": {
+          "cifp_id": "RZ7R"
+        },
+        "I4R": {
+          "cifp_id": "I24R"
+        },
+        "RY4R": {
+          "cifp_id": "RY24R"
+        },
+        "RZ4R": {
+          "cifp_id": "RZ24R"
+        },
+        "I4L": {
+          "cifp_id": "I24L"
+        },
+        "RY4L": {
+          "cifp_id": "RY24L"
+        },
+        "RZ4L": {
+          "cifp_id": "RZ24L"
+        },
+        "I5L": {
+          "cifp_id": "I25L"
+        },
+        "RY5L": {
+          "cifp_id": "RY25L"
+        },
+        "RZ5L": {
+          "cifp_id": "RZ25L"
+        }
+      },
+      "departure_runways_as_one": ["25L,25R", "24L,24R"],
+      "departure_routes": {
+        "25R": {
+          "SCTRR": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "STOKD": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "MCKEY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "DINTY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "RIZIN": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "FICKY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "RZS,KWANG": {
+            "cleared_altitude": 10000,
+            "sid": "MUELR4",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "RZS.V": {
+            "assigned_altitude": 13000,
+            "sid": "VTU8",
+            "departure_controller": "6N"
+          },
+          "LAS": {
+            "cleared_altitude": 15000,
+            "sid": "ORCKA5",
+            "waypoints": "DOCKR/a3000-/h236/@a5000+/ld KLIPR/a10000+/hoC18 KEGGS/a13000-19000 COOPP/a15000+ ORCKA NNAVY BLAZN",
+            "departure_controller": "6S"
+          },
+          "MISEN": {
+            "cleared_altitude": 15000,
+            "sid": "ORCKA5",
+            "waypoints": "DOCKR/a3000-/h236/@a5000+/ld KLIPR/a10000+/hoC18 KEGGS/a13000-19000 COOPP/a15000+ ORCKA NNAVY",
+            "departure_controller": "6S"
+          },
+          "CLEEE,CNERY": {
+            "cleared_altitude": 17000,
+            "sid": "DOTSS2",
+            "departure_controller": "6S",
+            "waypoint_actions": { "PEVEE": "hoC21" }
+          },
+          "CSTRO,COREZ": {
+            "cleared_altitude": 23000,
+            "sid": "LADYJ4",
+            "departure_controller": "6N",
+            "waypoint_actions": { "RUGBY": "hoC04" }
+          },
+          "BEALE": {
+            "cleared_altitude": 17000,
+            "sid": "OSHNN1",
+            "departure_controller": "6S",
+            "waypoint_actions": { "CAHIL": "hoC18", "PEVEE": "hoC21" }
+          },
+          "OTAYY,TCATE": {
+            "cleared_altitude": 20000,
+            "sid": "PNDAH2",
+            "departure_controller": "6S",
+            "waypoint_actions": { "PEVEE": "hoC21" }
+          }
+        },
+        "25L": {
+          "LAS": {
+            "cleared_altitude": 15000,
+            "sid": "ORCKA5",
+            "waypoints": "HIIPR/a3000-/h236/@a5000+/ld KLIPR/a10000+/hoC18 KEGGS/a13000-19000 COOPP/a15000+ ORCKA NNAVY BLAZN",
+            "departure_controller": "6S"
+          },
+          "MISEN": {
+            "cleared_altitude": 15000,
+            "sid": "ORCKA5",
+            "waypoints": "HIIPR/a3000-/h236/@a5000+/ld KLIPR/a10000+/hoC18 KEGGS/a13000-19000 COOPP/a15000+ ORCKA NNAVY",
+            "departure_controller": "6S"
+          },
+          "SCTRR": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "STOKD": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "MCKEY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "DINTY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "RIZIN": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "FICKY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "RZS,KWANG": {
+            "cleared_altitude": 10000,
+            "sid": "MUELR4",
+            "departure_controller": "6N",
+            "waypoint_actions": { "MKGEE": "hoC14" }
+          },
+          "CLEEE,CNERY": {
+            "cleared_altitude": 17000,
+            "sid": "DOTSS2",
+            "departure_controller": "6S",
+            "waypoint_actions": { "PEVEE": "hoC21" }
+          },
+          "CSTRO,COREZ": {
+            "cleared_altitude": 23000,
+            "sid": "LADYJ4",
+            "departure_controller": "6N",
+            "waypoint_actions": { "RUGBY": "hoC04" }
+          },
+          "BEALE": {
+            "cleared_altitude": 17000,
+            "sid": "OSHNN1",
+            "departure_controller": "6S",
+            "waypoint_actions": { "CAHIL": "hoC18", "PEVEE": "hoC21" }
+          },
+          "OTAYY,TCATE": {
+            "cleared_altitude": 20000,
+            "sid": "PNDAH2",
+            "departure_controller": "6S",
+            "waypoint_actions": { "PEVEE": "hoC21" }
+          }
+        },
+        "24L": {
+          "LAS,MISEN": {
+            "cleared_altitude": 15000,
+            "sid": "ORCKA5",
+            "waypoints": "DLREY/a3000-/h251/@a5000+/ld KLIPR/a10000+/hoC18 KEGGS/a13000-19000 COOPP/a15000+ ORCKA NNAVY",
+            "departure_controller": "6S"
+          },
+          "SCTRR": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "NAANC": "hoC14" }
+          },
+          "STOKD": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "NAANC": "hoC14" }
+          },
+          "MCKEY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "NAANC": "hoC14" }
+          },
+          "DINTY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "NAANC": "hoC14" }
+          },
+          "RIZIN": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "NAANC": "hoC14" }
+          },
+          "FICKY": {
+            "cleared_altitude": 23000,
+            "sid": "SUMMR2",
+            "departure_controller": "6N",
+            "waypoint_actions": { "NAANC": "hoC14" }
+          },
+          "RZS,KWANG": {
+            "cleared_altitude": 10000,
+            "sid": "MUELR4",
+            "departure_controller": "6N",
+            "waypoint_actions": { "NAANC": "hoC14" }
+          },
+          "CLEEE,CNERY": {
+            "cleared_altitude": 17000,
+            "sid": "DOTSS2",
+            "departure_controller": "6S",
+            "waypoint_actions": { "PEVEE": "hoC21" }
+          },
+          "CSTRO,COREZ": {
+            "cleared_altitude": 23000,
+            "sid": "LADYJ4",
+            "departure_controller": "6N",
+            "waypoint_actions": { "RUGBY": "hoC04" }
+          },
+          "BEALE": {
+            "cleared_altitude": 17000,
+            "sid": "OSHNN1",
+            "departure_controller": "6S",
+            "waypoint_actions": { "CAHIL": "hoC18", "PEVEE": "hoC21" }
+          },
+          "OTAYY,TCATE": {
+            "cleared_altitude": 20000,
+            "sid": "PNDAH2",
+            "waypoints": "HIIPR/a3000- ADORE/a5000- SHAEF PEVEE/hoC21 TANNN/a15000+ NNICE PNDAH/a20000+",
+            "departure_controller": "6S"
+          }
+        }
+      },
+      "departures": [
+        {
+          "airlines": [
+            {
+              "icao": "SKW",
+              "types": ["E75L", "E75L", "CRJ7"]
+            }
+          ],
+          "destination": "KSBA",
+          "altitude": [10000],
+          "exit": "KWANG",
+          "waypoints": "KWANG"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SKW",
+              "types": ["E75L", "E75L", "CRJ7"]
+            }
+          ],
+          "destination": "KSBA",
+          "altitude": [20000, 22000],
+          "exit": "RZS.V",
+          "waypoints": "RZS MQO"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA",
+              "types": ["B737"]
+            },
+            {
+              "icao": "EJA"
+            },
+            {
+              "icao": "SKW",
+              "types": ["CRJ7", "CRJ7", "E75L", "E75L", "E75L", "E75L", "E75L"]
+            },
+            {
+              "icao": "QXE",
+              "types": ["E75L", "E75L", "E75L"]
+            },
+            {
+              "icao": "DAL",
+              "types": ["B738", "B738", "B739"]
+            },
+            {
+              "icao": "FFT",
+              "types": ["A20N"]
+            },
+            {
+              "icao": "KAL",
+              "types": ["B748"]
+            },
+            {
+              "icao": "UAL",
+              "types": ["B738", "B38M", "B38M", "A320", "A320", "B789", "B739", "B739", "B739", "B738", "B39M"]
+            }
+          ],
+          "destination": "KSFO",
+          "exit": "STOKD",
+          "waypoints": "STOKD SERFR SERFR4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA",
+              "types": ["B737", "B738", "B738", "B38M", "B38M", "B737", "B737"]
+            },
+            {
+              "icao": "SKW",
+              "types": ["E75L", "E75L", "E75L", "E75L", "E75L", "E75L", "E75L"]
+            },
+            {
+              "icao": "QXE",
+              "types": ["E75L", "E75L", "E75L", "E75L"]
+            },
+            {
+              "icao": "EJA"
+            },
+            {
+              "icao": "LXJ"
+            }
+          ],
+          "destination": "KSJC",
+          "exit": "SCTRR",
+          "waypoints": "SCTRR TROXX SILCN6"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA",
+              "types": ["B737", "B738", "B738", "B38M", "B38M", "B737", "B737"]
+            },
+            {
+              "icao": "SKW",
+              "types": ["E75L", "E75L", "E75L", "E75L", "E75L", "E75L", "E75L"]
+            },
+            {
+              "icao": "QXE",
+              "types": ["E75L", "E75L", "E75L", "E75L"]
+            },
+            {
+              "icao": "EJA"
+            },
+            {
+              "icao": "LXJ"
+            }
+          ],
+          "destination": "KSEA",
+          "exit": "SCTRR",
+          "waypoints": "SCTRR TROXX SILCN6"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL",
+              "types": ["B753", "B753", "B39M", "B772", "B772", "B772", "B753"]
+            },
+            {
+              "icao": "HAL",
+              "types": ["B789", "B789", "B789", "A332", "A332"]
+            },
+            {
+              "icao": "AAL",
+              "types": ["A21N", "A21N", "A21N", "A21N"]
+            },
+            {
+              "icao": "ASA",
+              "types": ["B739", "B739", "B39M", "B39M"]
+            },
+            {
+              "icao": "DAL",
+              "types": ["B763", "B763", "B763"]
+            },
+            {
+              "icao": "SWA",
+              "types": ["B38M", "B38M", "B38M"]
+            },
+            {
+              "icao": "CKS",
+              "types": ["B744", "B744"]
+            },
+            {
+              "icao": "SIA",
+              "types": ["B77L", "B77L", "B77L"]
+            },
+            {
+              "icao": "GTI",
+              "types": ["B744", "B744"]
+            }
+          ],
+          "destination": "PHNL",
+          "exit": "DINTY",
+          "waypoints": "DINTY R576 DENNS INOYI1"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL",
+              "types": ["B38M", "B38M", "B38M"]
+            },
+            {
+              "icao": "HAL",
+              "types": ["B789", "B789", "B789", "A332", "A332"]
+            },
+            {
+              "icao": "AAL",
+              "types": ["A21N", "A21N", "A21N", "A21N"]
+            },
+            {
+              "icao": "DAL",
+              "types": ["B763", "B763", "B763"]
+            }
+          ],
+          "destination": "PHOG",
+          "exit": "DINTY",
+          "waypoints": "DINTY R576 DENNS"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL",
+              "types": ["B38M", "B38M", "B38M"]
+            },
+            {
+              "icao": "AAL",
+              "types": ["A21N", "A21N", "A21N", "A21N"]
+            },
+            {
+              "icao": "DAL",
+              "types": ["A21N", "A21N", "A21N", "A21N"]
+            }
+          ],
+          "destination": "PHKO",
+          "exit": "DINTY",
+          "waypoints": "DINTY R576 DENNS"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "FJI",
+              "types": ["A359"]
+            }
+          ],
+          "destination": "NFFN",
+          "exit": "FICKY",
+          "waypoints": "FICKY B581 NN"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL",
+              "types": ["A359", "A359"]
+            },
+            {
+              "icao": "ANZ",
+              "types": ["B77W", "B77W"]
+            }
+          ],
+          "destination": "NZAA",
+          "exit": "FICKY",
+          "waypoints": "FICKY 3000N/12500W 2700N/13000W"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "THT",
+              "types": ["B789", "B789"]
+            },
+            {
+              "icao": "AFR",
+              "types": ["A359", "A359"]
+            }
+          ],
+          "destination": "NTAA",
+          "exit": "FICKY",
+          "waypoints": " FICKY B577 AHNDO BENTS"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "QFA",
+              "types": ["A388"]
+            },
+            {
+              "icao": "AAL",
+              "types": ["B77W", "B77W"]
+            },
+            {
+              "icao": "UAL",
+              "types": ["B789", "B789", "B789"]
+            },
+            {
+              "icao": "DAL",
+              "types": ["A359", "A359"]
+            }
+          ],
+          "destination": "YSSY",
+          "exit": "FICKY",
+          "waypoints": "FICKY WEDES B581 WOSLU B581 BAXIL B581 NN B599 LTO B578 TEBUR B578 ISTEM LAPIP GOMOL Q16 APAGI H91 IGDAM H652 BOREE"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "JAL",
+              "types": ["B789"]
+            }
+          ],
+          "destination": "RJBB",
+          "exit": "MCKEY",
+          "waypoints": "SUMMR2 MCKEY LIBBO BRINY BOARS BOXER B453 KYLLE B453 KANUA B453 KATCH"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SIA",
+              "fleet": "a350"
+            }
+          ],
+          "destination": "WSSS",
+          "exit": "MCKEY",
+          "waypoints": "MCKEY LIBBO BRINY ALCOA"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "ANA",
+              "types": ["B789"]
+            },
+            {
+              "icao": "JAL",
+              "types": ["B789"]
+            },
+            {
+              "icao": "NCA",
+              "types": ["B748", "B748"]
+            },
+            {
+              "icao": "SIA",
+              "types": ["B77L", "B77L"]
+            },
+            {
+              "icao": "UAL",
+              "types": ["B789"]
+            }
+          ],
+          "destination": "RJAA",
+          "exit": "MCKEY",
+          "waypoints": "MCKEY LIBBO BRINY BOARS BOXER B453 KYLLE B453 KANUA B453 KATCH"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SKW",
+              "fleet": "long"
+            }
+          ],
+          "destination": "KSMF",
+          "exit": "CSTRO",
+          "waypoints": "LADYJ4 CSTRO NURAY SUUTR4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL"
+            }
+          ],
+          "destination": "KSMF",
+          "exit": "CSTRO",
+          "waypoints": "LADYJ4 CSTRO NURAY SUUTR4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA"
+            }
+          ],
+          "destination": "KSMF",
+          "exit": "CSTRO",
+          "waypoints": "LADYJ4 CSTRO NURAY SUUTR4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "ASA"
+            }
+          ],
+          "destination": "KSEA",
+          "exit": "CSTRO",
+          "waypoints": "LADYJ4 CSTRO SHIMR LKV HAWKZ8"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA"
+            }
+          ],
+          "destination": "KSEA",
+          "exit": "CSTRO",
+          "waypoints": "LADYJ4 CSTRO SHIMR LKV HAWKZ8"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SKW"
+            }
+          ],
+          "destination": "KSEA",
+          "exit": "CSTRO",
+          "waypoints": "LADYJ4 CSTRO SHIMR LKV HAWKZ8"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL"
+            }
+          ],
+          "destination": "KSEA",
+          "exit": "CSTRO",
+          "waypoints": "LADYJ4 CSTRO SHIMR LKV HAWKZ8"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL",
+              "fleet": "short"
+            }
+          ],
+          "destination": "KSEA",
+          "exit": "CSTRO",
+          "waypoints": "LADYJ4 CSTRO SHIMR LKV HAWKZ8"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA"
+            }
+          ],
+          "destination": "KOAK",
+          "exit": "COREZ",
+          "waypoints": "LADYJ4 COREZ RGOOD EMZOH4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "FDX",
+              "fleet": "long"
+            }
+          ],
+          "destination": "KOAK",
+          "exit": "COREZ",
+          "waypoints": "LADYJ4 COREZ RGOOD EMZOH4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "N",
+              "fleet": "fastGA"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "LAS",
+          "waypoints": "LAS SSKII4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "LAS",
+          "waypoints": "LAS SSKII4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "LAS",
+          "waypoints": "LAS SSKII4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "FFT"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "LAS",
+          "waypoints": "LAS SSKII4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "LAS",
+          "waypoints": "LAS SSKII4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "LAS",
+          "waypoints": "LAS J146 DICEE BUMMP SSKII4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "LAS",
+          "waypoints": "LAS J146 DICEE BUMMP SSKII4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "LAS",
+          "waypoints": "LAS J146 DICEE BUMMP SSKII4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL"
+            }
+          ],
+          "destination": "KEWR",
+          "exit": "LAS",
+          "waypoints": "LAS J146 DICEE J146 DVC GLD KD60A OVR DSM EVOTE NELLS KEEHO J584 SLT FQM3"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL"
+            }
+          ],
+          "destination": "KIAD",
+          "exit": "BEALE",
+          "waypoints": "BEALE J146 DVC HLC STJ SPI J80 VHP APE MGW GIBBZ6"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "ASA"
+            }
+          ],
+          "destination": "KIAD",
+          "exit": "BEALE",
+          "waypoints": "BEALE J146 DVC HLC STJ SPI J80 VHP APE MGW GIBBZ6"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL",
+              "fleet": "long"
+            }
+          ],
+          "destination": "KORD",
+          "exit": "BEALE",
+          "waypoints": "OSHNN1 BEALE J146 DVC PUB HYS IRK BENKY6"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL",
+              "fleet": "long"
+            }
+          ],
+          "destination": "KORD",
+          "exit": "BEALE",
+          "waypoints": "OSHNN1 BEALE J146 DVC PUB HYS IRK BENKY6"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "BAW",
+              "fleet": "long"
+            }
+          ],
+          "destination": "EGLL",
+          "exit": "BEALE",
+          "waypoints": "BEALE J146 DVC"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AFR",
+              "fleet": "lax"
+            }
+          ],
+          "destination": "EGLL",
+          "exit": "BEALE",
+          "waypoints": "BEALE J146 DVC"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SAS"
+            }
+          ],
+          "destination": "ENGM",
+          "exit": "BEALE",
+          "waypoints": "BEALE J146 DVC"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "KLM",
+              "fleet": "long"
+            }
+          ],
+          "destination": "EHAM",
+          "exit": "BEALE",
+          "waypoints": "BEALE J146 DVC"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL",
+              "fleet": "long"
+            }
+          ],
+          "destination": "KORD",
+          "exit": "CLEEE",
+          "waypoints": "CLEEE PKE J96 LANCY ABQ BVO KK45G SHIRE KK51K SCOTO KI60Q KI63S SLT FQM3"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL",
+              "fleet": "short"
+            }
+          ],
+          "destination": "KBWI",
+          "exit": "CLEEE",
+          "waypoints": "CLEEE PKE J96 LANCY ABQ BVO SGF FAM PXV J78 HVQ CACYE RAVNN9"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SWA"
+            }
+          ],
+          "destination": "KPHX",
+          "exit": "CNERY",
+          "waypoints": "CNERY BLH HYDRR1"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL"
+            }
+          ],
+          "destination": "KORD",
+          "exit": "CLEEE",
+          "waypoints": "DOTSS2 CLEEE PKE J96 IRK BENKY6"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            }
+          ],
+          "destination": "KORD",
+          "exit": "CLEEE",
+          "waypoints": "DOTSS2 CLEEE PKE J96 IRK BENKY6"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            }
+          ],
+          "destination": "KPHX",
+          "exit": "CNERY",
+          "waypoints": "CNERY BLH HYDRR1"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL"
+            }
+          ],
+          "destination": "KDFW",
+          "exit": "CNERY",
+          "waypoints": "CNERY BLH J169 TFD J50 SSO J4 INK GEEKY SOCKK4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UPS"
+            }
+          ],
+          "destination": "KDFW",
+          "exit": "CNERY",
+          "waypoints": "CNERY BLH J169 TFD J50 SSO J4 INK GEEKY SOCKK4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "FFT"
+            }
+          ],
+          "destination": "KDFW",
+          "exit": "CNERY",
+          "waypoints": "CNERY BLH J169 TFD J50 SSO J4 INK GEEKY SOCKK4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL"
+            }
+          ],
+          "destination": "KDFW",
+          "exit": "CNERY",
+          "waypoints": "CNERY BLH J169 TFD J50 SSO J4 INK GEEKY SOCKK4"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL"
+            }
+          ],
+          "destination": "KPHX",
+          "exit": "CNERY",
+          "waypoints": "CNERY BLH HYDRR1"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "ASA"
+            }
+          ],
+          "destination": "MMPR",
+          "exit": "OTAYY",
+          "waypoints": "PNDAH2 OTAYY TIJ UT4 LMM UJ3 MZT J141 OBRUG OBRU1B"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL",
+              "fleet": "b73x"
+            }
+          ],
+          "destination": "MMPR",
+          "exit": "OTAYY",
+          "waypoints": "PNDAH2 OTAYY TIJ UT4 LMM UJ3 MZT J141 OBRUG OBRU1B"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AAL",
+              "fleet": "short"
+            }
+          ],
+          "destination": "MMPR",
+          "exit": "OTAYY",
+          "waypoints": "PNDAH2 OTAYY TIJ UT4 LMM UJ3 MZT J141 OBRUG OBRU1B"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "ASA"
+            }
+          ],
+          "destination": "MMMX",
+          "exit": "TCATE",
+          "waypoints": "PNDAH2 TCATE PPE UJ7 HMO UT18 NABAS UT49 DGO UJ5 ZCL UT130 DARAN DARAN3A"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL",
+              "fleet": "short"
+            }
+          ],
+          "destination": "MMMX",
+          "exit": "TCATE",
+          "waypoints": "PNDAH2 TCATE PPE UJ7 HMO UT18 NABAS UT49 DGO UJ5 ZCL UT130 DARAN DARAN3A"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "AMX",
+              "fleet": "b73x"
+            }
+          ],
+          "destination": "MMMX",
+          "exit": "TCATE",
+          "waypoints": "PNDAH2 TCATE PPE UJ7 HMO UT18 NABAS UT49 DGO UJ5 ZCL UT130 DARAN DARAN3A"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "VOI"
+            }
+          ],
+          "destination": "MMMX",
+          "exit": "TCATE",
+          "waypoints": "PNDAH2 TCATE PPE UJ7 HMO UT18 NABAS UT49 DGO UJ5 ZCL UT130 DARAN DARAN3A"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "VIV"
+            }
+          ],
+          "destination": "MMMX",
+          "exit": "TCATE",
+          "waypoints": "PNDAH2 TCATE PPE UJ7 HMO UT18 NABAS UT49 DGO UJ5 ZCL UT130 DARAN DARAN3A"
+        }
+      ]
+    }
+  },
+  "inbound_flows": {
+    "ANJLL4": {
+      "arrivals": [
+        {
+          "spawn": "GLESN",
+          "waypoint_actions": { "ANJLL": "ho" },
+          "flight_strip_route": "ANJLL4",
+          "star": "ANJLL4",
+          "initial_controller": "C37",
+          "initial_altitude": 25000,
+          "initial_speed": 310,
+          "expect_approach": null,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "ACA",
+                "airport": "CYYZ"
+              },
+              {
+                "icao": "BOX",
+                "airport": "EDDF"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KMSP"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KDTW"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KSLC"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "JBU",
+                "airport": "KBUF"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KBNA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KPHL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "VIR",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "BAW",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "AFR",
+                "fleet": "lax",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DLH",
+                "fleet": "a388",
+                "airport": "EDDM"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KHDN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSLC"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ANJLL4/HLYWD1.FINAL": {
+      "arrivals": [
+        {
+          "spawn": "BOYEL",
+          "waypoint_actions": { "CRCUS": "ho/clearapp" },
+          "flight_strip_route": "ANJLL4",
+          "star": "ANJLL4",
+          "initial_controller": "2F",
+          "initial_altitude": 16000,
+          "initial_speed": 280,
+          "scratchpad": "I5L",
+          "expect_approach": "I5L",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "ACA",
+                "airport": "CYYZ"
+              },
+              {
+                "icao": "BOX",
+                "airport": "EDDF"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KMSP"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KDTW"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KSLC"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "JBU",
+                "airport": "KBUF"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KBNA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KPHL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "VIR",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "BAW",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "AFR",
+                "fleet": "lax",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DLH",
+                "fleet": "a388",
+                "airport": "EDDM"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KHDN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSLC"
+              }
+            ]
+          }
+        },
+        {
+          "spawn": "NEILE",
+          "waypoint_actions": { "SEAVU": "ho/clearapp" },
+          "flight_strip_route": "HLYWD1",
+          "star": "HLYWD1",
+          "initial_controller": "2F",
+          "initial_altitude": 16000,
+          "initial_speed": 280,
+          "scratchpad": "I5L",
+          "expect_approach": "I5L",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KATL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDFW"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPHX"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KIAH"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KELP"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSAT"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KTPA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KFLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAH"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "BIGBR3": {
+      "arrivals": [
+        {
+          "waypoints": "ANJLL/a24000-29000/s280 KAOSS/a19000-23000/ho TOLLA/a14000-17000 SLACR/a15000- BIGBR/a13000-14000",
+          "runway_waypoints": {
+            "KLAX": {
+              "6L": "BIGBR/a13000-14000 DRYSS/a10000-12000 TOMYS/a9000+ CLIFY/a7000/s220 HNCHE SASSI/a7000/s210/h251",
+              "7R": "BIGBR/a13000-14000 LADDD/a10000-12000 JOELZ/a8000-9000 NORML/a6000+/s220 WNDFL/a6000/h251"
+            }
+          },
+          "star": "BIGBR3",
+          "is_rnav": true,
+          "initial_controller": "C37",
+          "initial_altitude": 29000,
+          "initial_speed": 310,
+          "expect_approach": null,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "ACA",
+                "airport": "CYYZ"
+              },
+              {
+                "icao": "BOX",
+                "airport": "EDDF"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KMSP"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KDTW"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KSLC"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "JBU",
+                "airport": "KBUF"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KBNA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KPHL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "VIR",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "BAW",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "AFR",
+                "fleet": "lax",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DLH",
+                "fleet": "a388",
+                "airport": "EDDM"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KHDN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSLC"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "BIGBR3_FINAL": {
+      "arrivals": [
+        {
+          "waypoints": "BIGBR/a13000-14000 DRYSS/a10000-12000 TOMYS/a9000+ CLIFY/a7000/s220/ho HNCHE SASSI/a7000/s210/h251",
+          "star_feeds": ["ANJLL4", "BIGBR3", "MDNYT2"],
+          "star": "BIGBR3",
+          "is_rnav": true,
+          "initial_controller": "2F",
+          "initial_altitude": 13000,
+          "initial_speed": 280,
+          "scratchpad": "I6L",
+          "expect_approach": "I6L",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "ACA",
+                "airport": "CYYZ"
+              },
+              {
+                "icao": "BOX",
+                "airport": "EDDF"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KMSP"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KDTW"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KSLC"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "JBU",
+                "airport": "KBUF"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "JBU",
+                "airport": "KFLL"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KBNA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KPHL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "VIR",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "BAW",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "AFR",
+                "fleet": "lax",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DLH",
+                "fleet": "a388",
+                "airport": "EDDM"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KHDN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSLC"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "BRUEN2": {
+      "arrivals": [
+        {
+          "spawn": "AVATR",
+          "waypoint_actions": { "TRUBL": "ho" },
+          "star": "BRUEN2",
+          "is_rnav": true,
+          "initial_controller": "C39",
+          "initial_altitude": 29000,
+          "initial_speed": 310,
+          "expect_approach": null,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KATL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDFW"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPHX"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KIAH"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KELP"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSAT"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KTPA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KFLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAH"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "BRUEN2_FINAL": {
+      "arrivals": [
+        {
+          "waypoints": "SHRTZ/a13000-14000 LADDD/a10000-12000 JOELZ/a8000-9000 NORML/a6000+/s220/ho WNDFL/a6000/s210 NIKEY/h251",
+          "star_feeds": ["BASET5", "BRUEN2", "DIRBY2", "GOATZ2", "HLYWD1", "OLAAA2", "SEAVU2", "SNSTT2"],
+          "star": "BRUEN2",
+          "is_rnav": true,
+          "initial_controller": "2F",
+          "initial_altitude": 13000,
+          "initial_speed": 280,
+          "scratchpad": "I7R",
+          "expect_approach": "I7R",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KATL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDFW"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPHX"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KIAH"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KELP"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSAT"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KTPA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KFLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAH"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "EMMLN3": {
+      "arrivals": [
+        {
+          "waypoints": "EMMLN N034.20.14.854,W117.16.35.031/ho CAPTZ/a10000 RRIZE/a8100 PDZ/a6000 RNDAL/a6000/h250",
+          "star": "EMMLN3",
+          "initial_controller": "3N",
+          "initial_altitude": 10000,
+          "initial_speed": 310,
+          "expect_approach": null,
+          "airports": ["KHHR"],
+          "airlines": {
+            "KHHR": [
+              {
+                "icao": "N",
+                "airport": "KBVU"
+              },
+              {
+                "icao": "N",
+                "airport": "KVGT"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "GOATZ2/OLAAA2": {
+      "arrivals": [
+        {
+          "waypoints": "SHHOW/a12000 ZAPPP/a9000+ BUFIE/a8000-/s210/ho SLI/a7000/s210 TRNDO/a5000/s210",
+          "star": "GOATZ2",
+          "is_rnav": true,
+          "initial_controller": "4Y",
+          "initial_altitude": 12000,
+          "initial_speed": 250,
+          "scratchpad": "I5L",
+          "expect_approach": "I5L",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "QFA",
+                "fleet": "lax",
+                "airport": "YSSY"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "b763",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "FJI",
+                "fleet": "a359",
+                "airport": "NFFN"
+              },
+              {
+                "icao": "HAL",
+                "fleet": "long",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "HAL",
+                "fleet": "A21N",
+                "airport": "PHLI"
+              },
+              {
+                "icao": "ANZ",
+                "fleet": "long",
+                "airport": "NZAA"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "long",
+                "airport": "NZAA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b3xm",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "SWA",
+                "fleet": "etops",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "SWA",
+                "fleet": "etops",
+                "airport": "PHTO"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "a321",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "HAL",
+                "fleet": "long",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "HAL",
+                "fleet": "long",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b3xm",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "AFR",
+                "fleet": "long",
+                "airport": "NTAA"
+              },
+              {
+                "icao": "THT",
+                "airport": "NTAA"
+              }
+            ]
+          }
+        },
+        {
+          "spawn": "PESOZ",
+          "waypoint_actions": { "MADOW": "ho" },
+          "star": "OLAAA2",
+          "is_rnav": true,
+          "initial_controller": "4Y",
+          "initial_altitude": 10000,
+          "initial_speed": 210,
+          "scratchpad": "I5L",
+          "expect_approach": "I5L",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMPR"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "AMX",
+                "fleet": "b73x",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "AMX",
+                "fleet": "b73x",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMPR"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMZO"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMZH"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "AVA",
+                "fleet": "shortBus",
+                "airport": "MROC"
+              },
+              {
+                "icao": "TAI",
+                "fleet": "lax",
+                "airport": "MSLP"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMMY"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMAS"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "GOATZ2/OLAAA2_FINAL": {
+      "arrivals": [
+        {
+          "waypoints": "SHHOW/a12000 ZAPPP/a9000 BUFIE/a8000-/s210/ho SLI/a7000/s210 TRNDO/a5000/s210",
+          "star": "GOATZ2",
+          "is_rnav": true,
+          "initial_controller": "4Y",
+          "initial_altitude": 12000,
+          "initial_speed": 250,
+          "scratchpad": "I5L",
+          "expect_approach": "I5L",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "QFA",
+                "fleet": "lax",
+                "airport": "YSSY"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "b763",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "FJI",
+                "fleet": "a359",
+                "airport": "NFFN"
+              },
+              {
+                "icao": "HAL",
+                "fleet": "long",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "HAL",
+                "fleet": "A21N",
+                "airport": "PHLI"
+              },
+              {
+                "icao": "ANZ",
+                "fleet": "long",
+                "airport": "NZAA"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "long",
+                "airport": "NZAA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b3xm",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "SWA",
+                "fleet": "etops",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "SWA",
+                "fleet": "etops",
+                "airport": "PHTO"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "a321",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "HAL",
+                "fleet": "long",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "HAL",
+                "fleet": "long",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b3xm",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "AFR",
+                "fleet": "long",
+                "airport": "NTAA"
+              },
+              {
+                "icao": "THT",
+                "airport": "NTAA"
+              }
+            ]
+          }
+        },
+        {
+          "spawn": "PESOZ",
+          "waypoint_actions": { "MADOW": "ho" },
+          "star": "OLAAA2",
+          "is_rnav": true,
+          "initial_controller": "4Y",
+          "initial_altitude": 10000,
+          "initial_speed": 210,
+          "scratchpad": "I5L",
+          "expect_approach": "I5L",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMPR"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "AMX",
+                "fleet": "b73x",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "AMX",
+                "fleet": "b73x",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMPR"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMZO"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMZH"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "AVA",
+                "fleet": "shortBus",
+                "airport": "MROC"
+              },
+              {
+                "icao": "TAI",
+                "fleet": "lax",
+                "airport": "MSLP"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMMY"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMAS"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "HLYWD1": {
+      "arrivals": [
+        {
+          "waypoints": "N034.03.39.218,W116.43.12.471 AVATR/a19000-24000/ho DAAAY/a17000+ WADUP/a15000+ NEILE/a14000+ SEAVU/a12000-14000/s270",
+          "star": "HLYWD1",
+          "is_rnav": true,
+          "initial_controller": "C39",
+          "initial_altitude": 25000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KATL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDFW"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPHX"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KIAH"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KELP"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSAT"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KTPA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KFLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAH"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "RYDRR2": {
+      "arrivals": [
+        {
+          "spawn": "GNZZO",
+          "waypoint_actions": { "RYDRR": "ho" },
+          "star": "RYDRR2",
+          "is_rnav": true,
+          "initial_controller": "C14",
+          "initial_altitude": 13000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "EVA",
+                "fleet": "b77w",
+                "airport": "RCTP"
+              },
+              {
+                "icao": "PAL",
+                "fleet": "long",
+                "airport": "RPLL"
+              },
+              {
+                "icao": "SWA",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "SWA",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "SWA",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "SWA",
+                "airport": "PHLI"
+              },
+              {
+                "icao": "DAL",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "DAL",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "DAL",
+                "airport": "PHLI"
+              },
+              {
+                "icao": "AAL",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "AAL",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "UAL",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "UAL",
+                "airport": "PHLI"
+              },
+              {
+                "icao": "UAL",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "UAL",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "KAL",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "AAR",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CPA",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CAL",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CAL",
+                "fleet": "cargo",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "CLX",
+                "airport": "VHHH"
+              },
+              {
+                "icao": "CKS",
+                "fleet": "long",
+                "airport": "PANC"
+              },
+              {
+                "icao": "EVA",
+                "fleet": "cargo",
+                "airport": "RCTP"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "IRNMN2/RYDRR2_FINAL": {
+      "arrivals": [
+        {
+          "spawn": "BAYST",
+          "waypoint_actions": { "JUUSE": "ho" },
+          "star": "IRNMN2",
+          "is_rnav": true,
+          "initial_controller": "2Z",
+          "initial_altitude": 9000,
+          "initial_speed": 240,
+          "scratchpad": "I4R",
+          "expect_approach": "I4R",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "EVA",
+                "fleet": "b77w",
+                "airport": "RCTP"
+              },
+              {
+                "icao": "PAL",
+                "fleet": "long",
+                "airport": "RPLL"
+              },
+              {
+                "icao": "SWA",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "SWA",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "SWA",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "SWA",
+                "airport": "PHLI"
+              },
+              {
+                "icao": "DAL",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "DAL",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "DAL",
+                "airport": "PHLI"
+              },
+              {
+                "icao": "AAL",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "AAL",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "UAL",
+                "airport": "PHKO"
+              },
+              {
+                "icao": "UAL",
+                "airport": "PHLI"
+              },
+              {
+                "icao": "UAL",
+                "airport": "PHOG"
+              },
+              {
+                "icao": "UAL",
+                "airport": "PHNL"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "ANA",
+                "fleet": "b789",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "JAL",
+                "fleet": "long",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "NCA",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "PAC",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "QTR",
+                "fleet": "a359",
+                "airport": "OTHH"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "SIA",
+                "fleet": "b777",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KRNO"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KEUG"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KOAK"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "UAE",
+                "fleet": "a388",
+                "airport": "OMDB"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b772",
+                "airport": "VHHH"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b772",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "KAL",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "AAR",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CPA",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CAL",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CAL",
+                "fleet": "cargo",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "CLX",
+                "airport": "VHHH"
+              },
+              {
+                "icao": "CKS",
+                "fleet": "long",
+                "airport": "PANC"
+              },
+              {
+                "icao": "EVA",
+                "fleet": "cargo",
+                "airport": "RCTP"
+              }
+            ]
+          }
+        },
+        {
+          "spawn": "BAYST",
+          "waypoint_actions": { "JUUSE": "ho" },
+          "star": "IRNMN2",
+          "is_rnav": true,
+          "initial_controller": "2Z",
+          "initial_altitude": 9000,
+          "initial_speed": 240,
+          "scratchpad": "R25",
+          "expect_approach": "R25",
+          "airports": ["KHHR"],
+          "airlines": {
+            "KHHR": [
+              {
+                "icao": "N",
+                "fleet": "fastGA",
+                "airport": "KMMH"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "IRNMN2": {
+      "arrivals": [
+        {
+          "spawn": "BIKNG",
+          "waypoint_actions": { "RUNNN": "ho" },
+          "star": "IRNMN2",
+          "is_rnav": true,
+          "initial_controller": "C13",
+          "initial_altitude": 18000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airports": ["KHHR", "KLAX"],
+          "airlines": {
+            "KHHR": [
+              {
+                "icao": "N",
+                "fleet": "fastGA",
+                "airport": "KMMH"
+              }
+            ],
+            "KLAX": [
+              {
+                "icao": "ASA",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "ANA",
+                "fleet": "b789",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "JAL",
+                "fleet": "long",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "NCA",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "PAC",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "QTR",
+                "fleet": "a359",
+                "airport": "OTHH"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "SIA",
+                "fleet": "b777",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KRNO"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KEUG"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KOAK"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "UAE",
+                "fleet": "a388",
+                "airport": "OMDB"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b772",
+                "airport": "VHHH"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b772",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "KAL",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "AAR",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CPA",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CAL",
+                "fleet": "cargo",
+                "airport": "PANC"
+              },
+              {
+                "icao": "CAL",
+                "fleet": "cargo",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "CLX",
+                "airport": "VHHH"
+              },
+              {
+                "icao": "CKS",
+                "fleet": "long",
+                "airport": "PANC"
+              },
+              {
+                "icao": "EVA",
+                "fleet": "cargo",
+                "airport": "RCTP"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "MDNYT2.ANJLL": {
+      "arrivals": [
+        {
+          "waypoints": "ANJLL/a24000-29000/s280 KAOSS/a19000-23000/ho TOLLA/a14000-17000 SLACR/a15000-  BIGBR/a13000-14000 MDNYT/a10000-13000 DOWNE DOYRS/a10000+ CLIFY/a8000-10000/s230 HNCHE SASSI/a7000/s210 SHIPM/h251",
+          "star": "MDNYT2",
+          "is_rnav": true,
+          "initial_controller": "C37",
+          "initial_altitude": 25000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "ACA",
+                "airport": "CYYZ"
+              },
+              {
+                "icao": "BOX",
+                "airport": "EDDF"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KMSP"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KDTW"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KSLC"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KJFK"
+              },
+              {
+                "icao": "JBU",
+                "airport": "KBUF"
+              },
+              {
+                "icao": "JBU",
+                "fleet": "long",
+                "airport": "KBOS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KBNA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KPHL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDCA"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KLAS"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KIAD"
+              },
+              {
+                "icao": "UAL",
+                "airport": "KORD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "VIR",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "BAW",
+                "fleet": "long",
+                "airport": "EGLL"
+              },
+              {
+                "icao": "AFR",
+                "fleet": "lax",
+                "airport": "LFPG"
+              },
+              {
+                "icao": "DLH",
+                "fleet": "a388",
+                "airport": "EDDM"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KHDN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSLC"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "MDNYT2.HLYWD": {
+      "arrivals": [
+        {
+          "waypoints": "AVATR/a24000-29000/s280 TRUBL/a19000-23000/ho EMMMY/a14000-17000 WHDDN/a15000- SHRTZ/a13000-14000 MDNYT/a10000-13000 DOWNE DOYRS/a10000+ CLIFY/a8000-10000/s230 HNCHE SASSI/a7000/s210 SHIPM/h251",
+          "star": "MDNYT2",
+          "is_rnav": true,
+          "initial_controller": "C39",
+          "initial_altitude": 25000,
+          "initial_speed": 280,
+          "expect_approach": null,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "DAL",
+                "fleet": "long",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KATL"
+              },
+              {
+                "icao": "DAL",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KATL"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KDFW"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPHX"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KMSY"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KIAH"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KABQ"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KTUS"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KELP"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSAT"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KMCO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KTPA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KFLL"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KIAH"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "MDNYT2.SNSTT": {
+      "arrivals": [
+        {
+          "waypoints": "LAHVA/a17000/ho LAAMP/a15000-17000/s280 SNDDR/a15000 SHRTZ/a13000-14000 MDNYT/a10000-13000 DOWNE DOYRS/a10000+ CLIFY/a8000-10000/s230 HNCHE SASSI/a7000/s210 SHIPM/h251",
+          "star": "MDNYT2",
+          "is_rnav": true,
+          "initial_controller": "C30",
+          "initial_altitude": 17000,
+          "initial_speed": 310,
+          "expect_approach": null,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMPR"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "AMX",
+                "fleet": "b73x",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "AMX",
+                "fleet": "b73x",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMPR"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMZO"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMZH"
+              },
+              {
+                "icao": "ASA",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "AVA",
+                "fleet": "shortBus",
+                "airport": "MROC"
+              },
+              {
+                "icao": "TAI",
+                "fleet": "lax",
+                "airport": "MSLP"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMSD"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "MMUN"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMGL"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMMY"
+              },
+              {
+                "icao": "VOI",
+                "airport": "MMMX"
+              },
+              {
+                "icao": "VIV",
+                "airport": "MMAS"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "MDNYT2_FINAL": {
+      "arrivals": [
+        {
+          "waypoints": "DOWNE DOYRS/a10000+ N034.00.05.149,W118.23.43.471/ho CLIFY/a8000-10000/s230 HNCHE SASSI/a7000/s210 SHIPM/h251",
+          "star_feeds": [
+            "BASET5",
+            "BIGBR3",
+            "BOGET2",
+            "BRUEN2",
+            "DIRBY2",
+            "GOATZ2",
+            "HUULL2",
+            "KIMMO3",
+            "LEENA8",
+            "MDNYT2",
+            "OLAAA2",
+            "RYDRR2",
+            "VISTA3",
+            "WAYVE1"
+          ],
+          "star": "MDNYT2",
+          "is_rnav": true,
+          "initial_controller": "2F",
+          "initial_altitude": 13000,
+          "initial_speed": 280,
+          "scratchpad": "I6R",
+          "expect_approach": "I6R",
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "SWA",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "AAL",
+                "airport": "KRAP"
+              },
+              {
+                "icao": "AAY",
+                "airport": "KCYS"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ZUUMA4": {
+      "arrivals": [
+        {
+          "waypoints": "DANYY/a14000-17000 N034.26.44.264,W119.06.31.882/ho ZUUMA/a9000-11000/s250 DEEZY/a8000+/s220 WAKER/a6000/s210",
+          "star": "ZUUMA4",
+          "is_rnav": true,
+          "initial_controller": "C13",
+          "initial_altitude": 16000,
+          "initial_speed": 280,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "ASA",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "ANA",
+                "fleet": "b789",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "JAL",
+                "fleet": "long",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "NCA",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "PAC",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "QTR",
+                "fleet": "a359",
+                "airport": "OTHH"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "SIA",
+                "fleet": "b777",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KRNO"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KEUG"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KOAK"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "UAE",
+                "fleet": "a388",
+                "airport": "OMDB"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b772",
+                "airport": "VHHH"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b772",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ZUUMA4_FINAL": {
+      "arrivals": [
+        {
+          "waypoints": "DANYY/a14000-17000 N034.22.07.752,W119.02.54.929/ho ZUUMA/a9000-11000/s250 DEEZY/a8000+/s220 WAKER/a6000/s210",
+          "star_feeds": ["BAYST1", "IRNMN2", "MOOR4", "SADDE8", "ZUUMA4"],
+          "star": "ZUUMA4",
+          "is_rnav": true,
+          "initial_controller": "C13",
+          "initial_altitude": 14000,
+          "initial_speed": 310,
+          "airports": ["KLAX"],
+          "airlines": {
+            "KLAX": [
+              {
+                "icao": "ASA",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "ASA",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "ANA",
+                "fleet": "b789",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "DAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "AAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "JAL",
+                "fleet": "long",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "NCA",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "PAC",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "QTR",
+                "fleet": "a359",
+                "airport": "OTHH"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "SIA",
+                "fleet": "b777",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KRNO"
+              },
+              {
+                "icao": "SKW",
+                "fleet": "long",
+                "airport": "KEUG"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KSJC"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KOAK"
+              },
+              {
+                "icao": "SWA",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "UAE",
+                "fleet": "a388",
+                "airport": "OMDB"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b772",
+                "airport": "VHHH"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "b772",
+                "airport": "RJAA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KPDX"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "UAL",
+                "fleet": "short",
+                "airport": "KSFO"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "default_scenario": "LAX - West Flow",
+  "name": "Los Angeles Area",
+  "scenarios": {
+    "LAX - East Flow": {
+      "arrival_runways": [
+        {
+          "airport": "KLAX",
+          "runway": "6L"
+        },
+        {
+          "airport": "KLAX",
+          "runway": "7R"
+        },
+        {
+          "airport": "KHHR",
+          "runway": "7"
+        }
+      ],
+      "inbound_rates": {
+        "BIGBR3": {
+          "KLAX": 10
+        },
+        "BRUEN2": {
+          "KLAX": 10
+        },
+        "ZUUMA4": {
+          "KLAX": 10
+        },
+        "EMMLN3": {
+          "KHHR": 4
+        }
+      },
+      "configuration": "2E",
+      "default_maps": ["201S LAAB LE SCT"],
+      "wind": {
+        "direction": "30-120",
+        "speed": "10+"
+      }
+    },
+    "LAX - West Flow": {
+      "arrival_runways": [
+        {
+          "airport": "KLAX",
+          "runway": "24R",
+          "go_around": {
+            "altitude": 4000,
+            "handoff_controller": "6N",
+            "heading": 271
+          }
+        },
+        {
+          "airport": "KLAX",
+          "runway": "25L",
+          "go_around": {
+            "altitude": 4000,
+            "handoff_controller": "6S",
+            "heading": 236
+          }
+        },
+        {
+          "airport": "KHHR",
+          "runway": "25"
+        }
+      ],
+      "inbound_rates": {
+        "ANJLL4": {
+          "KLAX": 25
+        },
+        "GOATZ2/OLAAA2": {
+          "KLAX": 11
+        },
+        "HLYWD1": {
+          "KLAX": 25
+        },
+        "IRNMN2": {
+          "KLAX": 25,
+          "KHHR": 2
+        },
+        "RYDRR2": {
+          "KLAX": 5
+        }
+      },
+      "configuration": "2W",
+      "default_maps": ["200S LAAB LW SCT"],
+      "departure_runways": [
+        {
+          "airport": "KLAX",
+          "rate": 20,
+          "runway": "25R"
+        },
+        {
+          "airport": "KLAX",
+          "rate": 20,
+          "runway": "24L"
+        },
+        {
+          "airport": "KLAX",
+          "rate": 3,
+          "runway": "25L"
+        }
+      ],
+      "wind": {
+        "direction": "200-360",
+        "speed": "10+"
+      }
+    },
+    "LAX - Over Ocean Flow": {
+      "arrival_runways": [
+        {
+          "airport": "KLAX",
+          "runway": "6R"
+        },
+        {
+          "airport": "KLAX",
+          "runway": "6L"
+        },
+        {
+          "airport": "KHHR",
+          "runway": "7"
+        }
+      ],
+      "inbound_rates": {
+        "MDNYT2.HLYWD": {
+          "KLAX": 5
+        },
+        "MDNYT2.ANJLL": {
+          "KLAX": 5
+        },
+        "MDNYT2.SNSTT": {
+          "KLAX": 5
+        },
+        "ZUUMA4": {
+          "KLAX": 5
+        },
+        "EMMLN3": {
+          "KHHR": 3
+        }
+      },
+      "configuration": "M6R",
+      "default_maps": ["202S LAAB LO SCT"],
+      "wind": {
+        "direction": "60-239",
+        "speed": "7+"
+      }
+    },
+    "LAX - Over Ocean Final": {
+      "center": "N033.56.33.635,W118.24.39.226",
+      "arrival_runways": [
+        {
+          "airport": "KLAX",
+          "runway": "6R"
+        },
+        {
+          "airport": "KLAX",
+          "runway": "6L"
+        }
+      ],
+      "inbound_rates": {
+        "MDNYT2_FINAL": {
+          "KLAX": 10
+        },
+        "ZUUMA4_FINAL": {
+          "KLAX": 5
+        }
+      },
+      "configuration": "MID",
+      "default_maps": ["202S LAAB LO SCT"],
+      "wind": {
+        "direction": "60-239",
+        "speed": "7+"
+      }
+    },
+    "LAX - West Final": {
+      "arrival_runways": [
+        {
+          "airport": "KLAX",
+          "runway": "24R",
+          "go_around": {
+            "altitude": 4000,
+            "handoff_controller": "6N",
+            "heading": 271
+          }
+        },
+        {
+          "airport": "KLAX",
+          "runway": "25L",
+          "go_around": {
+            "altitude": 4000,
+            "handoff_controller": "6S",
+            "heading": 236
+          }
+        },
+        {
+          "airport": "KHHR",
+          "runway": "25"
+        }
+      ],
+      "inbound_rates": {
+        "ANJLL4/HLYWD1.FINAL": {
+          "KLAX": 35
+        },
+        "GOATZ2/OLAAA2_FINAL": {
+          "KLAX": 6
+        },
+        "IRNMN2/RYDRR2_FINAL": {
+          "KLAX": 15,
+          "KHHR": 2
+        }
+      },
+      "configuration": "L2W",
+      "range": 20,
+      "default_maps": ["200S LAAB LW SCT"],
+      "departure_runways": [
+        {
+          "airport": "KLAX",
+          "rate": 20,
+          "runway": "25R"
+        },
+        {
+          "airport": "KLAX",
+          "rate": 20,
+          "runway": "24L"
+        },
+        {
+          "airport": "KLAX",
+          "rate": 3,
+          "runway": "25L"
+        }
+      ],
+      "wind": {
+        "direction": "200-360",
+        "speed": "10+"
+      }
+    },
+    "LAX - East Final": {
+      "arrival_runways": [
+        {
+          "airport": "KLAX",
+          "runway": "6L"
+        },
+        {
+          "airport": "KLAX",
+          "runway": "7R"
+        },
+        {
+          "airport": "KHHR",
+          "runway": "7"
+        }
+      ],
+      "inbound_rates": {
+        "BIGBR3_FINAL": {
+          "KLAX": 10
+        },
+        "BRUEN2_FINAL": {
+          "KLAX": 10
+        },
+        "ZUUMA4_FINAL": {
+          "KLAX": 10
+        }
+      },
+      "configuration": "L2E",
+      "default_maps": ["201S LAAB LE SCT"],
+      "wind": {
+        "direction": "30-120",
+        "speed": "10+"
+      }
+    }
+  }
+}

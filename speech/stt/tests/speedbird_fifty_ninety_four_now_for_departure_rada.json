@@ -1,0 +1,72 @@
+{
+  "time": "2026-11-22T20:26:57.527574282Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "SUBGOFIBLPQH7IXI75K5JFS5QT",
+  "transcript": "speedbird fifty ninety four now for departure radar contact turn right direct to nudi climb maintain one six sixteen thousand",
+  "retry_transcript": "speedbird fifty ninety four now for departure radar contact turn right direct to nudi climb and maintain one six sixteen thousand",
+  "whisper_duration_ms": 271.106,
+  "audio_duration_ms": 6600,
+  "processor": "GPU: NVIDIA GeForce RTX 4080 SUPER (16045MB)",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0",
+  "callsign": "JIA5094",
+  "command": "RDNUTIY C160",
+  "stt_aircraft": {
+    "Blue Streak 50 94": {
+      "Callsign": "JIA5094",
+      "AircraftType": "CRJ9",
+      "Fixes": {
+        "Coupon": "COUPN",
+        "Norfolk": "KORF",
+        "Nutty": "NUTIY",
+        "Scotty P": "SCTYP"
+      },
+      "SID": "NUTIY1",
+      "Route": [
+        "SCTYP",
+        "NUTIY",
+        "COUPN",
+        "KCLT"
+      ],
+      "Altitude": 1558,
+      "Heading": 227,
+      "Speed": 174,
+      "State": "departure",
+      "ControllerFrequency": "1G",
+      "TrackingController": "1G"
+    },
+    "november two six two alpha tango": {
+      "Callsign": "N262AT",
+      "LastAddressed": true,
+      "Fixes": {
+        "Hampton Roads Executive": "KPVG",
+        "Williamsburg Jamestown": "KJGG"
+      },
+      "CandidateApproaches": {
+        "RNAV Runway 28": "R28"
+      },
+      "CandidateVisualApproaches": {
+        "visual approach runway two eight": "28",
+        "visual runway two eight": "28",
+        "visual two eight": "28"
+      },
+      "ApproachFixes": {
+        "R28": {
+          "Foxei": "FOXEI",
+          "Jajae": "JAJAE",
+          "Yinuk": "YINUK"
+        }
+      },
+      "Altitude": 4337,
+      "Heading": 182,
+      "Speed": 125,
+      "State": "vfr flight following",
+      "ControllerFrequency": "1W",
+      "LAHSORunways": [
+        "2",
+        "20"
+      ]
+    }
+  },
+  "report": "2026-11-22/202657.527-1949"
+}

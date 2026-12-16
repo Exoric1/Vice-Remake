@@ -1,0 +1,2600 @@
+{
+  "artcc": "ZFW",
+  "area": "Bonham",
+  "name": "Bonham",
+  "airports": {
+    "KDFW": {
+      "approaches": {
+        "I7L": {
+          "cifp_id": "I17L"
+        },
+        "I7C": {
+          "cifp_id": "IC17"
+        }
+      }
+    },
+    "KOKC": {
+      "approaches": {
+        "I7L": {
+          "cifp_id": "I17L"
+        }
+      }
+    },
+    "KTKI": { "vfr": { "random_routes": { "rate": 1 } } },
+    "KDUA": { "vfr": { "random_routes": { "rate": 2 } } },
+    "KADM": { "vfr": { "random_routes": { "rate": 1 } } },
+    "KMLC": { "vfr": { "random_routes": { "rate": 1 } } },
+    "KFSM": { "vfr": { "random_routes": { "rate": 2 } } },
+    "KSNL": { "vfr": { "random_routes": { "rate": 1 } } },
+    "KOUN": { "vfr": { "random_routes": { "rate": 1 } } },
+    "KLAW": { "vfr": { "random_routes": { "rate": 1 } } }
+  },
+  "default_scenario": "ZFW 42 - Decod-High",
+  "scenarios": {
+    "ZFW 42 - Decod-High": {
+      "configuration": "C42",
+      "default_map_group": "ZFW",
+      "departure_runways": [],
+      "arrival_runways": [
+        {
+          "airport": "KDFW",
+          "runway": "17L"
+        }
+      ],
+      "inbound_rates": {
+        "CDS-TXK": {
+          "overflights": 5
+        },
+        "FZT-TUL": {
+          "overflights": 5
+        },
+        "SEEVR4-RRNET": {
+          "KDFW": 20
+        },
+        "SEEVR4-FEWWW": {
+          "KDFW": 20
+        }
+      }
+    },
+    "ZFW 50 - McAlester-High": {
+      "configuration": "C50",
+      "default_map_group": "ZFW",
+      "departure_runways": [],
+      "arrival_runways": [
+        {
+          "airport": "KOKC",
+          "runway": "17L"
+        }
+      ],
+      "inbound_rates": {
+        "RIFFL3-DWINE": {
+          "KOKC": 7
+        },
+        "TIKYS-SGF": {
+          "overflights": 7
+        },
+        "BYP-BUM": {
+          "overflights": 7
+        },
+        "LIT-CRUSR": {
+          "overflights": 7
+        },
+        "COODY-FUZ": {
+          "overflights": 7
+        },
+        "BVO-FUZ": {
+          "overflights": 7
+        },
+        "LIT-WADAT": {
+          "overflights": 7
+        },
+        "CRUSR-MEMFS": {
+          "overflights": 7
+        }
+      }
+    },
+    "ZFW 48 - Ardmore-High": {
+      "configuration": "C48",
+      "default_map_group": "ZFW",
+      "departure_runways": [],
+      "arrival_runways": [
+        {
+          "airport": "KDFW",
+          "runway": "17L"
+        }
+      ],
+      "inbound_rates": {
+        "West-East 1": {
+          "overflights": 3
+        },
+        "West-East 2": {
+          "overflights": 3
+        },
+        "East-West 1": {
+          "overflights": 3
+        },
+        "East-West 2": {
+          "overflights": 3
+        },
+        "South-North 1": {
+          "overflights": 4
+        },
+        "South-North 2": {
+          "overflights": 4
+        },
+        "AKUNA9-MLC": {
+          "overflights": 8
+        },
+        "BLECO8-TUL": {
+          "overflights": 4
+        },
+        "GRABE8-EAKER": {
+          "overflights": 5
+        },
+        "LOWGN8-ROLLS": {
+          "overflights": 5
+        },
+        "BLECO8-TSDEL3": {
+          "overflights": 3
+        }
+      }
+    },
+    "Bonham Specialty Combined": {
+      "configuration": "T50",
+      "default_map_group": "ZFW",
+      "departure_runways": [],
+      "arrival_runways": [
+        {
+          "airport": "KDFW",
+          "runway": "17L"
+        },
+        {
+          "airport": "KDFW",
+          "runway": "17C"
+        },
+        {
+          "airport": "KOKC",
+          "runway": "17L"
+        }
+      ],
+      "inbound_rates": {
+        "CDS-TXK": {
+          "overflights": 1
+        },
+        "FZT-TUL": {
+          "overflights": 1
+        },
+        "SEEVR4-RRNET": {
+          "KDFW": 6
+        },
+        "SEEVR4-FEWWW": {
+          "KDFW": 7
+        },
+        "RIFFL3-DWINE": {
+          "KOKC": 2
+        },
+        "AKUNA-SGF": {
+          "overflights": 1
+        },
+        "BYP-TUL": {
+          "overflights": 1
+        },
+        "LIT-CRUSR": {
+          "overflights": 1
+        },
+        "COODY-FUZ": {
+          "overflights": 1
+        },
+        "BVO-FUZ": {
+          "overflights": 1
+        },
+        "LIT-WADAT": {
+          "overflights": 1
+        },
+        "CRUSR-MEMFS": {
+          "overflights": 1
+        },
+        "West-East 1": {
+          "overflights": 1
+        },
+        "West-East 2": {
+          "overflights": 1
+        },
+        "East-West 3": {
+          "overflights": 1
+        },
+        "East-West 4": {
+          "overflights": 1
+        },
+        "South-North 1": {
+          "overflights": 1
+        },
+        "South-North 2": {
+          "overflights": 2
+        },
+        "AKUNA9-MLC": {
+          "overflights": 3
+        },
+        "BLECO8-TUL": {
+          "overflights": 2
+        },
+        "GRABE8-EAKER": {
+          "overflights": 2
+        },
+        "LOWGN8-ROLLS": {
+          "overflights": 2
+        },
+        "BLECO8-TSDEL3": {
+          "overflights": 1
+        }
+      }
+    }
+  },
+  "inbound_flows": {
+    "AKUNA9-MLC": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMDW",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSDF",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDTW",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KFWA",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSTL",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSGF",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KCOU",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "EGLL",
+              "icao": "BAW"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KTYS",
+              "icao": "JIA"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 35000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "AKUNA/c23000 N033.45.18.319,W096.37.34.284/ho TIKYS MLC FSM/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMDW",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSDF",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDTW",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KFWA",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSTL",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSGF",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KCOU",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "EGLL",
+              "icao": "BAW"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KTYS",
+              "icao": "JIA"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 33000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "AKUNA/c23000 N033.45.18.319,W096.37.34.284/ho TIKYS MLC FSM/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMDW",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSDF",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDTW",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KFWA",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSTL",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSGF",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KCOU",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KXNA",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KFSM",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KTYS",
+              "icao": "JIA"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 31000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "AKUNA/c23000 N033.45.18.319,W096.37.34.284/ho TIKYS MLC FSM/delete"
+        }
+      ]
+    },
+    "BLECO8-TUL": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMSP",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMSP",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KOMA",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMCI",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDSM",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KFSD",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 31000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "BLECO/c23000 N033.47.53.899,W097.04.03.209/ho ZEMMA TUL/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMSP",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMSP",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KOMA",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KMCI",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDSM",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KFSD",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 33000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "BLECO/c23000 N033.47.53.899,W097.04.03.209/ho ZEMMA TUL/delete"
+        }
+      ]
+    },
+    "BLECO8-TSDEL3": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KOKC",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KOKC",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KOKC",
+              "icao": "SKW"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 22000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "BLECO N033.47.53.899,W097.04.03.209 ZEMMA/d11000/s280/a19000- FIGET/d10000/s280/a11000-17000 TSDEL/d04000/s250/a10000-15000 WAYMN CROPE/s210/a4000/delete"
+        }
+      ]
+    },
+    "GRABE8-EAKER": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KTUL",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KTUL",
+              "icao": "ENY"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 27000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "GRABE/c23000 N033.46.33.864,W096.50.11.160/ho EAKER N035.00.27.452,W096.18.44.450/d10000 N035.42.29.061,W096.00.19.885/delete TUL"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KTUL",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KTUL",
+              "icao": "ENY"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 29000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "GRABE/c23000 N033.46.33.864,W096.50.11.160/ho EAKER N035.00.27.452,W096.18.44.450/d10000 N035.42.29.061,W096.00.19.885/delete TUL"
+        }
+      ]
+    },
+    "LOWGN8-ROLLS": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "CYYC",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSEA",
+              "icao": "ASA"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KBIL",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KPDX",
+              "icao": "ASA"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 30000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "LOWGN/c23000 N033.45.54.725,W097.13.13.981/ho ADM MRMAC ROLLS/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "CYYC",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSEA",
+              "icao": "ASA"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KBIL",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KPDX",
+              "icao": "ASA"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 32000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "LOWGN/c23000 N033.45.54.725,W097.13.13.981/ho ADM MRMAC ROLLS/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "CYYC",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KDEN",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KSEA",
+              "icao": "ASA"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KBIL",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KPDX",
+              "icao": "ASA"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 34000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "LOWGN/c23000 N033.45.54.725,W097.13.13.981/ho ADM MRMAC ROLLS/delete"
+        }
+      ]
+    },
+    "West-East 1": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KSAN",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KPHX",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMEM",
+              "icao": "FDX"
+            }
+          ],
+          "initial_altitude": 31000,
+          "assigned_altitude": 31000,
+          "initial_controller": "47",
+          "initial_speed": 300,
+          "waypoints": "CDS N034.16.30.705,W098.28.25.270/ho ADM PGO LITTR/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KSAN",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KPHX",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMEM",
+              "icao": "FDX"
+            }
+          ],
+          "initial_altitude": 33000,
+          "assigned_altitude": 33000,
+          "initial_controller": "47",
+          "initial_speed": 300,
+          "waypoints": "CDS N034.16.30.705,W098.28.25.270/ho ADM PGO LITTR/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KSAN",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KPHX",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMEM",
+              "icao": "FDX"
+            }
+          ],
+          "initial_altitude": 35000,
+          "assigned_altitude": 35000,
+          "initial_controller": "47",
+          "initial_speed": 300,
+          "waypoints": "CDS N034.16.30.705,W098.28.25.270/ho ADM PGO LITTR/delete"
+        }
+      ]
+    },
+    "West-East 2": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "PANC",
+              "arrival_airport": "KMIA",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "PANC",
+              "arrival_airport": "KMIA",
+              "icao": "CKS"
+            },
+            {
+              "departure_airport": "KSLC",
+              "arrival_airport": "KMCO",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMCO",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMCO",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMIA",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "MDPC",
+              "icao": "UAL"
+            }
+          ],
+          "initial_altitude": 31000,
+          "assigned_altitude": 31000,
+          "initial_controller": "49",
+          "initial_speed": 300,
+          "waypoints": "IFI N035.22.38.734,W097.23.49.019/ho AXXEE EIC/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "PANC",
+              "arrival_airport": "KMIA",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "PANC",
+              "arrival_airport": "KMIA",
+              "icao": "CKS"
+            },
+            {
+              "departure_airport": "KSLC",
+              "arrival_airport": "KMCO",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMCO",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMCO",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMIA",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "MDPC",
+              "icao": "UAL"
+            }
+          ],
+          "initial_altitude": 33000,
+          "assigned_altitude": 33000,
+          "initial_controller": "49",
+          "initial_speed": 300,
+          "waypoints": "IFI N035.22.38.734,W097.23.49.019/ho AXXEE EIC/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "PANC",
+              "arrival_airport": "KMIA",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "PANC",
+              "arrival_airport": "KMIA",
+              "icao": "CKS"
+            },
+            {
+              "departure_airport": "KSLC",
+              "arrival_airport": "KMCO",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMCO",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMCO",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "KMIA",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KDEN",
+              "arrival_airport": "MDPC",
+              "icao": "UAL"
+            }
+          ],
+          "initial_altitude": 35000,
+          "assigned_altitude": 35000,
+          "initial_controller": "49",
+          "initial_speed": 300,
+          "waypoints": "IFI N035.22.38.734,W097.23.49.019/ho AXXEE EIC/delete"
+        }
+      ]
+    },
+    "East-West 1": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KCHS",
+              "arrival_airport": "KLAX",
+              "icao": "MXY"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KONT",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": 30000,
+          "assigned_altitude": 30000,
+          "initial_controller": "42",
+          "initial_speed": 300,
+          "waypoints": "ELD N033.53.49.362,W095.43.24.089/ho ADM LTS TXO/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KCHS",
+              "arrival_airport": "KLAX",
+              "icao": "MXY"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KONT",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "42",
+          "initial_speed": 300,
+          "waypoints": "ELD N033.53.49.362,W095.43.24.089/ho ADM LTS TXO/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KCHS",
+              "arrival_airport": "KLAX",
+              "icao": "MXY"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KONT",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "42",
+          "initial_speed": 300,
+          "waypoints": "ELD N033.53.49.362,W095.43.24.089/ho ADM LTS TXO/delete"
+        }
+      ]
+    },
+    "East-West 2": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAX",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "JBU"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KSMF",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 30000,
+          "assigned_altitude": 30000,
+          "initial_controller": "90",
+          "initial_speed": 300,
+          "waypoints": "MLU SLR N033.14.28.359,W095.48.22.368/ho PLEBS LBB/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAX",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "JBU"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KSMF",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "42",
+          "initial_speed": 300,
+          "waypoints": "MLU SLR N033.14.28.359,W095.48.22.368/ho PLEBS LBB/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAX",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "JBU"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KSMF",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "42",
+          "initial_speed": 300,
+          "waypoints": "MLU SLR N033.14.28.359,W095.48.22.368/ho PLEBS LBB/delete"
+        }
+      ]
+    },
+    "East-West 3": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KCHS",
+              "arrival_airport": "KLAX",
+              "icao": "MXY"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KONT",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": 30000,
+          "assigned_altitude": 30000,
+          "initial_controller": "90",
+          "initial_speed": 300,
+          "waypoints": "ELD TXK/ho ADM LTS TXO/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KCHS",
+              "arrival_airport": "KLAX",
+              "icao": "MXY"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KONT",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "90",
+          "initial_speed": 300,
+          "waypoints": "ELD TXK/ho ADM LTS TXO/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KCHS",
+              "arrival_airport": "KLAX",
+              "icao": "MXY"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KONT",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "90",
+          "initial_speed": 300,
+          "waypoints": "ELD TXK/ho ADM LTS TXO/delete"
+        }
+      ]
+    },
+    "East-West 4": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAX",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "JBU"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KSMF",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 30000,
+          "assigned_altitude": 30000,
+          "initial_controller": "90",
+          "initial_speed": 300,
+          "waypoints": "MLU SLR/ho PLEBS LBB/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAX",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "JBU"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KSMF",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "90",
+          "initial_speed": 300,
+          "waypoints": "MLU SLR/ho PLEBS LBB/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAX",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMIA",
+              "arrival_airport": "KLAX",
+              "icao": "GTI"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KPHX",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "JBU"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KLAS",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KSMF",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "90",
+          "initial_speed": 300,
+          "waypoints": "MLU SLR/ho PLEBS LBB/delete"
+        }
+      ]
+    },
+    "South-North 1": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KDEN",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KDEN",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KCOS",
+              "icao": "ASH"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KCOS",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KMTJ",
+              "icao": "ASH"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KSEA",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KSEA",
+              "icao": "ASA"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "PANC",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "PANC",
+              "icao": "CPA"
+            }
+          ],
+          "initial_altitude": 30000,
+          "assigned_altitude": 30000,
+          "initial_controller": "46",
+          "initial_speed": 300,
+          "waypoints": "DOLEY N032.54.20.700,W096.51.15.979/ho MRMAC ROLLS/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KDEN",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KDEN",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KCOS",
+              "icao": "ASH"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KCOS",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KMTJ",
+              "icao": "ASH"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KSEA",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KSEA",
+              "icao": "ASA"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "PANC",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "PANC",
+              "icao": "CPA"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "46",
+          "initial_speed": 300,
+          "waypoints": "DOLEY N032.54.20.700,W096.51.15.979/ho MRMAC ROLLS/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KDEN",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KDEN",
+              "icao": "FFT"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KCOS",
+              "icao": "ASH"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KCOS",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KMTJ",
+              "icao": "ASH"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KSEA",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KSEA",
+              "icao": "ASA"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "PANC",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "PANC",
+              "icao": "CPA"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "46",
+          "initial_speed": 300,
+          "waypoints": "DOLEY N032.54.20.700,W096.51.15.979/ho MRMAC ROLLS/delete"
+        }
+      ]
+    },
+    "South-North 2": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMSP",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMSP",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMCI",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "CYYC",
+              "icao": "ACA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "CYYC",
+              "icao": "ROU"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KMDW",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KIND",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KIND",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KSDF",
+              "icao": "UPS"
+            }
+          ],
+          "initial_altitude": 31000,
+          "assigned_altitude": 31000,
+          "initial_controller": "46",
+          "initial_speed": 300,
+          "waypoints": "KLNGR FUZ/ho DWINE TUL/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMSP",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMSP",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMCI",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "CYYC",
+              "icao": "ACA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "CYYC",
+              "icao": "ROU"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KMDW",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KIND",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KIND",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KSDF",
+              "icao": "UPS"
+            }
+          ],
+          "initial_altitude": 33000,
+          "assigned_altitude": 33000,
+          "initial_controller": "46",
+          "initial_speed": 300,
+          "waypoints": "KLNGR FUZ/ho DWINE TUL/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMSP",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMSP",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KMCI",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "CYYC",
+              "icao": "ACA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "CYYC",
+              "icao": "ROU"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "ENY"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KMDW",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KIND",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KIND",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KSDF",
+              "icao": "UPS"
+            }
+          ],
+          "initial_altitude": 35000,
+          "assigned_altitude": 35000,
+          "initial_controller": "46",
+          "initial_speed": 300,
+          "waypoints": "KLNGR FUZ/ho DWINE TUL/delete"
+        }
+      ]
+    },
+    "SEEVR4-RRNET": {
+      "arrivals": [
+        {
+          "waypoints": "KOMMA/ho RRNET PLEZE CHMLI JUSST SWTCH/s290/a24000-30000 THEMM/s290/a21000+ SEEVR/s270/a13000-16000 BRDJE/s250/a11000-12000 NUSSS/s250/a8000-10000 YAHBT/s230/a6000/delete",
+          "star": "SEEVR4",
+          "flight_strip_route": "/. SEEVR4",
+          "initial_controller": "M22",
+          "initial_altitude": 34000,
+          "initial_speed": 300,
+          "assigned_altitude": 34000,
+          "airports": ["KDFW"],
+          "airlines": {
+            "KDFW": [
+              {
+                "icao": "AAL",
+                "types": ["B738"],
+                "airport": "KJFK"
+              },
+              {
+                "icao": "AAL",
+                "types": ["A321"],
+                "airport": "KBOS"
+              },
+              {
+                "icao": "AAL",
+                "types": ["B738"],
+                "airport": "KDCA"
+              },
+              {
+                "icao": "DAL",
+                "types": ["A320"],
+                "airport": "KATL"
+              },
+              {
+                "icao": "UAL",
+                "types": ["A319"],
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "types": ["A320"],
+                "airport": "KORD"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "SEEVR4-FEWWW": {
+      "arrivals": [
+        {
+          "star": "SEEVR4",
+          "waypoints": "MEEOW/ho FEWWW PROWD LETHR NECKK/s290/a24000-30000 SAYLR/s290/a21000+ SEEVR/s270/a13000-16000 BRDJE/s250/a11000-12000 NUSSS/s250/a8000-10000 YAHBT/s230/a6000/delete",
+          "flight_strip_route": "/. SEEVR4",
+          "initial_controller": "M22",
+          "initial_altitude": 34000,
+          "initial_speed": 300,
+          "assigned_altitude": 34000,
+          "airports": ["KDFW"],
+          "airlines": {
+            "KDFW": [
+              {
+                "icao": "AAL",
+                "types": ["B738"],
+                "airport": "KJFK"
+              },
+              {
+                "icao": "AAL",
+                "types": ["A321"],
+                "airport": "KBOS"
+              },
+              {
+                "icao": "AAL",
+                "types": ["B738"],
+                "airport": "KDCA"
+              },
+              {
+                "icao": "DAL",
+                "types": ["A320"],
+                "airport": "KATL"
+              },
+              {
+                "icao": "UAL",
+                "types": ["A319"],
+                "airport": "KEWR"
+              },
+              {
+                "icao": "UAL",
+                "types": ["A320"],
+                "airport": "KORD"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "CDS-TXK": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KSAN",
+              "arrival_airport": "KMCO",
+              "icao": "N",
+              "fleet": "fastGA"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMCO",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMCO",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMIA",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KPHX",
+              "arrival_airport": "KATL",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "48",
+          "initial_speed": 300,
+          "waypoints": "CDS N033.52.05.500,W096.37.35.300/ho TXK ELD MHZ MERDN/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KSAN",
+              "arrival_airport": "KMCO",
+              "icao": "N",
+              "fleet": "fastGA"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMCO",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMCO",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KMIA",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KPHX",
+              "arrival_airport": "KATL",
+              "icao": "AAL"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "48",
+          "initial_speed": 300,
+          "waypoints": "CDS N033.52.05.500,W096.37.35.300/ho TXK ELD MHZ MERDN/delete"
+        }
+      ]
+    },
+    "FZT-TUL": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KHOU",
+              "arrival_airport": "KMSP",
+              "icao": "N",
+              "fleet": "fastGA"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KMSP",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KIAH",
+              "arrival_airport": "KOMA",
+              "icao": "SKW"
+            },
+            {
+              "departure_airport": "KAUS",
+              "arrival_airport": "KDSM",
+              "icao": "AAY"
+            },
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KMSP",
+              "icao": "DAL"
+            }
+          ],
+          "initial_altitude": 31000,
+          "assigned_altitude": 31000,
+          "initial_controller": "46",
+          "initial_speed": 300,
+          "waypoints": "FZT SLR/ho TUL/delete"
+        }
+      ]
+    },
+    "RIFFL3-DWINE": {
+      "arrivals": [
+        {
+          "waypoints": "LITTR N034.59.50.428,W094.33.16.325/ho KOMMA KLUBB DWINE/s280/a19000+ DIMPL/s280/a11000-17000 RIFFL/s250/a10000-15000 FAKEY  AACES/a6000/delete",
+          "star": "RIFFL3",
+          "flight_strip_route": "/. RIFFL3",
+          "initial_controller": "M22",
+          "initial_altitude": 30000,
+          "initial_speed": 300,
+          "assigned_altitude": 30000,
+          "airports": ["KOKC"],
+          "airlines": {
+            "KOKC": [
+              {
+                "icao": "DAL",
+                "types": ["B738"],
+                "airport": "KATL"
+              },
+              {
+                "icao": "SWA",
+                "types": ["B738"],
+                "airport": "KATL"
+              },
+              {
+                "icao": "ENY",
+                "types": ["E75L"],
+                "airport": "KMIA"
+              },
+              {
+                "icao": "FDX",
+                "types": ["B763"],
+                "airport": "KMEM"
+              },
+              {
+                "icao": "AAL",
+                "types": ["A320"],
+                "airport": "KCLT"
+              },
+              {
+                "icao": "SWA",
+                "types": ["B38M"],
+                "airport": "KMCO"
+              },
+              {
+                "icao": "SWA",
+                "types": ["B738"],
+                "airport": "KBNA"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "TIKYS-SGF": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "UAL"
+            }
+          ],
+          "initial_altitude": 31000,
+          "assigned_altitude": 31000,
+          "initial_controller": "48",
+          "initial_speed": 300,
+          "waypoints": "TIKYS N034.28.45.746,W096.05.36.346/ho MLC SGF/delete"
+        }
+      ]
+    },
+    "AKUNA-SGF": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KDFW",
+              "arrival_airport": "KORD",
+              "icao": "UAL"
+            }
+          ],
+          "initial_altitude": [15000, 16000, 17000, 18000],
+          "assigned_altitude": 35000,
+          "initial_controller": "53",
+          "initial_speed": 300,
+          "waypoints": "AKUNA/c23000 N033.45.18.319,W096.37.34.284/ho TIKYS MLC SGF/delete"
+        }
+      ]
+    },
+    "BYP-BUM": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KORD",
+              "icao": "ENY"
+            }
+          ],
+          "initial_altitude": 35000,
+          "assigned_altitude": 35000,
+          "initial_controller": "42",
+          "initial_speed": 300,
+          "waypoints": "BYP AXXEE/ho TUL BUM/delete"
+        }
+      ]
+    },
+    "BYP-TUL": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KSAT",
+              "arrival_airport": "KORD",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KORD",
+              "icao": "ENY"
+            }
+          ],
+          "initial_altitude": 35000,
+          "assigned_altitude": 35000,
+          "initial_controller": "46",
+          "initial_speed": 300,
+          "waypoints": "FUZ/ho BYP AXXEE TUL BUM/delete"
+        }
+      ]
+    },
+    "LIT-CRUSR": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KLAX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KABQ",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMEM",
+              "arrival_airport": "KLAX",
+              "icao": "FDX"
+            },
+            {
+              "departure_airport": "KBNA",
+              "arrival_airport": "KBUR",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 30000,
+          "assigned_altitude": 30000,
+          "initial_controller": "M22",
+          "initial_speed": 300,
+          "waypoints": "LIT KOMMA/ho KLUBB DWINE IRW CRUSR/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KLAX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KABQ",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMEM",
+              "arrival_airport": "KLAX",
+              "icao": "FDX"
+            },
+            {
+              "departure_airport": "KBNA",
+              "arrival_airport": "KBUR",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "M22",
+          "initial_speed": 300,
+          "waypoints": "LIT KOMMA/ho KLUBB DWINE IRW CRUSR/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KLAX",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSAN",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KMEM",
+              "arrival_airport": "KLAX",
+              "icao": "FDX"
+            },
+            {
+              "departure_airport": "KBNA",
+              "arrival_airport": "KBUR",
+              "icao": "SWA"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "M22",
+          "initial_speed": 300,
+          "waypoints": "LIT KOMMA/ho KLUBB DWINE IRW CRUSR/delete"
+        }
+      ]
+    },
+    "COODY-FUZ": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KORD",
+              "arrival_airport": "KIAH",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KORD",
+              "arrival_airport": "KIAH",
+              "icao": "UAL"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "K27",
+          "initial_speed": 300,
+          "waypoints": "COODY N036.17.43.600,W095.43.54.027/ho TUL DWINE ATOKA FUZ/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KORD",
+              "arrival_airport": "KIAH",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KORD",
+              "arrival_airport": "KIAH",
+              "icao": "UAL"
+            }
+          ],
+          "initial_altitude": 30000,
+          "assigned_altitude": 30000,
+          "initial_controller": "K27",
+          "initial_speed": 300,
+          "waypoints": "COODY N036.17.43.600,W095.43.54.027/ho TUL DWINE ATOKA FUZ/delete"
+        }
+      ]
+    },
+    "BVO-FUZ": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMSP",
+              "arrival_airport": "KIAH",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KMSP",
+              "arrival_airport": "KAUS",
+              "icao": "DAL"
+            }
+          ],
+          "initial_altitude": 32000,
+          "assigned_altitude": 32000,
+          "initial_controller": "K27",
+          "initial_speed": 300,
+          "waypoints": "BVO SEARS/ho DWINE ATOKA FUZ/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMSP",
+              "arrival_airport": "KIAH",
+              "icao": "UAL"
+            },
+            {
+              "departure_airport": "KMSP",
+              "arrival_airport": "KAUS",
+              "icao": "DAL"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "K27",
+          "initial_speed": 300,
+          "waypoints": "BVO SEARS/ho DWINE ATOKA FUZ/delete"
+        }
+      ]
+    },
+    "LIT-WADAT": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KMCO",
+              "arrival_airport": "KDEN",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KATL",
+              "arrival_airport": "KSLC",
+              "icao": "DAL"
+            }
+          ],
+          "initial_altitude": 34000,
+          "assigned_altitude": 34000,
+          "initial_controller": "M22",
+          "initial_speed": 300,
+          "waypoints": "LIT FSM/ho OKM SWO WADAT/delete"
+        }
+      ]
+    },
+    "CRUSR-MEMFS": {
+      "overflights": [
+        {
+          "airlines": [
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KATL",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KSAN",
+              "arrival_airport": "KBNA",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KPHX",
+              "arrival_airport": "KCLT",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "JBU"
+            }
+          ],
+          "initial_altitude": 31000,
+          "assigned_altitude": 31000,
+          "initial_controller": "49",
+          "initial_speed": 300,
+          "waypoints": "CRUSR IRW/ho FSM BEGEE MEMFS/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KATL",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KSAN",
+              "arrival_airport": "KBNA",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KPHX",
+              "arrival_airport": "KCLT",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "JBU"
+            }
+          ],
+          "initial_altitude": 33000,
+          "assigned_altitude": 33000,
+          "initial_controller": "49",
+          "initial_speed": 300,
+          "waypoints": "CRUSR IRW/ho FSM BEGEE MEMFS/delete"
+        },
+        {
+          "airlines": [
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KATL",
+              "icao": "DAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KATL",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KSAN",
+              "arrival_airport": "KBNA",
+              "icao": "SWA"
+            },
+            {
+              "departure_airport": "KPHX",
+              "arrival_airport": "KCLT",
+              "icao": "AAL"
+            },
+            {
+              "departure_airport": "KLAX",
+              "arrival_airport": "KJFK",
+              "icao": "JBU"
+            }
+          ],
+          "initial_altitude": 35000,
+          "assigned_altitude": 35000,
+          "initial_controller": "49",
+          "initial_speed": 300,
+          "waypoints": "CRUSR IRW/ho FSM BEGEE MEMFS/delete"
+        }
+      ]
+    }
+  }
+}

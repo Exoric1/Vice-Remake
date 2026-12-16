@@ -1,0 +1,48 @@
+{
+  "time": "2026-11-22T20:26:29.970960287Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "SUBGOFIBLPQH7IXI75K5JFS5QT",
+  "transcript": "november two six two alfa tango go ahead",
+  "retry_transcript": "november two six two alfa tango go ahead",
+  "whisper_duration_ms": 157.773,
+  "audio_duration_ms": 2760,
+  "processor": "GPU: NVIDIA GeForce RTX 4080 SUPER (16045MB)",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0",
+  "callsign": "N262AT",
+  "command": "GA",
+  "stt_aircraft": {
+    "november two six two alpha tango": {
+      "Callsign": "N262AT",
+      "Fixes": {
+        "Hampton Roads Executive": "KPVG",
+        "Williamsburg Jamestown": "KJGG"
+      },
+      "CandidateApproaches": {
+        "RNAV Runway 28": "R28"
+      },
+      "CandidateVisualApproaches": {
+        "visual approach runway two eight": "28",
+        "visual runway two eight": "28",
+        "visual two eight": "28"
+      },
+      "ApproachFixes": {
+        "R28": {
+          "Foxei": "FOXEI",
+          "Jajae": "JAJAE",
+          "Yinuk": "YINUK"
+        }
+      },
+      "Altitude": 4575,
+      "Heading": 179,
+      "Speed": 126,
+      "State": "vfr flight following",
+      "ControllerFrequency": "1W",
+      "LAHSORunways": [
+        "2",
+        "20"
+      ]
+    }
+  },
+  "report": "2026-11-22/202629.970-1947"
+}

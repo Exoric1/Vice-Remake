@@ -1,0 +1,65 @@
+{
+  "time": "2026-11-24T23:56:55.920549224Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "ROX2I5JLUSEB2GDNOA5FODE6LD",
+  "transcript": "united five heavy a canne approach expect vectors for the ias rate two eight right approach reduce speed to two five zero then descend maintain seven thousand",
+  "retry_transcript": "united five heavy academic approach expect vectors to the ias rate two eight right approach reduce speed to two five zero then descend maintain seven thousand",
+  "whisper_duration_ms": 930.716,
+  "audio_duration_ms": 7496,
+  "processor": "CPU: windows/amd64 (16 cores)",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0",
+  "callsign": "UAL5",
+  "command": "EI8R S250 TD70",
+  "stt_aircraft": {
+    "United five": {
+      "Callsign": "UAL5",
+      "AircraftType": "A21N",
+      "Fixes": {
+        "Academy": "KAAC",
+        "Adcock": "ADCOK",
+        "Barts": "BARTS",
+        "Gray": "GRAYY",
+        "Rusty": "RUSTY",
+        "TULSA": "TUL",
+        "Woody": "WOODY"
+      },
+      "CandidateApproaches": {
+        "ILS Runway 28R": "I8R",
+        "RNAV Runway 28R": "R8R"
+      },
+      "CandidateVisualApproaches": {
+        "visual approach runway two eight right": "28R",
+        "visual runway two eight right": "28R",
+        "visual two eight right": "28R"
+      },
+      "ApproachFixes": {
+        "I8R": {
+          "Adcock": "ADCOK",
+          "Gray": "GRAYY",
+          "Rusty": "RUSTY",
+          "Woody": "WOODY"
+        },
+        "R8R": {
+          "Adcock": "ADCOK",
+          "Gray": "GRAYY",
+          "Rusty": "RUSTY",
+          "Woody": "WOODY"
+        }
+      },
+      "AssignedApproach": "ILS Runway 28R",
+      "Route": [
+        "BARTS",
+        "TUL",
+        "KAAC"
+      ],
+      "Altitude": 10000,
+      "Heading": 160,
+      "Speed": 235,
+      "State": "arrival",
+      "ControllerFrequency": "1F",
+      "TrackingController": "1F"
+    }
+  },
+  "report": "2026-11-24/235655.920-1"
+}

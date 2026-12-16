@@ -1,0 +1,146 @@
+{
+  "time": "2026-11-22T21:09:57.237138165Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "SUBGOFIBLPQH7IXI75K5JFS5QT",
+  "transcript": "Denver fifty two twelve Wilmington approach expect the visual two four cleared to topsy descend and maintain three thousand",
+  "retry_transcript": "Denver Fifty Two Twelve Bilington approach expect the visual two four cleared direct to topsy descend and maintain three thousand",
+  "whisper_duration_ms": 260.592,
+  "audio_duration_ms": 6344,
+  "processor": "GPU: NVIDIA GeForce RTX 4080 SUPER (16045MB)",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0",
+  "callsign": "EDV5212",
+  "command": "EVA24 DTOPSY D30",
+  "stt_aircraft": {
+    "Brickyard 44 23": {
+      "Callsign": "RPA4423",
+      "AircraftType": "E75L",
+      "Fixes": {
+        "Sumly": "SUMLY",
+        "Topsy": "TOPSY",
+        "Wilmington": "KILM"
+      },
+      "CandidateApproaches": {
+        "ILS Z Runway 24": "IZ24",
+        "RNAV Runway 17": "R17",
+        "RNAV Runway 24": "R24"
+      },
+      "CandidateVisualApproaches": {
+        "visual approach runway one seven": "17",
+        "visual approach runway two four": "24",
+        "visual one seven": "17",
+        "visual runway one seven": "17",
+        "visual runway two four": "24",
+        "visual two four": "24"
+      },
+      "ApproachFixes": {
+        "IZ24": {
+          "Sumly": "SUMLY",
+          "Topsy": "TOPSY"
+        },
+        "R17": {
+          "Arede": "AREDE",
+          "Fear": "FEARR",
+          "Iluxy": "ILUXY",
+          "Winzer": "WNZER",
+          "turvy": "TURVY"
+        },
+        "R24": {
+          "Sumly": "SUMLY",
+          "Topsy": "TOPSY"
+        }
+      },
+      "AssignedApproach": "Visual Approach Runway 24",
+      "Route": [
+        "TOPSY",
+        "SUMLY",
+        "KILM"
+      ],
+      "Altitude": 7600,
+      "Heading": 187,
+      "Speed": 294,
+      "State": "arrival",
+      "ControllerFrequency": "1E",
+      "TrackingController": "1E",
+      "LAHSORunways": [
+        "6",
+        "24",
+        "17",
+        "35"
+      ]
+    },
+    "Endeavor 52 12": {
+      "Callsign": "EDV5212",
+      "AircraftType": "CRJ9",
+      "Fixes": {
+        "Wilmington": "KILM"
+      },
+      "CandidateApproaches": {
+        "ILS Z Runway 24": "IZ24",
+        "RNAV Runway 17": "R17",
+        "RNAV Runway 24": "R24"
+      },
+      "CandidateVisualApproaches": {
+        "visual approach runway one seven": "17",
+        "visual approach runway two four": "24",
+        "visual one seven": "17",
+        "visual runway one seven": "17",
+        "visual runway two four": "24",
+        "visual two four": "24"
+      },
+      "ApproachFixes": {
+        "IZ24": {
+          "Sumly": "SUMLY",
+          "Topsy": "TOPSY"
+        },
+        "R17": {
+          "Arede": "AREDE",
+          "Fear": "FEARR",
+          "Iluxy": "ILUXY",
+          "Winzer": "WNZER",
+          "turvy": "TURVY"
+        },
+        "R24": {
+          "Sumly": "SUMLY",
+          "Topsy": "TOPSY"
+        }
+      },
+      "Route": [
+        "KILM",
+        "KILM"
+      ],
+      "Altitude": 11000,
+      "Heading": 204,
+      "Speed": 340,
+      "State": "arrival",
+      "ControllerFrequency": "1E",
+      "TrackingController": "1E",
+      "LAHSORunways": [
+        "6",
+        "24",
+        "17",
+        "35"
+      ]
+    },
+    "Piedmont 60 89": {
+      "Callsign": "PDT6089",
+      "LastAddressed": true,
+      "AircraftType": "E145",
+      "Fixes": {
+        "Awk-nee": "OKNEE",
+        "Wilmington": "KILM"
+      },
+      "Route": [
+        "OKNEE",
+        "KCLT"
+      ],
+      "Altitude": 2055,
+      "Heading": 279,
+      "Speed": 207,
+      "State": "departure",
+      "ControllerFrequency": "1E",
+      "TrackingController": "1E"
+    }
+  },
+  "report": "2026-11-22/210957.237-2023"
+}

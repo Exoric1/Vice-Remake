@@ -1,0 +1,153 @@
+{
+  "control_positions": {
+    "1W": {
+      "callsign": "AVL_W_APP",
+      "frequency": 124650,
+      "radio_name": "Asheville Approach"
+    },
+    "1E": {
+      "callsign": "AVL_E_APP",
+      "frequency": 125800,
+      "radio_name": "Asheville Approach"
+    },
+    "1T": {
+      "callsign": "AVL_TWR",
+      "frequency": 121100,
+      "radio_name": "Asheville Tower"
+    }
+  },
+  "facility_adaptations": {
+    "lists": { "ssa": { "system_altimeter": "KAVL" } },
+    "configurations": {
+      "STD": {
+        "inbound_assignments": {
+          "BARRD": "1W",
+          "JAKIB": "1E",
+          "LEAVI": "1E",
+          "OBURY": "1E",
+          "PUPDG": "1W",
+          "TUSRE": "1E"
+        },
+        "departure_assignments": {
+          "KAVL": "1W"
+        },
+        "default_consolidation": {
+          "1W": ["1E"]
+        }
+      }
+    },
+    "center": "KAVL",
+    "radar_sites": {
+      "AVL": {
+        "char": "A",
+        "position": "35.436115,-82.542046",
+        "elevation": 2164,
+        "primary_range": 100,
+        "secondary_range": 150,
+        "silence_angle": 50.4,
+        "slope_angle": 0.3
+      }
+    },
+    "scratchpads": {
+      "VXV": "VXV",
+      "SOT": "SOT",
+      "BZM": "BZM",
+      "SPA": "SPA",
+      "IRQ": "IRQ",
+      "MHONY": "MHO",
+      "JJENY": "JEN"
+    },
+    "significant_points": {
+      "BZM": {},
+      "IRQ": {},
+      "JJENY": {},
+      "MHONY": {},
+      "SOT": {},
+      "SPA": {},
+      "VXV": {}
+    },
+    "video_map_file": "videomaps/ZTL-stars.mappack",
+    "coordination_fixes": {
+      "LEAVI": [
+        {
+          "type": "route",
+          "to": "AVL",
+          "from": "ZTL"
+        }
+      ],
+      "JAKIB": [
+        {
+          "type": "route",
+          "to": "AVL",
+          "from": "ZTL"
+        }
+      ],
+      "TUSRE": [
+        {
+          "type": "route",
+          "to": "AVL",
+          "from": "ZTL"
+        }
+      ],
+      "OBURY": [
+        {
+          "type": "route",
+          "to": "AVL",
+          "from": "ZTL"
+        }
+      ],
+      "PUPDG": [
+        {
+          "type": "route",
+          "to": "AVL",
+          "from": "ZTL"
+        }
+      ],
+      "BARRD": [
+        {
+          "type": "route",
+          "to": "AVL",
+          "from": "ZTL"
+        }
+      ]
+    },
+    "areas": {
+      "1": {
+        "video_maps": [
+          "AVL CLASS C / SECTORS",
+          "AVL SECTORS",
+          "AVL AIRSPACE",
+          "AVL RNAV (GPS) RWY 17/35 APPROACHES",
+          "AVL TOWER",
+          "RUNWAY 17",
+          "RUNWAY 35",
+          "AVL MINIMUM VECTORING ALTITUDES",
+          "AVL EMERGENCY OBSTRUCTION VIDEO MAP",
+          "AVL Cab"
+        ]
+      }
+    }
+  },
+  "handoff_ids": [
+    {
+      "id": "GSP",
+      "prefix": "1"
+    },
+    {
+      "id": "TRI",
+      "prefix": "2"
+    },
+    {
+      "id": "TYS",
+      "prefix": "3"
+    },
+    {
+      "id": "ZID",
+      "prefix": "I"
+    },
+    {
+      "id": "ZTL",
+      "prefix": "C"
+    }
+  ]
+}

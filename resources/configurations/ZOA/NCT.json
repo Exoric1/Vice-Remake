@@ -1,0 +1,3671 @@
+{
+  "control_positions": {
+    "1M": {
+      "callsign": "SJC_M_APP",
+      "frequency": 124525,
+      "radio_name": "NorCal Approach"
+    },
+    "1F": {
+      "callsign": "SJC_F_APP",
+      "frequency": 133000,
+      "radio_name": "NorCal Approach"
+    },
+    "1K": {
+      "callsign": "SJC_K_APP",
+      "frequency": 135200,
+      "radio_name": "NorCal Approach"
+    },
+    "1Q": {
+      "callsign": "SJC_Q_APP",
+      "frequency": 126475,
+      "radio_name": "NorCal Approach"
+    },
+    "1S": {
+      "callsign": "SJC_S_APP",
+      "frequency": 127150,
+      "radio_name": "NorCal Approach"
+    },
+    "1L": {
+      "callsign": "SJC_L_APP",
+      "frequency": 120100,
+      "radio_name": "NorCal Approach"
+    },
+    "1T": {
+      "callsign": "SJC_T_APP",
+      "frequency": 121300,
+      "radio_name": "NorCal Approach"
+    },
+    "2B": {
+      "callsign": "SFO_B_APP",
+      "frequency": 133950,
+      "radio_name": "NorCal Approach"
+    },
+    "2Z": {
+      "callsign": "SFO_Z_APP",
+      "frequency": 128325,
+      "radio_name": "NorCal Approach"
+    },
+    "2F": {
+      "callsign": "SFO_F_APP",
+      "frequency": 120350,
+      "radio_name": "NorCal Approach"
+    },
+    "2G": {
+      "callsign": "SFO_G_APP",
+      "frequency": 128575,
+      "radio_name": "NorCal Approach"
+    },
+    "2N": {
+      "callsign": "SFO_N_APP",
+      "frequency": 134500,
+      "radio_name": "NorCal Approach"
+    },
+    "2W": {
+      "callsign": "SFO_W_APP",
+      "frequency": 135650,
+      "radio_name": "NorCal Approach"
+    },
+    "3Y": {
+      "callsign": "OAK_Y_APP",
+      "frequency": 125100,
+      "radio_name": "NorCal Approach"
+    },
+    "3S": {
+      "callsign": "OAK_S_APP",
+      "frequency": 124800,
+      "radio_name": "NorCal Approach"
+    },
+    "3G": {
+      "callsign": "OAK_G_APP",
+      "frequency": 125350,
+      "radio_name": "NorCal Approach"
+    },
+    "3K": {
+      "callsign": "OAK_K_APP",
+      "frequency": 120950,
+      "radio_name": "NorCal Approach"
+    },
+    "3J": {
+      "callsign": "OAK_J_APP",
+      "frequency": 123850,
+      "radio_name": "NorCal Approach"
+    },
+    "3M": {
+      "callsign": "OAK_J_APP",
+      "frequency": 124400,
+      "radio_name": "NorCal Approach"
+    },
+    "4U": {
+      "callsign": "SFO_U_DEP",
+      "frequency": 135100,
+      "radio_name": "NorCal Departure"
+    },
+    "4Q": {
+      "callsign": "SFO_Q_DEP",
+      "frequency": 127975,
+      "radio_name": "NorCal Departure"
+    },
+    "4D": {
+      "callsign": "SFO_D_DEP",
+      "frequency": 127000,
+      "radio_name": "NorCal Departure"
+    },
+    "4F": {
+      "callsign": "SFO_F_DEP",
+      "frequency": 124325,
+      "radio_name": "NorCal Departure"
+    },
+    "4R": {
+      "callsign": "SFO_R_DEP",
+      "frequency": 120900,
+      "radio_name": "NorCal Departure"
+    },
+    "5P": {
+      "callsign": "SMF_P_APP",
+      "frequency": 123700,
+      "radio_name": "NorCal Approach"
+    },
+    "8S": {
+      "callsign": "RNO_S_APP",
+      "frequency": 119200,
+      "radio_name": "NorCal Approach"
+    },
+    "5E": {
+      "callsign": "SMF_E_APP",
+      "frequency": 125400,
+      "radio_name": "NorCal Approach"
+    },
+    "8N": {
+      "callsign": "RNO_N_APP",
+      "frequency": 126300,
+      "radio_name": "NorCal Approach"
+    },
+    "1J": {
+      "callsign": "SJC_TWR",
+      "frequency": 124000,
+      "radio_name": "San Jose Tower"
+    },
+    "2V": {
+      "callsign": "SFO_TWR",
+      "frequency": 120500,
+      "radio_name": "San Francisco Tower"
+    },
+    "3O": {
+      "callsign": "OAK_TWR",
+      "frequency": 118300,
+      "radio_name": "Oakland Tower"
+    },
+    "8R": {
+      "callsign": "RNO_TWR",
+      "frequency": 118700,
+      "radio_name": "Reno Tower"
+    },
+    "5V": {
+      "callsign": "SMF_TWR",
+      "frequency": 125700,
+      "radio_name": "Sacramento Tower"
+    },
+    "1Z": {
+      "callsign": "MRY_TWR",
+      "frequency": 118400,
+      "radio_name": "Monterey Tower"
+    },
+    "5T": {
+      "callsign": "MER_TWR",
+      "frequency": 118175,
+      "radio_name": "Castle Tower"
+    },
+    "3P": {
+      "callsign": "MOD_TWR",
+      "frequency": 125300,
+      "radio_name": "Modesto Tower"
+    },
+    "3Z": {
+      "callsign": "SCK_TWR",
+      "frequency": 120300,
+      "radio_name": "Stockton Tower"
+    },
+    "5Z": {
+      "callsign": "SAC_TWR",
+      "frequency": 119500,
+      "radio_name": "Executive Tower"
+    },
+    "3L": {
+      "callsign": "LVK_TWR",
+      "frequency": 118100,
+      "radio_name": "Livermore Tower"
+    },
+    "1Y": {
+      "callsign": "SNS_TWR",
+      "frequency": 119525,
+      "radio_name": "Salinas Tower"
+    },
+    "1P": {
+      "callsign": "PAO_TWR",
+      "frequency": 118600,
+      "radio_name": "Palo Alto Tower"
+    },
+    "1R": {
+      "callsign": "RHV_TWR",
+      "frequency": 119800,
+      "radio_name": "Reid-Hillview Tower"
+    },
+    "1N": {
+      "callsign": "NUQ_TWR",
+      "frequency": 119550,
+      "radio_name": "Moffett Tower"
+    },
+    "2S": {
+      "callsign": "SQL_TWR",
+      "frequency": 119000,
+      "radio_name": "San Carlos Tower"
+    },
+    "5B": {
+      "callsign": "SMF_B_APP",
+      "frequency": 120450,
+      "radio_name": "NorCal Approach"
+    },
+    "5D": {
+      "callsign": "SMF_D_APP",
+      "frequency": 125250,
+      "radio_name": "NorCal Approach"
+    },
+    "5X": {
+      "callsign": "SMF_X_APP",
+      "frequency": 127400,
+      "radio_name": "NorCal Approach"
+    },
+    "5M": {
+      "callsign": "MHR_TWR",
+      "frequency": 120650,
+      "radio_name": "Mather Tower"
+    }
+  },
+  "facility_adaptations": {
+    "configurations": {
+      "C1A": {
+        "inbound_assignments": {
+          "BRIXX4": "1K",
+          "EMZOH4.W": "1M",
+          "PYE3": "1K",
+          "RAZRR5.W": "1Q",
+          "RISTI1.ORRCA": "1L",
+          "RISTI1.TIPRE": "1L",
+          "SJC OCEANIC.SFOW": "1K",
+          "SOUTH NUQ ARR": "1M",
+          "EAST NUQ ARR": "1Q",
+          "EAST SJC CX ARR (T J).W": "1L",
+          "EAST SJC CX ARR (PROP)": "1T",
+          "SOUTH OAK/SJC/MRY CX ARR.W": "1Q",
+          "PXN6": "1M",
+          "SAT.EAST": "1M",
+          "SAT.SOUTH.W": "1M",
+          "SILCN6.N": "1M"
+        },
+        "departure_assignments": {
+          "KMRY": "1S",
+          "KPAO": "1T",
+          "KSJC": "1T",
+          "KRHV": "1T",
+          "KSNS": "1M",
+          "KNUQ": "1T"
+        },
+        "default_consolidation": {
+          "1M": ["1T", "1Q", "1S"],
+          "1T": ["1L"],
+          "1L": ["1K"],
+          "1S": ["1F"]
+        }
+      },
+      "C2A": {
+        "inbound_assignments": {
+          "BRINY2/PYE3.SFOE": "1L",
+          "EMZOH4.E": "1M",
+          "FRLON2": "1L",
+          "PYE3": "1L",
+          "RAZRR5.E": "1Q",
+          "RISTI1.ORRCA": "1T",
+          "RISTI1.TIPRE": "1T",
+          "SJC OCEANIC.SFOE": "1L",
+          "SOUTH NUQ ARR": "1M",
+          "EAST NUQ ARR": "1Q",
+          "EAST SJC CX ARR (T J).E": "1L",
+          "EAST SJC CX ARR (PROP)": "1T",
+          "SOUTH OAK/SJC/MRY CX ARR.E": "1Q",
+          "PXN6": "1M",
+          "SAT.EAST": "1Q",
+          "SAT.SOUTH.E": "1S",
+          "SILCN6.S": "1M"
+        },
+        "departure_assignments": {
+          "KMRY": "1S",
+          "KPAO": "1L",
+          "KSJC": "1T",
+          "KRHV": "1T",
+          "KSNS": "1M"
+        },
+        "default_consolidation": {
+          "1M": ["1T", "1Q", "1S"],
+          "1T": ["1L"],
+          "1L": ["1K"],
+          "1S": ["1F"]
+        }
+      },
+      "C3A": {
+        "inbound_assignments": {
+          "BRIXX4": "1K",
+          "EMZOH4.E": "1M",
+          "PYE3": "1K",
+          "RAZRR5.E": "1Q",
+          "RISTI1.ORRCA": "1T",
+          "RISTI1.TIPRE": "1T",
+          "SJC OCEANIC.SFOW": "1K",
+          "SOUTH NUQ ARR": "1M",
+          "EAST NUQ ARR": "1Q",
+          "EAST SJC CX ARR (T J).E": "1L",
+          "EAST SJC CX ARR (PROP)": "1T",
+          "SOUTH OAK/SJC/MRY CX ARR.E": "1Q",
+          "PXN6": "1M",
+          "SAT.EAST": "1Q",
+          "SAT.SOUTH.E": "1S",
+          "SILCN6.S": "1M"
+        },
+        "departure_assignments": {
+          "KMRY": "1S",
+          "KPAO": "1L",
+          "KSJC": "1T",
+          "KRHV": "1T",
+          "KSNS": "1S"
+        },
+        "default_consolidation": {
+          "1M": ["1T", "1Q", "1S"],
+          "1T": ["1L"],
+          "1L": ["1K"],
+          "1S": ["1F"]
+        }
+      },
+      "C4A": {
+        "inbound_assignments": {
+          "BRIXX4": "1L",
+          "EMZOH4.W": "1M",
+          "PYE3": "1L",
+          "RAZRR5.E": "1Q",
+          "RISTI1.ORRCA": "1T",
+          "RISTI1.TIPRE": "1T",
+          "SJC OCEANIC.SFOW": "1K",
+          "SOUTH NUQ ARR": "1M",
+          "EAST NUQ ARR": "1Q",
+          "EAST SJC CX ARR (T J).E": "1L",
+          "EAST SJC CX ARR (PROP)": "1T",
+          "SOUTH OAK/SJC/MRY CX ARR.E": "1Q",
+          "PXN6": "1M",
+          "SAT.EAST": "1Q",
+          "SAT.SOUTH.E": "1S",
+          "SILCN6.S": "1M"
+        },
+        "departure_assignments": {
+          "KMRY": "1S",
+          "KPAO": "1L",
+          "KSJC": "1T",
+          "KRHV": "1T",
+          "KSNS": "1M"
+        },
+        "default_consolidation": {
+          "1M": ["1T", "1Q", "1S"],
+          "1T": ["1L"],
+          "1L": ["1K"],
+          "1S": ["1F"]
+        }
+      },
+      "C1B": {
+        "inbound_assignments": {
+          "BDEGA4": "2B",
+          "BRIXX4": "2B",
+          "DYAMD5": "2Z",
+          "PIRAT3": "2B",
+          "PYE3": "2B",
+          "SERFR4": "2G",
+          "SJC OCEANIC.SFOW": "2B",
+          "VNYRD1.YOSEM/RUSME": "2Z",
+          "YOSEM3": "2Z"
+        },
+        "departure_assignments": {
+          "KSQL": "2W"
+        },
+        "default_consolidation": {
+          "2B": ["2G", "2W", "2N"],
+          "2W": ["2F"],
+          "2N": ["2Z"]
+        }
+      },
+      "C2B": {
+        "inbound_assignments": {
+          "ALWYS3": "2Z",
+          "PIRAT ARR.E": "2B",
+          "SJC OCEANIC.SFOE": "2B",
+          "REBAS1.YOSEM/RUSME": "2Z",
+          "STLER4": "2B",
+          "WWAVS2": "2G"
+        },
+        "departure_assignments": {
+          "KSQL": "2W"
+        },
+        "default_consolidation": {
+          "2B": ["2G", "2W", "2N"],
+          "2W": ["2F"],
+          "2N": ["2Z"]
+        }
+      },
+      "C3B": {
+        "inbound_assignments": {
+          "BDEGA4": "2B",
+          "BRIXX4": "2B",
+          "DYAMD5": "2Z",
+          "PIRAT3": "2B",
+          "PYE3": "2B",
+          "SERFR4": "2G",
+          "SJC OCEANIC.SFOW": "2B",
+          "VNYRD1.YOSEM/RUSME": "2Z",
+          "YOSEM3": "2Z"
+        },
+        "departure_assignments": {
+          "KSQL": "2W"
+        },
+        "default_consolidation": {
+          "2B": ["2G", "2W", "2N"],
+          "2W": ["2F"],
+          "2N": ["2Z"]
+        }
+      },
+      "C4B": {
+        "inbound_assignments": {
+          "ALWYS3": "2Z",
+          "PIRAT ARR.E": "2B",
+          "PYE3.SFOE": "2B",
+          "REBAS1.YOSEM/RUSME": "2Z",
+          "SJC OCEANIC.SFOE": "2B",
+          "STLER4": "2B",
+          "WWAVS2": "2G"
+        },
+        "departure_assignments": {
+          "KSQL": "2W"
+        },
+        "default_consolidation": {
+          "2B": ["2G", "2W", "2N"],
+          "2W": ["2F"],
+          "2N": ["2Z"]
+        }
+      },
+      "C1C": {
+        "inbound_assignments": {
+          "EMZOH4.W": "3S",
+          "OAKES3.W": "3S",
+          "BMBER1.OAKES": "3S",
+          "SUUTR4/BMBER1": "3S",
+          "EAST SJC CX ARR (T J)": "3S",
+          "EAST SJC CX ARR (PROP)": "3S",
+          "SOUTH OAK/SCK/MOD CX ARR": "3K",
+          "PIRAT3": "3M",
+          "PXN6": "3S",
+          "WNDSR2": "3G",
+          "SAT.EAST": "3Y",
+          "SAT.SOUTH": "3S"
+        },
+        "departure_assignments": {
+          "KHWD": "3M",
+          "KLVK": "3G",
+          "KSCK": "3Y",
+          "KMER": "3K"
+        },
+        "default_consolidation": {
+          "3Y": ["3S", "3K", "3J"],
+          "3S": ["3G"],
+          "3G": ["3M"]
+        }
+      },
+      "C2C": {
+        "inbound_assignments": {
+          "EMZOH4.OAKE": "3S",
+          "OAKES3.E": "3S",
+          "BMBER1.OAKES": "3S",
+          "SUUTR4/BMBER1": "3S",
+          "EAST SJC CX ARR (T J)": "3S",
+          "EAST SJC CX ARR (PROP)": "3S",
+          "SOUTH OAK/SCK/MOD CX ARR": "3K",
+          "PXN6": "3S",
+          "PIRAT3.OAKE": "3M",
+          "AANET1": "3M",
+          "SAT.EAST": "3Y",
+          "SAT.SOUTH": "3S"
+        },
+        "departure_assignments": {
+          "KHWD": "3G",
+          "KLVK": "3G",
+          "KSCK": "3Y",
+          "KMER": "3K"
+        },
+        "default_consolidation": {
+          "3Y": ["3S", "3K", "3J"],
+          "3S": ["3G"],
+          "3G": ["3M"]
+        }
+      },
+      "C3C": {
+        "inbound_assignments": {
+          "EMZOH4.E": "3S",
+          "OAKES3.E": "3S",
+          "BMBER1.OAKES": "3S",
+          "SUUTR4/BMBER1": "3S",
+          "EAST SJC CX ARR (T J)": "3S",
+          "EAST SJC CX ARR (PROP)": "3S",
+          "SOUTH OAK/SCK/MOD CX ARR": "3K",
+          "PXN6": "3S",
+          "PIRAT3.E": "3G",
+          "AANET1": "3G",
+          "SAT.EAST": "3Y",
+          "SAT.SOUTH": "3S"
+        },
+        "departure_assignments": {
+          "KLVK": "3J",
+          "KSCK": "3Y",
+          "KMER": "3K"
+        },
+        "default_consolidation": {
+          "3Y": ["3S", "3K", "3J"],
+          "3S": ["3G"],
+          "3G": ["3M"]
+        }
+      },
+      "C1D": {
+        "inbound_assignments": {
+          "VNYRD1.RGOOD": "4Q",
+          "VNYRD1.YOSEM/RUSME": "4Q",
+          "WNDSR2": "4R",
+          "PYE3": "4U"
+        },
+        "departure_assignments": {
+          "KOAK/CNDEL6": "4U",
+          "KOAK/OAK7": "4R",
+          "KOAK/NIMI6": "4D",
+          "KOAK/NUEVO9": "4U",
+          "KOAK/SLNT4": "4R",
+          "KOAK/COAST9": "4U",
+          "KSFO/SSTIK5": "4U",
+          "KSFO/TRUKN2": "4R",
+          "KSFO/SNTNA2": "4R",
+          "KSFO/GNNRR3": "4U",
+          "KSFO/SEGUL1": "4U",
+          "KSFO/GAPP7": "4U"
+        },
+        "default_consolidation": {
+          "4U": ["4Q", "4R"],
+          "4R": ["4D", "4F"]
+        }
+      },
+      "C2D": {
+        "inbound_assignments": {
+          "REBAS1.RGOOD": "4R",
+          "REBAS1.YOSEM/RUSME": "4R",
+          "PYE3.SFOE": "4U",
+          "EMZOH4.E": "4D",
+          "OAKES3.E": "4D"
+        },
+        "departure_assignments": {
+          "KOAK/KATFH4": "4U",
+          "KOAK/OAK7": "4R",
+          "KOAK/OAK7.O": "4U",
+          "KSFO/MOLEN9": "4U",
+          "KSFO/CIITY3": "4R",
+          "KSFO/SAHEY4": "4U"
+        },
+        "default_consolidation": {
+          "4R": ["4D", "4F"],
+          "4U": ["4R"]
+        }
+      },
+      "CRT": {
+        "inbound_assignments": {
+          "VNYRD1.RGOOD": "4Q",
+          "VNYRD1.YOSEM/RUSME": "4Q",
+          "WNDSR2": "4R",
+          "PYE3": "4U"
+        },
+        "departure_assignments": {
+          "KOAK/CNDEL6": "4U",
+          "KOAK/OAK7": "4R",
+          "KOAK/NIMI6": "4D",
+          "KOAK/NUEVO9": "4U",
+          "KOAK/SLNT4": "4R",
+          "KOAK/COAST9": "4U",
+          "KSFO/WESLA5": "4U",
+          "KSFO/TRUKN2": "4R",
+          "KSFO/SNTNA2": "4R",
+          "KSFO/GNNRR3": "4U",
+          "KSFO/SEGUL1": "4U"
+        },
+        "default_consolidation": {
+          "4R": ["4D", "4F"],
+          "4U": ["4Q", "4R"]
+        }
+      },
+      "CSO": {
+        "inbound_assignments": {
+          "VNYRD1.RGOOD": "4Q",
+          "VNYRD1.YOSEM/RUSME": "4Q",
+          "PYE3": "4U",
+          "EMZOH4.E": "4D"
+        },
+        "departure_assignments": {
+          "KOAK/OAK7": "4R",
+          "KSFO/WESLA5": "4U",
+          "KSFO/SNTNA2": "4R",
+          "KSFO/GNNRR3": "4U",
+          "KSFO/SEGUL1": "4U"
+        },
+        "default_consolidation": {
+          "4R": ["4D", "4F"],
+          "4U": ["4Q", "4R"]
+        }
+      },
+      "C1E": {
+        "inbound_assignments": {
+          "AMRVR2": "5X",
+          "FEVTA1": "5D",
+          "SAT.SOUTH": "5P",
+          "SLMMR5.S": "5B",
+          "SMF OCEANIC.S": "5E",
+          "BMBER1.OAKES": "5P",
+          "SUUTR4/BMBER1.S": "5P",
+          "TUDOR2": "5B"
+        },
+        "departure_assignments": {
+          "KMHR": "5X",
+          "KSAC": "5X",
+          "KSMF": "5X",
+          "KBAB": "5E"
+        },
+        "default_consolidation": {
+          "5P": ["5E", "5X"],
+          "5E": ["5B"],
+          "5X": ["5D"]
+        }
+      },
+      "C3E": {
+        "inbound_assignments": {
+          "AMRVR2": "5X",
+          "FEVTA1": "5D",
+          "SAT.SOUTH": "5P",
+          "SLMMR5.N": "5B",
+          "SMF OCEANIC.N": "5D",
+          "BMBER1.OAKES": "5P",
+          "SUUTR4/BMBER1.N": "5P",
+          "TUDOR2": "5B"
+        },
+        "departure_assignments": {
+          "KMHR": "5X",
+          "KSAC": "5X",
+          "KSMF": "5E",
+          "KBAB": "5E"
+        },
+        "default_consolidation": {
+          "5P": ["5E", "5X"],
+          "5E": ["5B"],
+          "5X": ["5D"]
+        }
+      },
+      "C1R": {
+        "inbound_assignments": {
+          "ANAHO2": "8N",
+          "KLUBS1": "8N",
+          "ORRCA1": "8S",
+          "DNGLE1": "8S",
+          "RYANN2": "8S",
+          "SCOLA1": "8S",
+          "WINRZ1": "8N"
+        },
+        "departure_assignments": {
+          "KRNO": "8S"
+        },
+        "default_consolidation": {
+          "8S": ["8N"]
+        }
+      },
+      "C4R": {
+        "inbound_assignments": {
+          "ANAHO2": "8N",
+          "EELZA4": "8N",
+          "RYANN2": "8S",
+          "TARVR2": "8S",
+          "WADOL4": "8N"
+        },
+        "departure_assignments": {
+          "KRNO": "8N"
+        },
+        "default_consolidation": {
+          "8S": ["8N"]
+        }
+      }
+    },
+    "center": "KSJC",
+    "controllers": {
+      "1M": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 19000,
+            "vertices": "N036.23.10.196,W121.06.04.663 N037.01.09.653,W121.44.48.711 N037.05.23.602,W121.32.44.959 N037.20.37.403,W121.17.04.420 N036.39.01.612,W120.32.53.419"
+          }
+        ]
+      },
+      "1S": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 7000,
+            "vertices": "N036.21.42.923,W122.31.59.696 N036.59.18.883,W122.58.29.307 N037.08.51.422,W122.11.34.033 N037.06.05.776,W121.51.44.626 N036.44.20.147,W121.45.07.635 N036.43.02.240,W122.07.05.885"
+          },
+          {
+            "type": "polygon",
+            "ceiling": 9000,
+            "vertices": "N036.23.52.287,W122.32.58.417 N036.46.43.298,W122.07.32.856 N036.45.44.316,W121.41.58.066 N036.30.59.944,W121.45.35.568"
+          },
+          {
+            "type": "polygon",
+            "ceiling": 19000,
+            "vertices": "N036.24.04.372,W122.32.54.929 N036.33.49.669,W121.45.13.375 N036.11.40.859,W121.30.16.452 N036.10.19.862,W121.36.26.416 N036.05.38.914,W122.01.09.845 N036.09.03.974,W122.23.49.211"
+          }
+        ]
+      },
+      "1T": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 5000,
+            "vertices": "N037.21.18.904,W121.55.40.887 N037.23.40.243,W122.03.21.214 N037.27.09.093,W122.03.13.936 N037.31.59.558,W121.59.14.351 N037.29.21.149,W121.46.57.800 N037.32.39.521,W121.34.08.016 N037.25.21.057,W121.27.00.428 N037.22.49.541,W121.25.41.601 N037.22.51.231,W121.34.57.839"
+          }
+        ]
+      },
+      "1F": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 13000,
+            "vertices": "N036.21.37.691,W121.04.50.588 N036.10.08.670,W121.32.56.934 N036.33.13.263,W121.51.27.075 N036.36.41.055,W121.39.25.960 N036.25.41.024,W121.01.53.818"
+          },
+          {
+            "type": "polygon",
+            "ceiling": 9000,
+            "vertices": "N036.22.24.190,W121.04.26.528 N036.31.11.411,W121.41.27.606 N036.29.13.390,W121.49.40.206 N036.36.59.073,W121.54.16.622 N036.46.06.014,W121.49.15.047 N036.45.02.760,W121.22.53.510"
+          },
+          {
+            "type": "polygon",
+            "ceiling": 6000,
+            "vertices": "N036.42.26.809,W121.21.25.070 N036.43.38.041,W121.48.53.706 N036.56.11.237,W121.51.29.932 N036.59.18.499,W121.36.49.432"
+          }
+        ]
+      },
+      "2B": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 10000,
+            "vertices": "N037.25.55.732,W122.54.15.853 N037.30.06.427,W122.16.31.543 N037.17.10.187,W121.55.24.325 N037.03.04.405,W121.52.05.198 N037.03.02.304,W122.13.22.661 N036.55.38.003,W122.54.52.575 N036.59.19.982,W123.00.41.940 N037.12.57.722,W122.55.32.482"
+          }
+        ]
+      },
+      "3G": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 8000,
+            "vertices": "N037.25.34.968,W121.41.38.922 N037.30.25.749,W121.56.07.117 N037.34.50.286,W121.52.59.553 N037.41.38.208,W122.12.30.915 N037.50.20.828,W122.10.19.821 N037.52.47.440,W121.49.43.392 N037.48.01.809,W121.37.32.883 N037.39.04.963,W121.39.50.872 N037.31.03.171,W121.28.45.238"
+          }
+        ]
+      },
+      "3K": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 7000,
+            "vertices": "N037.14.55.825,W120.53.02.409 N037.17.46.552,W121.19.08.977 N037.27.17.512,W121.12.03.147 N037.43.56.759,W121.04.35.262 N037.46.01.949,W120.20.10.226 N037.28.26.011,W120.12.21.302 N037.16.59.229,W120.27.28.443"
+          },
+          {
+            "type": "polygon",
+            "ceiling": 9000,
+            "vertices": "N036.36.22.516,W120.35.15.884 N037.20.14.964,W121.22.15.470 N037.18.49.655,W120.52.43.073 N037.21.59.306,W120.31.16.602 N037.31.33.507,W120.14.23.278 N037.09.44.513,W119.55.25.973 N037.08.39.117,W120.04.11.422 N037.01.50.412,W120.11.23.816 N036.55.43.949,W120.13.09.422 N036.41.27.579,W120.07.18.931"
+          }
+        ]
+      },
+      "3Y": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 7000,
+            "vertices": "N037.38.17.241,W121.02.13.044 N037.50.52.111,W121.23.12.681 N038.10.19.285,W121.34.13.536 N038.13.02.432,W121.11.08.051 N038.23.04.510,W120.50.12.039 N038.18.34.508,W120.14.36.846 N038.00.31.723,W120.05.30.303 N037.57.45.307,W120.26.44.745 N037.41.24.956,W120.18.28.685"
+          }
+        ]
+      },
+      "4D": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 2500,
+            "vertices": "N037.46.23.042,W122.18.00.944 N037.43.52.722,W122.27.20.917 N037.51.54.981,W122.42.30.009 N038.02.50.466,W122.24.05.910 N037.48.07.797,W122.15.47.433"
+          },
+          {
+            "type": "polygon",
+            "ceiling": 4000,
+            "vertices": "N037.59.55.674,W122.25.56.268 N037.43.50.841,W122.17.09.061 N037.41.34.281,W122.13.11.125 N037.44.06.180,W121.51.23.532 N037.49.18.055,W121.46.57.691 N037.53.50.543,W121.47.04.502 N037.50.14.978,W122.07.18.436 N038.01.42.365,W122.15.54.931"
+          },
+          {
+            "type": "polygon",
+            "ceiling": 5000,
+            "vertices": "N037.59.37.601,W122.19.37.542 N037.49.03.484,W122.10.51.049 N037.45.46.774,W122.07.58.427 N037.48.49.792,W121.48.15.199 N037.56.28.540,W121.46.24.320 N038.01.37.380,W121.56.49.909 N038.02.29.249,W122.18.16.078"
+          }
+        ]
+      },
+      "4U": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 18000,
+            "vertices": "N037.16.31.886,W122.52.03.193 N037.45.30.047,W122.54.53.975 N037.53.37.854,W122.37.47.742 N037.43.59.685,W122.21.22.955 N037.22.26.154,W122.16.16.657"
+          }
+        ]
+      },
+      "5X": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 9500,
+            "vertices": "N038.09.34.406,W121.06.59.485 N038.19.20.334,W121.22.13.163 N038.27.14.532,W121.32.39.082 N038.42.54.700,W121.39.57.381 N038.53.41.369,W121.38.37.675 N038.55.02.751,W121.11.55.814 N039.02.26.708,W120.45.26.669 N038.13.53.134,W120.13.50.648 N038.17.20.666,W120.44.29.238"
+          }
+        ]
+      },
+      "5D": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 11500,
+            "vertices": "N038.41.40.433,W121.54.53.234 N038.52.28.036,W121.33.51.893 N038.50.34.217,W121.21.45.697 N038.41.47.162,W121.32.23.014 N038.27.31.506,W121.25.15.344 N038.22.03.207,W121.17.54.407 N038.08.59.689,W121.26.21.427 N038.15.25.103,W121.52.57.163 N038.35.07.658,W121.48.14.183"
+          }
+        ]
+      },
+      "5E": {
+        "flight_following_airspace": [
+          {
+            "type": "polygon",
+            "ceiling": 11500,
+            "vertices": "N038.58.10.136,W120.42.11.909 N038.52.36.893,W121.06.04.855 N038.49.30.030,W121.15.19.555 N038.42.17.429,W121.42.26.795 N038.41.23.432,W121.52.04.868 N038.56.12.418,W121.59.10.698 N039.12.51.446,W122.00.55.810 N039.26.05.744,W121.54.52.080 N039.33.12.425,W121.34.46.523 N039.31.23.990,W121.02.25.156"
+          }
+        ]
+      }
+    },
+    "ssr_codes": {
+      "auto_assignable_codes": {
+        "ifr": {
+          "ranges": ["4601-4677", "5601-5677"]
+        },
+        "vfr": {
+          "ranges": ["0301-0377", "5301-5377"],
+          "backup_pool_list": "1"
+        },
+        "1": {
+          "ranges": ["5701-5777"],
+          "flight_rules": "v"
+        }
+      },
+      "beacon_code_table": {
+        "vfr_codes": ["1200-1202"]
+      }
+    },
+    "stars_macros": [
+      {
+        "input": "[F16]ACON",
+        "commands": [
+          "[MULTI FUNC]C1M1T+",
+          "[MULTI FUNC]C1M1S+",
+          "[MULTI FUNC]C1M1K+",
+          "[MULTI FUNC]C1M1F+",
+          "[MULTI FUNC]C1M1L+",
+          "[MULTI FUNC]C1M1Q+"
+        ],
+        "output": "",
+        "description": "Area A Mid-Shift Consolidation"
+      },
+      {
+        "input": "[F16]BCON",
+        "commands": [
+          "[MULTI FUNC]C2B2Z+",
+          "[MULTI FUNC]C2B2G+",
+          "[MULTI FUNC]C2B2N+",
+          "[MULTI FUNC]C2B2W+",
+          "[MULTI FUNC]C2B2F+"
+        ],
+        "output": "",
+        "description": "Area B Mid-Shift Consolidation"
+      },
+      {
+        "input": "[F16]CCON",
+        "commands": [
+          "[MULTI FUNC]C3Y3J+",
+          "[MULTI FUNC]C3Y3K+",
+          "[MULTI FUNC]C3Y3M+",
+          "[MULTI FUNC]C3Y3G+",
+          "[MULTI FUNC]C3Y3S+"
+        ],
+        "output": "",
+        "description": "Area C Mid-Shift Consolidation"
+      },
+      {
+        "input": "[F16]DCON",
+        "commands": ["[MULTI FUNC]C4U4R+", "[MULTI FUNC]C4U4Q+", "[MULTI FUNC]C4U4D+", "[MULTI FUNC]C4U4F+"],
+        "output": "",
+        "description": "Area D Mid-Shift Consolidation"
+      },
+      {
+        "input": "[F16]ECON",
+        "commands": ["[MULTI FUNC]C5P5E+", "[MULTI FUNC]C5P5X+", "[MULTI FUNC]C5P5B+", "[MULTI FUNC]C5P5D+"],
+        "output": "",
+        "description": "Area E Mid-Shift Consolidation"
+      }
+    ],
+    "datablocks": {
+      "clock_phase": {
+        "sequence": [1, 2, 1, 3],
+        "intervals": [1.0, 0.5, 1.0, 0.5]
+      },
+      "fdb": {
+        "display_requested_altitude": true
+      },
+      "force_ql_self": true
+    },
+    "filters": {
+      "quicklook": [
+        {
+          "id": "Q05",
+          "description": "DELTA EXPO QUICKLOOK",
+          "type": "polygon",
+          "owning_tcp": "5X",
+          "tcps": "5D",
+          "floor": 0,
+          "ceiling": 2300,
+          "vertices": "N038.33.55.148,W121.32.17.411 N038.34.11.834,W121.27.50.086 N038.33.02.180,W121.24.59.578 N038.27.14.078,W121.24.35.656 N038.27.07.528,W121.26.30.573 N038.29.05.040,W121.31.04.984 N038.33.55.148,W121.32.17.411"
+        },
+        {
+          "id": "Q09",
+          "description": "BRIXX QUICKLOOK",
+          "type": "polygon",
+          "owning_tcp": "2B,2W,2F",
+          "tcps": "4U,4Q,4R",
+          "floor": 6000,
+          "ceiling": 21000,
+          "vertices": "N037.59.58.832,W123.05.11.682 N038.21.13.439,W122.16.20.914 N037.25.29.653,W122.12.20.423 N037.23.21.031,W122.20.10.528 N037.59.58.832,W123.05.11.682"
+        },
+        {
+          "id": "Q11",
+          "description": "WOODSIDE FOSTER SJC QUICKLOOK",
+          "type": "polygon",
+          "tcps": "2F,2W",
+          "scratchpad": "SJ1,SJC",
+          "floor": 0,
+          "ceiling": 4000,
+          "vertices": "N037.23.05.581,W122.04.03.814 N037.22.21.911,W122.08.17.378 N037.28.05.577,W122.10.35.614 N037.30.08.596,W122.09.53.618 N037.33.01.356,W122.05.14.978 N037.31.55.150,W122.00.49.163 N037.28.05.659,W122.05.30.139 N037.27.07.871,W122.05.43.048 N037.23.05.581,W122.04.03.814"
+        },
+        {
+          "id": "Q13",
+          "description": "AREA B QUICKLOOK",
+          "type": "polygon",
+          "tcps": "2Z,2B,2F,2G,2N,2W",
+          "scratchpad": "SFO,SF1,YSM",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q14",
+          "description": "MRY ARR QUICKLOOK",
+          "type": "polygon",
+          "tcps": "1M",
+          "scratchpad": "MRY",
+          "floor": 10000,
+          "ceiling": 25000,
+          "vertices": "N036.32.59.557,W121.41.30.628 N036.37.39.104,W121.43.36.833 N036.39.24.093,W121.22.48.347 N036.10.47.300,W120.54.00.911 N036.00.35.897,W121.16.23.441 N036.33.07.069,W121.41.15.549 N036.32.59.557,W121.41.30.628"
+        },
+        {
+          "id": "Q18A",
+          "description": "NCT CROSSREF QUICKLOOK",
+          "type": "polygon",
+          "tcps": "2W",
+          "owning_tcp": "2F",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q18B",
+          "description": "NCT CROSSREF QUICKLOOK",
+          "type": "polygon",
+          "tcps": "2F",
+          "owning_tcp": "2W",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q18C",
+          "description": "NCT CROSSREF QUICKLOOK",
+          "type": "polygon",
+          "tcps": "3M",
+          "owning_tcp": "3G",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q18D",
+          "description": "NCT CROSSREF QUICKLOOK",
+          "type": "polygon",
+          "tcps": "3G",
+          "owning_tcp": "3M",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q18E",
+          "description": "NCT CROSSREF QUICKLOOK",
+          "type": "polygon",
+          "tcps": "4U",
+          "owning_tcp": "4R",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q18F",
+          "description": "NCT CROSSREF QUICKLOOK",
+          "type": "polygon",
+          "tcps": "4R",
+          "owning_tcp": "4U",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q18G",
+          "description": "NCT CROSSREF QUICKLOOK",
+          "type": "polygon",
+          "tcps": "8N",
+          "owning_tcp": "8S",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q18H",
+          "description": "NCT CROSSREF QUICKLOOK",
+          "type": "polygon",
+          "tcps": "8S",
+          "owning_tcp": "8N",
+          "floor": 0,
+          "ceiling": 25000,
+          "vertices": "N040.07.48.814,W125.54.14.260 N041.20.05.598,W118.57.28.223 N034.45.59.271,W116.05.56.478 N033.02.07.015,W123.10.05.319 N040.07.48.814,W125.54.14.260"
+        },
+        {
+          "id": "Q40",
+          "description": "GROVE/MULFORD QUICKLOOK",
+          "type": "polygon",
+          "owning_tcp": "1L,1T,2B,2Z,2N,2S,3J,3Y,4D,4F,4R,4Q",
+          "tcps": "3G,3M",
+          "floor": 0,
+          "ceiling": 9000,
+          "vertices": "N037.22.49.075,W121.41.26.233 N037.31.10.669,W121.59.51.046 N037.38.58.632,W122.17.17.164 N037.48.20.335,W122.09.50.817 N037.52.16.170,W121.50.20.388 N037.56.37.906,W121.48.34.782 N037.51.30.000,W121.37.57.658 N037.43.20.587,W121.41.55.759 N037.38.53.152,W121.40.30.670 N037.31.05.231,W121.32.23.151 N037.22.49.075,W121.41.26.233"
+        },
+        {
+          "id": "Q41",
+          "description": "GROVE/MULFORD QUICKLOOK",
+          "type": "polygon",
+          "owning_tcp": "2F,2W,1P,2S",
+          "tcps": "3G,3M",
+          "floor": 0,
+          "ceiling": 9000,
+          "vertices": "N037.22.49.075,W121.41.26.233 N037.31.10.669,W121.59.51.046 N037.38.58.632,W122.17.17.164 N037.48.20.335,W122.09.50.817 N037.52.16.170,W121.50.20.388 N037.56.37.906,W121.48.34.782 N037.51.30.000,W121.37.57.658 N037.43.20.587,W121.41.55.759 N037.38.53.152,W121.40.30.670 N037.31.05.231,W121.32.23.151 N037.22.49.075,W121.41.26.233"
+        },
+        {
+          "id": "Q48A",
+          "description": "AREA D/PARADISE QUICKLOOK",
+          "type": "polygon",
+          "owning_tcp": "4Q,4R,4U",
+          "tcps": "4F",
+          "floor": 8000,
+          "ceiling": 21000,
+          "vertices": "N037.23.50.845,W121.56.21.784 N037.23.37.057,W121.40.42.974 N037.43.27.646,W121.31.06.577 N037.58.44.153,W120.13.45.183 N039.07.00.913,W120.43.11.867 N038.47.22.410,W121.57.18.198 N037.54.21.360,W122.36.55.036 N037.35.36.085,W122.24.17.089 N037.23.50.845,W121.56.21.784"
+        },
+        {
+          "id": "Q48B",
+          "description": "AREA D/PARADISE QUICKLOOK",
+          "type": "polygon",
+          "owning_tcp": "4F,4Q,4R,4U",
+          "tcps": "5P",
+          "floor": 8000,
+          "ceiling": 21000,
+          "vertices": "N037.23.50.845,W121.56.21.784 N037.23.37.057,W121.40.42.974 N037.43.27.646,W121.31.06.577 N037.58.44.153,W120.13.45.183 N039.07.00.913,W120.43.11.867 N038.47.22.410,W121.57.18.198 N037.54.21.360,W122.36.55.036 N037.35.36.085,W122.24.17.089 N037.23.50.845,W121.56.21.784"
+        },
+        {
+          "id": "Q48C",
+          "description": "AREA D/PARADISE QUICKLOOK",
+          "type": "polygon",
+          "owning_tcp": "4Q",
+          "tcps": "4R",
+          "floor": 8000,
+          "ceiling": 21000,
+          "vertices": "N037.23.50.845,W121.56.21.784 N037.23.37.057,W121.40.42.974 N037.43.27.646,W121.31.06.577 N037.58.44.153,W120.13.45.183 N039.07.00.913,W120.43.11.867 N038.47.22.410,W121.57.18.198 N037.54.21.360,W122.36.55.036 N037.35.36.085,W122.24.17.089 N037.23.50.845,W121.56.21.784"
+        },
+        {
+          "id": "Q50",
+          "description": "AREA E WINE COUNTRY QUICKLOOK",
+          "type": "polygon",
+          "scratchpad": "APC,DVO,HES,O69,STS",
+          "tcps": "5B,5D,5E",
+          "floor": 8000,
+          "ceiling": 19000,
+          "vertices": "N038.51.57.013,W121.24.49.443 N038.20.46.220,W121.07.06.049 N038.17.19.814,W121.41.25.327 N038.47.46.799,W121.55.44.320 N038.51.57.013,W121.24.49.443"
+        },
+        {
+          "id": "Q53",
+          "description": "LVK 1 QUICKLOOK",
+          "type": "polygon",
+          "scratchpad": "LKV",
+          "tcps": "3G,3J",
+          "floor": 0,
+          "ceiling": 5000,
+          "vertices": "N037.38.08.685,W121.55.48.880 N037.47.52.883,W121.56.19.888 N037.51.27.721,W121.46.59.558 N037.52.47.797,W121.16.15.421 N037.33.59.749,W121.14.53.984 N037.38.08.685,W121.55.48.880"
+        },
+        {
+          "id": "Q54",
+          "description": "LVK 2 QUICKLOOK",
+          "type": "polygon",
+          "entry_fix": "LKV",
+          "tcps": "3G,3J",
+          "floor": 0,
+          "ceiling": 5000,
+          "vertices": "N037.39.17.157,W121.42.07.954 N037.39.01.516,W121.51.46.961 N037.55.59.976,W121.48.15.144 N037.55.05.950,W121.38.18.834 N037.47.33.259,W121.41.13.187 N037.39.17.157,W121.42.07.954"
+        },
+        {
+          "id": "Q69",
+          "description": "SECA SERFR QUICKLOOK",
+          "type": "polygon",
+          "tcps": "1S",
+          "scratchpad": "SF1,SJ1,SFO,SJC",
+          "floor": 15000,
+          "ceiling": 24000,
+          "vertices": [
+            "N036.33.08.800,W121.41.41.394",
+            "N036.14.50.112,W121.26.57.791",
+            "N036.11.45.390,W121.33.15.474",
+            "N036.09.23.612,W121.49.30.703",
+            "N036.06.55.667,W122.02.46.827",
+            "N036.11.04.219,W122.23.48.195",
+            "N036.23.39.680,W122.32.16.257",
+            "N036.33.08.800,W121.41.41.394"
+          ]
+        },
+        {
+          "id": "Q81",
+          "description": "TOGA-SUTRO QUICKLOOK",
+          "type": "polygon",
+          "tcps": "1T",
+          "owning_tcp": "4U,4Q",
+          "floor": 5000,
+          "ceiling": 21000,
+          "vertices": [
+            "N037.22.54.060,W122.08.24.135",
+            "N037.29.06.002,W122.09.55.184",
+            "N037.33.05.737,W122.02.52.787",
+            "N037.28.43.370,W121.43.03.544",
+            "N037.13.01.732,W121.21.35.178",
+            "N037.02.07.276,W121.34.16.063",
+            "N037.08.08.287,W121.54.11.431"
+          ]
+        },
+        {
+          "id": "Q82",
+          "description": "MORGAN/SUTRO QUICKLOOK",
+          "type": "polygon",
+          "owning_tcp": "4U,4Q",
+          "tcps": "1M",
+          "floor": 5000,
+          "ceiling": 19000,
+          "vertices": "N037.19.50.148,W121.28.14.393 N037.22.21.156,W121.16.46.237 N036.39.06.995,W120.32.04.227 N036.13.34.773,W120.50.20.635 N036.06.07.369,W121.04.55.642 N036.10.05.387,W121.36.12.683 N037.00.36.776,W122.03.28.135 N037.19.50.148,W121.28.14.393"
+        },
+        {
+          "id": "Q85",
+          "description": "SUNOL DYAMD QUICKLOOK",
+          "type": "polygon",
+          "scratchpad": "SFO,SF1",
+          "tcps": "3S",
+          "floor": 7000,
+          "ceiling": 21000,
+          "vertices": "N037.40.05.799,W121.20.35.659 N037.39.35.257,W121.34.11.916 N037.46.28.330,W121.41.22.745 N037.48.43.406,W121.52.07.395 N037.57.22.483,W121.50.05.062 N037.55.31.631,W121.30.01.153 N037.40.05.799,W121.20.35.659"
+        },
+        {
+          "id": "Q86",
+          "description": "MORGAN QUICKLOOK",
+          "type": "polygon",
+          "scratchpad": "SJC,SJ1",
+          "tcps": "1M",
+          "floor": 5000,
+          "ceiling": 13000,
+          "vertices": "N037.23.54.443,W122.29.33.165 N037.31.13.883,W122.02.06.397 N037.27.45.390,W121.08.16.911 N037.02.48.200,W121.34.08.345 N036.56.10.935,W122.14.56.868 N037.23.54.443,W122.29.33.165"
+        },
+        {
+          "id": "Q87",
+          "description": "PARADISE SLMMR QUICKLOOK",
+          "type": "polygon",
+          "tcps": "5P",
+          "scratchpad": "SMF,SM1,MA1",
+          "floor": 9000,
+          "ceiling": 21000,
+          "vertices": "N038.41.36.588,W120.56.41.614 N038.57.56.321,W121.04.35.756 N039.20.25.318,W120.19.53.527 N038.44.06.592,W120.07.33.323 N038.41.36.588,W120.56.41.614"
+        },
+        {
+          "id": "Q91",
+          "description": "OAK SFO DEP QUICKLOOK",
+          "type": "polygon",
+          "tcps": "4U,4R",
+          "entry_fix": "SFO,OAK",
+          "floor": 0,
+          "ceiling": 21000,
+          "vertices": "N037.44.09.119,W122.52.01.105 N037.58.42.903,W122.29.23.827 N037.35.03.387,W121.33.41.786 N037.08.20.070,W122.14.46.816 N037.31.11.795,W122.51.49.048 N037.44.09.119,W122.52.01.105"
+        },
+        {
+          "id": "Q96",
+          "description": "SMF DEP QUICKLOOK",
+          "type": "polygon",
+          "tcps": "5D,5E,5X,5P",
+          "entry_fix": "SMF",
+          "floor": 0,
+          "ceiling": 13000,
+          "vertices": "N038.37.59.869,W121.46.01.798 N038.46.51.854,W121.50.02.838 N038.55.15.742,W121.30.19.445 N038.52.04.140,W121.27.38.743 N038.43.05.920,W121.27.23.170 N038.34.02.152,W121.29.54.699 N038.37.59.869,W121.46.01.798"
+        }
+      ],
+      "inhibit_ca": [
+        {
+          "id": "SFONOCA",
+          "description": "SFO CONFLICT SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 9500,
+          "vertices": [
+            "N037.37.08.892,W122.33.08.745",
+            "N037.22.39.887,W122.09.39.473",
+            "N037.35.58.882,W122.02.09.364",
+            "N037.46.00.246,W122.25.24.023"
+          ]
+        },
+        {
+          "id": "OAKNOCA",
+          "description": "OAK CONFLICT SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 9500,
+          "vertices": [
+            "N037.52.49.775,W122.17.57.264",
+            "N037.40.51.887,W122.21.36.276",
+            "N037.32.51.112,W122.02.56.907",
+            "N037.42.43.769,W121.48.34.590",
+            "N037.53.55.281,W122.20.16.955"
+          ]
+        },
+        {
+          "id": "SJCNOCA",
+          "description": "SJC CONFLICT SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 9500,
+          "vertices": [
+            "N037.23.02.519,W122.01.52.362",
+            "N037.11.55.003,W121.46.33.273",
+            "N037.14.26.313,W121.43.03.242",
+            "N037.26.32.028,W121.52.57.493"
+          ]
+        },
+        {
+          "id": "MRYNOCA",
+          "description": "MRY CONFLICT SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 9500,
+          "vertices": [
+            "N036.38.52.122,W121.54.18.929",
+            "N036.32.57.456,W121.58.21.425",
+            "N036.30.18.827,W121.44.01.442",
+            "N036.37.44.213,W121.43.51.170"
+          ]
+        },
+        {
+          "id": "RNONOCA",
+          "description": "RNO CONFLICT SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 9500,
+          "vertices": [
+            "N039.32.56.316,W119.49.19.716",
+            "N039.27.04.534,W119.51.36.551",
+            "N039.27.06.512,W119.41.00.031",
+            "N039.33.44.780,W119.41.42.575"
+          ]
+        },
+        {
+          "id": "SMFNOCA",
+          "description": "SMF CONFLICT SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 9500,
+          "vertices": [
+            "N038.48.53.569,W121.39.29.531",
+            "N038.38.04.043,W121.38.43.965",
+            "N038.37.10.375,W121.32.06.095",
+            "N038.47.13.071,W121.31.19.486"
+          ]
+        }
+      ],
+      "inhibit_msaw": [
+        {
+          "id": "SFOMSAW",
+          "description": "SFO MSAW SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 2600,
+          "vertices": [
+            "N037.37.08.892,W122.33.08.745",
+            "N037.22.39.887,W122.09.39.473",
+            "N037.35.58.882,W122.02.09.364",
+            "N037.46.00.246,W122.25.24.023"
+          ]
+        },
+        {
+          "id": "OAKMSAW",
+          "description": "OAK MSAW SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 3000,
+          "vertices": [
+            "N037.52.49.775,W122.17.57.264",
+            "N037.40.51.887,W122.21.36.276",
+            "N037.32.51.112,W122.02.56.907",
+            "N037.42.43.769,W121.48.34.590",
+            "N037.53.55.281,W122.20.16.955"
+          ]
+        },
+        {
+          "id": "SJCMSAW",
+          "description": "SJC MSAW SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 3900,
+          "vertices": [
+            "N037.11.55.264,W121.46.35.498",
+            "N037.23.00.377,W122.01.49.808",
+            "N037.27.50.800,W121.57.13.200",
+            "N037.26.33.017,W121.52.58.234",
+            "N037.14.26.313,W121.43.03.242"
+          ]
+        },
+        {
+          "id": "SLCNMVA",
+          "description": "SILCN STAR SEGMENT MSAW",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 4700,
+          "vertices": [
+            "N037.05.36.689,W121.42.32.838",
+            "N037.07.14.097,W121.41.10.687",
+            "N037.08.41.974,W121.43.34.059"
+          ]
+        },
+        {
+          "id": "SNSMSAW",
+          "description": "SNS MSAW SUPPRESS",
+          "type": "circle",
+          "floor": 0,
+          "ceiling": 5000,
+          "radius": 5,
+          "center": "KSNS"
+        },
+        {
+          "id": "MRYMSAW",
+          "description": "MRY MSAW SUPPRESS",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 5000,
+          "vertices": [
+            "N036.38.52.122,W121.54.18.929",
+            "N036.32.57.456,W121.58.21.425",
+            "N036.30.18.827,W121.44.01.442",
+            "N036.37.44.213,W121.43.51.170"
+          ]
+        },
+        {
+          "id": "BRIXMVA",
+          "description": "BRIXX STAR SEGMENT MSAW",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 4700,
+          "vertices": [
+            "N037.15.06.632,W122.04.44.078",
+            "N037.16.34.908,W121.54.04.564",
+            "N037.13.13.377,W121.49.11.394",
+            "N037.08.51.024,W122.01.31.323"
+          ]
+        },
+        {
+          "id": "FRLNMVA",
+          "description": "FRLON STAR SEGMENT MSAW",
+          "type": "polygon",
+          "floor": 0,
+          "ceiling": 2000,
+          "vertices": [
+            "N037.24.35.230,W122.07.15.580",
+            "N037.27.39.155,W121.58.20.134",
+            "N037.25.44.183,W121.56.54.550",
+            "N037.23.14.906,W122.06.01.367"
+          ]
+        },
+        {
+          "id": "SMFMSAW",
+          "description": "SMF MSAW SUPPRESS",
+          "type": "circle",
+          "floor": 0,
+          "ceiling": 1700,
+          "center": "KSMF",
+          "radius": 5
+        },
+        {
+          "id": "SACMSAW",
+          "description": "SAC MSAW SUPPRESS",
+          "type": "circle",
+          "floor": 0,
+          "ceiling": 1700,
+          "center": "KSAC",
+          "radius": 5
+        },
+        {
+          "id": "MHRMSAW",
+          "description": "MHR MSAW SUPPRESS",
+          "type": "circle",
+          "floor": 0,
+          "ceiling": 1700,
+          "center": "KMHR",
+          "radius": 5
+        },
+        {
+          "id": "RNOMSAW",
+          "description": "RNO MSAW SUPPRESS",
+          "type": "circle",
+          "floor": 0,
+          "ceiling": 8400,
+          "center": "KRNO",
+          "radius": 8
+        }
+      ],
+      "auto_acquisition": [
+        {
+          "id": "ACQ",
+          "description": "NCT AUTO-ACQUISITION",
+          "type": "polygon",
+          "vertices": "N035.50.34.039,W121.11.18.790 N035.59.06.345,W123.46.41.403 N039.40.47.959,W123.13.06.511 N040.55.06.321,W119.43.59.080 N039.46.43.642,W117.36.56.079 N037.27.46.007,W118.27.10.151 N036.15.02.938,W119.30.02.005",
+          "floor": 0,
+          "ceiling": 30000
+        },
+        {
+          "id": "ACQ2",
+          "description": "NCT AUTO-ACQUISITION",
+          "type": "polygon",
+          "vertices": "N035.36.36.826,W121.24.53.728 N035.31.38.190,W122.24.56.063 N036.57.57.117,W124.02.02.140 N038.25.54.908,W123.11.06.897 N039.49.38.681,W121.55.53.878 N040.43.53.189,W118.26.18.652 N038.50.36.744,W117.52.26.099 N038.01.06.879,W119.06.15.979 N036.20.39.134,W118.40.44.815",
+          "floor": 0,
+          "ceiling": 30000
+        }
+      ]
+    },
+    "radar_sites": {
+      "NUQ": {
+        "char": "N",
+        "position": "37.424528,-122.01511",
+        "elevation": 112,
+        "primary_range": 60,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "OAK": {
+        "char": "O",
+        "position": "37.706125,-122.22532",
+        "elevation": 50,
+        "primary_range": 60,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "BAB": {
+        "char": "B",
+        "position": "39.129919,-121.46101",
+        "elevation": 167,
+        "primary_range": 60,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "FLX": {
+        "char": "L",
+        "position": "39.405283,-118.722456",
+        "elevation": 3929,
+        "primary_range": 250,
+        "secondary_range": 250,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "MCC": {
+        "char": "M",
+        "position": "38.674069,-121.3655",
+        "elevation": 255,
+        "primary_range": 60,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "MCE": {
+        "char": "E",
+        "position": "37.287139,-120.50908",
+        "elevation": 320,
+        "primary_range": 60,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "MRY": {
+        "char": "Y",
+        "position": "36.69462,-121.76025",
+        "elevation": 449,
+        "primary_range": 60,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "QMV": {
+        "char": "Q",
+        "position": "37.923889,-122.59778",
+        "elevation": 3522,
+        "primary_range": 250,
+        "secondary_range": 250,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "PRB": {
+        "char": "P",
+        "position": "35.394722,-120.35444",
+        "elevation": 4920,
+        "primary_range": 250,
+        "secondary_range": 250,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "RNO": {
+        "char": "R",
+        "position": "39.501253,-119.779589",
+        "elevation": 4519,
+        "primary_range": 60,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "SAC": {
+        "char": "S",
+        "position": "38.553806,-121.269",
+        "elevation": 258,
+        "primary_range": 5,
+        "secondary_range": 250,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "SCK": {
+        "char": "A",
+        "position": "37.887714,-121.24351",
+        "elevation": 121,
+        "primary_range": 60,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "SUU": {
+        "char": "T",
+        "position": "38.250619,-121.92464",
+        "elevation": 186,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "RBL": {
+        "char": "F",
+        "position": "40.146167,-122.30453",
+        "elevation": 711,
+        "primary_range": 250,
+        "secondary_range": 250,
+        "silence_angle": 30,
+        "slope_angle": 1.3
+      },
+      "WLWA": {
+        "char": "0",
+        "position": "39.5234,-122.17",
+        "elevation": 275,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0
+      },
+      "SPZA": {
+        "char": "1",
+        "position": "39.48469,-118.857",
+        "elevation": 4150,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 1.5
+      },
+      "RNOA": {
+        "char": "2",
+        "position": "39.5837,-119.799",
+        "elevation": 5450,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0
+      },
+      "JAQA": {
+        "char": "3",
+        "position": "38.34001,-120.721",
+        "elevation": 2275,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "SMFA": {
+        "char": "4",
+        "position": "38.7824,-121.694",
+        "elevation": 200,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0
+      },
+      "SQLA": {
+        "char": "5",
+        "position": "37.41051,-122.307",
+        "elevation": 2300,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0
+      },
+      "RHVA": {
+        "char": "6",
+        "position": "37.3227,-121.755",
+        "elevation": 1000,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0
+      },
+      "O27A": {
+        "char": "7",
+        "position": "37.6415,-120.628",
+        "elevation": 300,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "SNSA": {
+        "char": "8",
+        "position": "36.5348,-121.62",
+        "elevation": 3475,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0
+      },
+      "MAEA": {
+        "char": "9",
+        "position": "37.02199,-120.135",
+        "elevation": 375,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "D86A": {
+        "char": "10",
+        "position": "36.5178,-119.414",
+        "elevation": 425,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "TRKA": {
+        "char": "11",
+        "position": "39.31711,-120.14",
+        "elevation": 5974,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      },
+      "TVLA": {
+        "char": "11",
+        "position": "38.8892,-119.998",
+        "elevation": 6338,
+        "primary_range": 1,
+        "secondary_range": 60,
+        "silence_angle": 30,
+        "slope_angle": 0.3
+      }
+    },
+    "range": 45,
+    "scratchpads": {},
+    "airports": {
+      "SFO": {},
+      "OAK": {},
+      "SJC": {},
+      "SMF": {},
+      "MHR": {},
+      "MRY": {},
+      "MOD": {},
+      "SCK": {}
+    },
+    "automatic_scratchpad_assignment": [
+      {
+        "config_plan": "*",
+        "entry_fix": "SIL",
+        "exit_fix": "SJC",
+        "altitude": "*",
+        "scratchpad1": "SJ1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "STU",
+        "exit_fix": "SJC",
+        "altitude": "*",
+        "scratchpad1": "SJ1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "ZIN",
+        "exit_fix": "SJC",
+        "altitude": "*",
+        "scratchpad1": "SJ1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "FRL",
+        "exit_fix": "SJC",
+        "altitude": "*",
+        "scratchpad1": "SJ1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "ZOM",
+        "exit_fix": "SFO",
+        "altitude": "*",
+        "scratchpad1": "YSM",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "LOZ",
+        "exit_fix": "SFO",
+        "altitude": "*",
+        "scratchpad1": "SF1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SER",
+        "exit_fix": "SFO",
+        "altitude": "*",
+        "scratchpad1": "SF1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "ALW",
+        "exit_fix": "SFO",
+        "altitude": "*",
+        "scratchpad1": "SF1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "ARG",
+        "exit_fix": "SFO",
+        "altitude": "*",
+        "scratchpad1": "SF1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "AAN",
+        "exit_fix": "OAK",
+        "altitude": "*",
+        "scratchpad1": "OA1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "WEB",
+        "exit_fix": "OAK",
+        "altitude": "*",
+        "scratchpad1": "OA1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "EMZ",
+        "exit_fix": "OAK",
+        "altitude": "*",
+        "scratchpad1": "OA1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "OAK",
+        "altitude": "*",
+        "scratchpad1": "OA1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "ARG",
+        "exit_fix": "OAK",
+        "altitude": "*",
+        "scratchpad1": "OA1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "NUR",
+        "exit_fix": "SMF",
+        "altitude": "*",
+        "scratchpad1": "SM1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "MA1",
+        "exit_fix": "MHR",
+        "altitude": "*",
+        "scratchpad1": "MA1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SLM",
+        "exit_fix": "SMF",
+        "altitude": "*",
+        "scratchpad1": "SM1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RR1",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RN1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SCO",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RN1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "BBO",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RN1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "KLU",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RN1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "UUP",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RN1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "HOB",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RN1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RM1",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RN1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RR1",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RN1",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "ALC",
+        "altitude": "*",
+        "scratchpad1": "ALC",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "AMA",
+        "altitude": "*",
+        "scratchpad1": "AMK",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "BEB",
+        "altitude": "*",
+        "scratchpad1": "BEB",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "CIN",
+        "altitude": "*",
+        "scratchpad1": "CIN",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "GRT",
+        "altitude": "*",
+        "scratchpad1": "GRT",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "DED",
+        "altitude": "*",
+        "scratchpad1": "DHD",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "ORR",
+        "altitude": "*",
+        "scratchpad1": "ORR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "MOG",
+        "altitude": "*",
+        "scratchpad1": "MOG",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "TIP",
+        "altitude": "*",
+        "scratchpad1": "TPR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "SYR",
+        "altitude": "*",
+        "scratchpad1": "SRH",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "YYU",
+        "altitude": "*",
+        "scratchpad1": "FOI",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "KTI",
+        "altitude": "*",
+        "scratchpad1": "KTI",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "KAY",
+        "altitude": "*",
+        "scratchpad1": "KAY",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "SSY",
+        "altitude": "*",
+        "scratchpad1": "SSY",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "NTE",
+        "altitude": "*",
+        "scratchpad1": "NTE",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SFO",
+        "exit_fix": "ELK",
+        "altitude": "*",
+        "scratchpad1": "SM2",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "ELK",
+        "altitude": "*",
+        "scratchpad1": "SM2",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "ALC",
+        "altitude": "*",
+        "scratchpad1": "ALC",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "AMA",
+        "altitude": "*",
+        "scratchpad1": "AMK",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "BEB",
+        "altitude": "*",
+        "scratchpad1": "BEB",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "CIN",
+        "altitude": "*",
+        "scratchpad1": "CIN",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "GRT",
+        "altitude": "*",
+        "scratchpad1": "GRT",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "DED",
+        "altitude": "*",
+        "scratchpad1": "DHD",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "ORR",
+        "altitude": "*",
+        "scratchpad1": "ORR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "MOG",
+        "altitude": "*",
+        "scratchpad1": "MOG",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "TIP",
+        "altitude": "*",
+        "scratchpad1": "TPR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "SYR",
+        "altitude": "*",
+        "scratchpad1": "SRH",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "YYU",
+        "altitude": "*",
+        "scratchpad1": "FOI",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "KTI",
+        "altitude": "*",
+        "scratchpad1": "KTI",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "KAY",
+        "altitude": "*",
+        "scratchpad1": "KAY",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "SSY",
+        "altitude": "*",
+        "scratchpad1": "SSY",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "NTE",
+        "altitude": "*",
+        "scratchpad1": "NTE",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "OAK",
+        "exit_fix": "BLE",
+        "altitude": "*",
+        "scratchpad1": "FRM",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "HWD",
+        "exit_fix": "BLE",
+        "altitude": "*",
+        "scratchpad1": "FRM",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "HWD",
+        "exit_fix": "STE",
+        "altitude": "*",
+        "scratchpad1": "STV",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "CCR",
+        "exit_fix": "BLE",
+        "altitude": "*",
+        "scratchpad1": "FRM",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "CCR",
+        "exit_fix": "STE",
+        "altitude": "*",
+        "scratchpad1": "STV",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "LVK",
+        "exit_fix": "STE",
+        "altitude": "*",
+        "scratchpad1": "STV",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "ALC",
+        "altitude": "*",
+        "scratchpad1": "ALC",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "AMA",
+        "altitude": "*",
+        "scratchpad1": "AMK",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "BEB",
+        "altitude": "*",
+        "scratchpad1": "BEB",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "CIN",
+        "altitude": "*",
+        "scratchpad1": "CIN",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "HRN",
+        "altitude": "*",
+        "scratchpad1": "HRN",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "ORR",
+        "altitude": "*",
+        "scratchpad1": "ORR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "MOG",
+        "altitude": "*",
+        "scratchpad1": "MOG",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "TIP",
+        "altitude": "*",
+        "scratchpad1": "TPR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "SYR",
+        "altitude": "*",
+        "scratchpad1": "SRH",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "BLE",
+        "altitude": "*",
+        "scratchpad1": "FRM",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "NTE",
+        "altitude": "*",
+        "scratchpad1": "NTE",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "JFR",
+        "altitude": "*",
+        "scratchpad1": "JFR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SJC",
+        "exit_fix": "VLR",
+        "altitude": "*",
+        "scratchpad1": "VLR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "PAO",
+        "exit_fix": "BLE",
+        "altitude": "*",
+        "scratchpad1": "FRM",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RHV",
+        "exit_fix": "BLE",
+        "altitude": "*",
+        "scratchpad1": "FRM",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SQL",
+        "exit_fix": "BLE",
+        "altitude": "*",
+        "scratchpad1": "FRM",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "MRY",
+        "exit_fix": "SER",
+        "altitude": "*",
+        "scratchpad1": "SFR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SMF",
+        "exit_fix": "DOS",
+        "altitude": "*",
+        "scratchpad1": "DOS",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SMF",
+        "exit_fix": "FRA",
+        "altitude": "*",
+        "scratchpad1": "FRA",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "FRO",
+        "altitude": "*",
+        "scratchpad1": "FRO",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SMF",
+        "exit_fix": "RAL",
+        "altitude": "*",
+        "scratchpad1": "RLY",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SMF",
+        "exit_fix": "MCS",
+        "altitude": "*",
+        "scratchpad1": "MCS",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "SMF",
+        "exit_fix": "CED",
+        "altitude": "*",
+        "scratchpad1": "SFO",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "SAC",
+        "altitude": "*",
+        "scratchpad1": "SA9",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RNO",
+        "exit_fix": "YER",
+        "altitude": "*",
+        "scratchpad1": "RYA",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RNO",
+        "exit_fix": "HAL",
+        "altitude": "*",
+        "scratchpad1": "HAL",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RNO",
+        "exit_fix": "PYG",
+        "altitude": "*",
+        "scratchpad1": "PYG",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RNO",
+        "exit_fix": "CRD",
+        "altitude": "*",
+        "scratchpad1": "CRD",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RNO",
+        "exit_fix": "DAR",
+        "altitude": "*",
+        "scratchpad1": "DAR",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RNO",
+        "exit_fix": "MRL",
+        "altitude": "*",
+        "scratchpad1": "MRL",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RNO",
+        "exit_fix": "PES",
+        "altitude": "*",
+        "scratchpad1": "PES",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "RNO",
+        "exit_fix": "BLK",
+        "altitude": "*",
+        "scratchpad1": "BLK",
+        "flight_type": "P"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "APC",
+        "altitude": "*",
+        "scratchpad1": "APC",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "BAB",
+        "altitude": "*",
+        "scratchpad1": "BAB",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "CA7",
+        "altitude": "*",
+        "scratchpad1": "CA7",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "CCR",
+        "altitude": "*",
+        "scratchpad1": "CCR",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "HWD",
+        "altitude": "*",
+        "scratchpad1": "HWD",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "LVK",
+        "altitude": "*",
+        "scratchpad1": "LVK",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "MHR",
+        "altitude": "*",
+        "scratchpad1": "MHR",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "MRY",
+        "altitude": "*",
+        "scratchpad1": "MRY",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "NUQ",
+        "altitude": "*",
+        "scratchpad1": "NUQ",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "OAK",
+        "altitude": "*",
+        "scratchpad1": "OAK",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "PAO",
+        "altitude": "*",
+        "scratchpad1": "PAO",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "RHV",
+        "altitude": "*",
+        "scratchpad1": "RHV",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "RNO",
+        "altitude": "*",
+        "scratchpad1": "RNO",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "SFO",
+        "altitude": "*",
+        "scratchpad1": "SFO",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "SMF",
+        "altitude": "*",
+        "scratchpad1": "SMF",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "SJC",
+        "altitude": "*",
+        "scratchpad1": "SJC",
+        "flight_type": "A"
+      },
+      {
+        "config_plan": "*",
+        "entry_fix": "*",
+        "exit_fix": "SQL",
+        "altitude": "*",
+        "scratchpad1": "SQL",
+        "flight_type": "A"
+      }
+    ],
+    "fix_pair_configuration": {
+      "plans": {
+        "C1E": "C1E",
+        "C3E": "C3E"
+      },
+      "fix_pair_assignments": {
+        "arrival": [
+          {
+            "fix_pair": ["SLM", "SMF"],
+            "tcp": {
+              "C1E,C3E": "5B"
+            }
+          },
+          {
+            "fix_pair": ["NUR", "SMF"],
+            "tcp": {
+              "C1E,C3E": "5P"
+            }
+          }
+        ]
+      }
+    },
+    "significant_points": {
+      "AANET": {
+        "short_name": "AAN"
+      },
+      "ALANN": {
+        "short_name": "ALA"
+      },
+      "ALCOA": {
+        "short_name": "ALC"
+      },
+      "ALLBE": {
+        "short_name": "ALL"
+      },
+      "ALWYS": {
+        "short_name": "ALW"
+      },
+      "AMAKR": {
+        "short_name": "AMK"
+      },
+      "ARGGG": {
+        "short_name": "ARG"
+      },
+      "AVE": {},
+      "BAART": {
+        "short_name": "BAA"
+      },
+      "BBOOT": {
+        "short_name": "BBO"
+      },
+      "BSR": {},
+      "BEBOP": {
+        "short_name": "BEB"
+      },
+      "BLEAR": {
+        "short_name": "BLE"
+      },
+      "BLKJK": {
+        "short_name": "BLK"
+      },
+      "CEDES": {
+        "short_name": "CED"
+      },
+      "CINNY": {
+        "short_name": "CIN"
+      },
+      "CRDDZ": {
+        "short_name": "CRD"
+      },
+      "DARBI": {
+        "short_name": "DAR"
+      },
+      "DEDHD": {
+        "short_name": "DED"
+      },
+      "DOSCO": {
+        "short_name": "DOS"
+      },
+      "EBAYE": {
+        "short_name": "EBY"
+      },
+      "ELKOE": {
+        "short_name": "ELK"
+      },
+      "EMZOH": {
+        "short_name": "EMZ"
+      },
+      "ENI": {},
+      "FMG": {},
+      "YYUNG": {
+        "short_name": "YYU"
+      },
+      "FRA": {},
+      "FRAME": {
+        "short_name": "FRM"
+      },
+      "FRLON": {
+        "short_name": "FRL"
+      },
+      "FROGO": {
+        "short_name": "FRO"
+      },
+      "FTHIL": {
+        "short_name": "FTL"
+      },
+      "GOBBS": {
+        "short_name": "GOB"
+      },
+      "GRTFL": {
+        "short_name": "GRT"
+      },
+      "HALLE": {
+        "short_name": "HAL"
+      },
+      "HOBOA": {
+        "short_name": "HOB"
+      },
+      "HRNER": {
+        "short_name": "HRN"
+      },
+      "JFREE": {
+        "short_name": "JFR"
+      },
+      "KAYEX": {
+        "short_name": "KAY"
+      },
+      "KLUBS": {
+        "short_name": "KLU"
+      },
+      "KTINA": {
+        "short_name": "KTI"
+      },
+      "LANDO": {
+        "short_name": "LDO"
+      },
+      "LIDAT": {
+        "short_name": "LID"
+      },
+      "LIN": {},
+      "LOZIT": {
+        "short_name": "LOZ"
+      },
+      "MACHU": {
+        "short_name": "MAC"
+      },
+      "MACUS": {
+        "short_name": "MCS"
+      },
+      "MKNNA": {
+        "short_name": "MKN"
+      },
+      "MOGEE": {
+        "short_name": "MOG"
+      },
+      "MOXEE": {
+        "short_name": "MOX"
+      },
+      "MRLET": {
+        "short_name": "MRL"
+      },
+      "MYYAA": {
+        "short_name": "RM1"
+      },
+      "NTELL": {
+        "short_name": "NTE"
+      },
+      "OAL": {},
+      "OAKEY": {
+        "short_name": "OKY"
+      },
+      "OAKES": {
+        "short_name": "OAK"
+      },
+      "ORRCA": {
+        "short_name": "ORR"
+      },
+      "PESKE": {
+        "short_name": "PES"
+      },
+      "PXN": {},
+      "PYGOW": {
+        "short_name": "PYG"
+      },
+      "REBRG": {
+        "short_name": "RBR"
+      },
+      "RDD": {},
+      "RBL": {},
+      "RALEY": {
+        "short_name": "RLY"
+      },
+      "RYANN": {
+        "short_name": "RYA"
+      },
+      "SCOLA": {
+        "short_name": "SCO"
+      },
+      "SERFR": {
+        "short_name": "SER"
+      },
+      "SHIMR": {
+        "short_name": "SHI"
+      },
+      "SIGNA": {
+        "short_name": "SIG"
+      },
+      "SILCN": {
+        "short_name": "SIL"
+      },
+      "SLMMR": {
+        "short_name": "SLM"
+      },
+      "STEEV": {
+        "short_name": "STE"
+      },
+      "STUBL": {
+        "short_name": "STU"
+      },
+      "NURAY": {
+        "short_name": "NUR"
+      },
+      "SYRAH": {
+        "short_name": "SYR"
+      },
+      "SUSEY": {
+        "short_name": "SSY"
+      },
+      "TARVR": {
+        "short_name": "RR1"
+      },
+      "TIPRE": {
+        "short_name": "TIP"
+      },
+      "TRUCK": {
+        "short_name": "TRU"
+      },
+      "UUPPP": {
+        "short_name": "UUP"
+      },
+      "VLREE": {
+        "short_name": "VLR"
+      },
+      "WEBRR": {
+        "short_name": "WEB"
+      },
+      "YERIN": {
+        "short_name": "YER"
+      },
+      "ZINNN": {
+        "short_name": "ZIN"
+      },
+      "ZOMER": {
+        "short_name": "ZOM"
+      }
+    },
+    "video_map_file": "videomaps/ZOA-NCT.mappack",
+    "airspace_awareness": [
+      {
+        "fixes": ["NTELL", "KAYEX", "SUSEY", "KTINA", "JFREE", "VLREE", "TECKY"],
+        "altitude_range": [19000, 999999],
+        "receiving_controller": "C11"
+      },
+      {
+        "fixes": ["YYUNG", "LIBBO", "BSR", "SXC", "FLW", "GVO"],
+        "altitude_range": [19000, 999000],
+        "receiving_controller": "C14"
+      },
+      {
+        "fixes": ["ALCOA", "CINNY", "BEBOP", "MOLEN", "STINS", "AMAKR"],
+        "altitude_range": [0, 999000],
+        "receiving_controller": "C35"
+      },
+      {
+        "fixes": ["GRTFL", "DEDHD", "HRNER", "RBL", "SGD", "ENI", "PYE", "SUU", "CCR", "RAGGS", "BURDE"],
+        "altitude_range": [19000, 999999],
+        "receiving_controller": "C41"
+      },
+      {
+        "fixes": ["SGD", "ENI", "PYE", "SUU", "CCR"],
+        "altitude_range": [0, 10000],
+        "receiving_controller": "11S"
+      },
+      {
+        "fixes": ["ORRCA", "MOGEE", "TIPRE", "SYRAH", "ORANG", "FTHIL", "FROGO", "HNW", "FRA"],
+        "altitude_range": [19000, 999999],
+        "receiving_controller": "C29"
+      }
+    ],
+    "coordination_fixes": {
+      "OSI": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "CORKK": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "FRLON": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "RAZRR": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "BYRON": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "MOVDD": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "GOALI": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "SILCN": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "LAANE": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "LOZIT": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "ANJEE": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "FLOWZ": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "MOD": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "PIRAT": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "NRRLI": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "ZOMER": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "AANET": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "BANND": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "SKIZM": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "KARNN": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "WRAPS": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "WEBRR": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "ANAHO": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "EELZA": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "HOSME": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "HOBOA": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "RYANN": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "TEXSS": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "NEUPS": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "MYYAA": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "ISYOH": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "SLMMR": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "LOMBO": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "FOOLZ": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "FATHM": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "DYAMD": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "COGOL": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "LUCAB": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "BSR": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "PXN": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "ORRCA": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ],
+      "TIPRE": [
+        {
+          "type": "route",
+          "to": "NCT",
+          "from": "ZOA"
+        }
+      ]
+    },
+    "areas": {
+      "1": {
+        "video_maps": [
+          "RVMNCT903S",
+          "RVMNCT907S",
+          "RVMNCT921S",
+          "RVMNCT905S",
+          "RVMNCT906S",
+          "RVMNCT904S",
+          "RVMNCT901S",
+          "RVMNCT903S",
+          "RVMNCT905S",
+          "RVMNCT907S",
+          "RVMNCT909S",
+          "RVMNCT911S",
+          "RVMNCT913S",
+          "RVMNCT916S",
+          "RVMNCT922S",
+          "RVMNCT924S",
+          "RVMNCT931S",
+          "RVMNCT941S",
+          "RVMNCT943S",
+          "RVMNCT945S",
+          "",
+          "",
+          "RVMNCT902S",
+          "RVMNCT904S",
+          "RVMNCT906S",
+          "RVMNCT908S",
+          "RVMNCT910S",
+          "",
+          "RVMNCT915S",
+          "RVMNCT921S",
+          "RVMNCT923S",
+          "RVMNCT925S",
+          "RVMNCT934S",
+          "RVMNCT942S",
+          "RVMNCT944S",
+          "RVMNCT946S"
+        ],
+        "center": "KSJC",
+        "range": 45,
+        "altimeters": ["KMRY", "KSCK", "KSJC", "KSNS"],
+        "airspace_awareness": [
+          {
+            "fixes": ["NTELL", "JFREE", "VLREE", "TECKY"],
+            "altitude_range": [19000, 999999],
+            "receiving_controller": "C11"
+          },
+          {
+            "fixes": ["ALCOA", "CINNY", "BEBOP", "MOLEN", "STINS", "AMAKR"],
+            "altitude_range": [0, 19000],
+            "receiving_controller": "4Q"
+          },
+          {
+            "fixes": ["GRTFL", "DEDHD", "HRNER", "RBL", "SGD", "ENI", "PYE", "SUU", "CCR", "RAGGS", "BURDE"],
+            "altitude_range": [15000, 23000],
+            "receiving_controller": "4Q"
+          },
+          {
+            "fixes": ["ORRCA", "MOGEE", "TIPRE", "SYRAH", "ORANG", "FTHIL", "FROGO", "HNW", "FRA"],
+            "altitude_range": [15000, 29000],
+            "receiving_controller": "4Q"
+          }
+        ],
+        "system_altimeter": "KSJC"
+      },
+      "2": {
+        "video_maps": [
+          "RVMNCT903S",
+          "RVMNCT963S",
+          "RVMNCT926S",
+          "RVMNCT905S",
+          "RVMNCT904S",
+          "RVMNCT908S",
+          "RVMNCT901S",
+          "RVMNCT903S",
+          "RVMNCT905S",
+          "RVMNCT907S",
+          "RVMNCT909S",
+          "RVMNCT913S",
+          "RVMNCT915S",
+          "RVMNCT917S",
+          "RVMNCT919S",
+          "RVMNCT926S",
+          "RVMNCT931S",
+          "RVMNCT941S",
+          "RVMNCT943S",
+          "RVMNCT961S",
+          "RVMNCT967S",
+          "",
+          "RVMNCT902S",
+          "RVMNCT904S",
+          "RVMNCT906S",
+          "RVMNCT908S",
+          "RVMNCT910S",
+          "RVMNCT914S",
+          "RVMNCT916S",
+          "RVMNCT918S",
+          "RVMNCT923S",
+          "RVMNCT928S",
+          "RVMNCT934S",
+          "RVMNCT942S",
+          "RVMNCT945S",
+          "RVMNCT965S"
+        ],
+        "center": "KSFO",
+        "range": 80,
+        "altimeters": ["KSFO"],
+        "system_altimeter": "KSFO"
+      },
+      "3": {
+        "video_maps": [
+          "RVMNCT903S",
+          "RVMNCT907S",
+          "RVMNCT921S",
+          "RVMNCT905S",
+          "RVMNCT906S",
+          "RVMNCT904S",
+          "RVMNCT901S",
+          "RVMNCT903S",
+          "RVMNCT905S",
+          "RVMNCT907S",
+          "RVMNCT909S",
+          "RVMNCT911S",
+          "RVMNCT913S",
+          "RVMNCT916S",
+          "RVMNCT922S",
+          "RVMNCT924S",
+          "RVMNCT931S",
+          "RVMNCT941S",
+          "RVMNCT943S",
+          "RVMNCT945S",
+          "",
+          "",
+          "RVMNCT902S",
+          "RVMNCT904S",
+          "RVMNCT906S",
+          "RVMNCT908S",
+          "RVMNCT910S",
+          "",
+          "RVMNCT915S",
+          "RVMNCT921S",
+          "RVMNCT923S",
+          "RVMNCT925S",
+          "RVMNCT934S",
+          "RVMNCT942S",
+          "RVMNCT944S",
+          "RVMNCT946S"
+        ],
+        "center": "ALTAM",
+        "range": 60,
+        "altimeters": ["KOAK", "KHWD", "KSCK", "KLVK", "KMOD", "KMER"],
+        "system_altimeter": "KOAK"
+      },
+      "4": {
+        "video_maps": [
+          "RVMNCT903S",
+          "RVMNCT908S",
+          "RVMNCT906S",
+          "RVMNCT905S",
+          "RVMNCT904S",
+          "RVMNCT967S",
+          "RVMNCT901S",
+          "RVMNCT903S",
+          "RVMNCT905S",
+          "RVMNCT907S",
+          "RVMNCT909S",
+          "RVMNCT911S",
+          "RVMNCT913S",
+          "RVMNCT916S",
+          "RVMNCT922S",
+          "RVMNCT924S",
+          "RVMNCT931S",
+          "RVMNCT935S",
+          "RVMNCT941S",
+          "RVMNCT943S",
+          "RVMNCT945S",
+          "",
+          "RVMNCT902S",
+          "RVMNCT904S",
+          "RVMNCT906S",
+          "RVMNCT908S",
+          "RVMNCT910S",
+          "",
+          "RVMNCT915S",
+          "RVMNCT911S",
+          "RVMNCT923S",
+          "RVMNCT925S",
+          "RVMNCT934S",
+          "RVMNCT936S",
+          "RVMNCT942S",
+          "RVMNCT944S",
+          "RVMNCT946S"
+        ],
+        "center": "KOAK",
+        "range": 50,
+        "altimeters": ["KSFO", "KOAK"],
+        "system_altimeter": "KSFO"
+      },
+      "5": {
+        "video_maps": [
+          "RVMNCT903S",
+          "RVMNCT907S",
+          "RVMNCT913S",
+          "RVMNCT905S",
+          "RVMNCT904S",
+          "RVMNCT906S",
+          "RVMNCT901S",
+          "RVMNCT903S",
+          "RVMNCT905S",
+          "RVMNCT907S",
+          "RVMNCT909S",
+          "RVMNCT911S",
+          "RVMNCT913S",
+          "RVMNCT916S",
+          "RVMNCT922S",
+          "RVMNCT924S",
+          "RVMNCT931S",
+          "RVMNCT935S",
+          "RVMNCT945S",
+          "",
+          "",
+          "",
+          "RVMNCT902S",
+          "RVMNCT904S",
+          "RVMNCT906S",
+          "RVMNCT908S",
+          "RVMNCT910S",
+          "",
+          "RVMNCT915S",
+          "RVMNCT921S",
+          "RVMNCT923S",
+          "RVMNCT925S",
+          "RVMNCT934S",
+          "RVMNCT936S",
+          "RVMNCT946S"
+        ],
+        "center": "KMHR",
+        "range": 65,
+        "altimeters": ["KSMF", "KMHR", "KSAC"],
+        "airspace_awareness": [
+          {
+            "fixes": ["RBL"],
+            "altitude_range": [19000, 999999],
+            "receiving_controller": "C42"
+          },
+          {
+            "fixes": ["CINNY", "BEBOP", "SGD", "ENI", "PYE", "SUU", "CCR", "RAGGS", "BURDE"],
+            "altitude_range": [11000, 999999],
+            "receiving_controller": "C41"
+          },
+          {
+            "fixes": ["FTHIL", "FROGO", "HNW", "FRA"],
+            "altitude_range": [19000, 999999],
+            "receiving_controller": "C29"
+          },
+          {
+            "fixes": ["MACUS", "SHUFL", "RALEY", "MVA", "OAL", "DUDES", "DARBI", "MRLET", "SWR"],
+            "altitude_range": [19000, 999999],
+            "receiving_controller": "C44"
+          },
+          {
+            "fixes": ["PYGOW", "CRDDZ", "HALLE", "BLKJK", "LLC", "FMG"],
+            "altitude_range": [19000, 999999],
+            "receiving_controller": "C45"
+          },
+          {
+            "fixes": ["YERIN", "PEKSE"],
+            "altitude_range": [19000, 999999],
+            "receiving_controller": "C46"
+          }
+        ],
+        "system_altimeter": "KSMF"
+      },
+      "8": {
+        "video_maps": [
+          "RVMNCT903S",
+          "RVMNCT907S",
+          "RVMNCT921S",
+          "RVMNCT905S",
+          "RVMNCT906S",
+          "RVMNCT904S",
+          "RVMNCT901S",
+          "RVMNCT903S",
+          "RVMNCT905S",
+          "RVMNCT907S",
+          "RVMNCT909S",
+          "RVMNCT911S",
+          "RVMNCT913S",
+          "RVMNCT916S",
+          "RVMNCT922S",
+          "RVMNCT924S",
+          "RVMNCT931S",
+          "RVMNCT941S",
+          "RVMNCT943S",
+          "RVMNCT945S",
+          "",
+          "",
+          "RVMNCT902S",
+          "RVMNCT904S",
+          "RVMNCT906S",
+          "RVMNCT908S",
+          "RVMNCT910S",
+          "",
+          "RVMNCT915S",
+          "RVMNCT921S",
+          "RVMNCT923S",
+          "RVMNCT925S",
+          "RVMNCT934S",
+          "RVMNCT942S",
+          "RVMNCT944S",
+          "RVMNCT946S"
+        ],
+        "center": "FMG",
+        "range": 45,
+        "altimeters": ["KRNO"],
+        "system_altimeter": "KRNO"
+      }
+    },
+    "lists": {
+      "coordination": [
+        {
+          "name": "MRY",
+          "id": "15",
+          "airports": ["KMRY"]
+        },
+        {
+          "name": "SJC",
+          "id": "17",
+          "airports": ["KSJC"]
+        },
+        {
+          "name": "SMF",
+          "id": "18",
+          "airports": ["KSMF"]
+        },
+        {
+          "name": "MHR",
+          "id": "19",
+          "airports": ["KMHR"]
+        },
+        {
+          "name": "SAC",
+          "id": "20",
+          "airports": ["KSAC"]
+        },
+        {
+          "name": "BAB",
+          "id": "21",
+          "airports": ["KBAB"]
+        },
+        {
+          "name": "RNOR",
+          "id": "22",
+          "airports": ["KRNO"]
+        },
+        {
+          "name": "PAO",
+          "id": "24",
+          "airports": ["KPAO"]
+        },
+        {
+          "name": "RHV",
+          "id": "25",
+          "airports": ["KRHV"]
+        },
+        {
+          "name": "SCK",
+          "id": "26",
+          "airports": ["KSCK"]
+        },
+        {
+          "name": "HWD",
+          "id": "27",
+          "airports": ["KHWD"]
+        },
+        {
+          "name": "LVK",
+          "id": "28",
+          "airports": ["KLVK"]
+        },
+        {
+          "name": "MOD",
+          "id": "29",
+          "airports": ["KMOD"]
+        },
+        {
+          "name": "NUQ",
+          "id": "30",
+          "airports": ["KNUQ"]
+        },
+        {
+          "name": "SNS",
+          "id": "31",
+          "airports": ["KSNS"]
+        },
+        {
+          "name": "SQL",
+          "id": "32",
+          "airports": ["KSQL"]
+        }
+      ],
+      "ssa": {
+        "altimeters": ["KSJC", "KMRY", "KSNS", "KPAO"],
+        "system_altimeter": "KSFO"
+      }
+    }
+  },
+  "handoff_ids": [
+    {
+      "id": "FAT",
+      "prefix": "3"
+    },
+    {
+      "id": "NFL",
+      "prefix": "5"
+    },
+    {
+      "id": "NLC",
+      "prefix": "4"
+    },
+    {
+      "id": "FACSFAC SD",
+      "prefix": "2"
+    },
+    {
+      "id": "SUU",
+      "prefix": "1"
+    },
+    {
+      "id": "ZLA",
+      "prefix": "L"
+    },
+    {
+      "id": "ZOA",
+      "prefix": "C"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "time": "2026-12-06T01:25:00.758620126Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "KOWMFSV6EE4K2HNZC72NWJWVEQ",
+  "transcript": "frontier flight six eighty six potomac approach",
+  "whisper_duration_ms": 51.182,
+  "audio_duration_ms": 2344,
+  "processor": "GPU: NVIDIA GeForce RTX 5080 (15977MB)",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0.bin",
+  "callsign": "",
+  "command": "",
+  "stt_aircraft": {
+    "Frontier Flight six 86": {
+      "Callsign": "FFT686",
+      "AircraftType": "A20N",
+      "Fixes": {
+        "Ronald Reagan Washington National": "KDCA"
+      },
+      "CandidateApproaches": {
+        "RNAV Runway 15": "R15",
+        "RNAV Y Runway 19": "RY9",
+        "RNAV Z Runway 19": "RZ9",
+        "River Visual Runway 19": "RIV"
+      },
+      "CandidateVisualApproaches": {
+        "visual approach runway one five": "15",
+        "visual approach runway one niner": "19",
+        "visual one five": "15",
+        "visual one niner": "19",
+        "visual runway one five": "15",
+        "visual runway one niner": "19"
+      },
+      "ApproachFixes": {
+        "R15": {
+          "Avole": "AVOLE",
+          "Punkin": "PUNKN"
+        },
+        "RIV": {
+          "Daric": "DARIC",
+          "Fergi": "FERGI"
+        },
+        "RY9": {
+          "Dalla": "DALLA",
+          "Daric": "DARIC",
+          "Rork": "RORRK",
+          "Sunny": "SUNEY",
+          "Udere": "UDERE",
+          "slacker": "SLAKR"
+        },
+        "RZ9": {
+          "Daric": "DARIC",
+          "Firop": "FIROP",
+          "Fonvi": "FONVI",
+          "Greys": "GREYZ",
+          "Jubol": "JUBOL",
+          "Sunny": "SUNEY",
+          "Wirso": "WIRSO"
+        }
+      },
+      "DepartureAirport": "KDEN",
+      "STAR": "FRDMM7",
+      "Route": [
+        "KDCA"
+      ],
+      "RouteWaypoints": [
+        {
+          "Fix": "KDCA",
+          "Location": "N038.51.05.185,W077.02.15.791"
+        }
+      ],
+      "Position": "N038.55.46.421,W077.23.43.416",
+      "Altitude": 6853,
+      "Heading": 105,
+      "Speed": 297,
+      "AssignedHeading": 70,
+      "State": "arrival",
+      "ControllerFrequency": "1V",
+      "TrackingController": "1V",
+      "TrackedByUser": true,
+      "LAHSORunways": [
+        "1",
+        "19",
+        "4",
+        "22",
+        "4",
+        "22",
+        "15",
+        "33"
+      ]
+    }
+  },
+  "report": "2026-12-06/012500.758-2444"
+}

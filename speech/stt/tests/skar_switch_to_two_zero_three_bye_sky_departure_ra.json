@@ -1,0 +1,37 @@
+{
+  "time": "2026-11-23T23:40:06.170182862Z",
+  "level": "INFO",
+  "msg": "STT command",
+  "session_id": "LIMUEJLEZPTGWDZA3KHTCUUW3E",
+  "transcript": "skar switch to two zero three bye sky departure radar contact clear direct ro",
+  "retry_transcript": "skywest two two zero three bye sky departure radar contact clear direct rur",
+  "whisper_duration_ms": 364.599,
+  "audio_duration_ms": 3656,
+  "processor": "GPU: NVIDIA GeForce RTX 5080 (15977MB)",
+  "whisper_model": "ggml-rasr-parakeet-v1-q8_0",
+  "callsign": "SKW5203",
+  "command": "DROARR",
+  "stt_aircraft": {
+    "SkyWest 52 zero three": {
+      "Callsign": "SKW5203",
+      "AircraftType": "E75L",
+      "Fixes": {
+        "Boise Air Terminal/Gowen": "KBOI",
+        "Roar": "ROARR"
+      },
+      "Route": [
+        "ROARR",
+        "AMFAL",
+        "MJANE",
+        "KDEN"
+      ],
+      "Altitude": 3972,
+      "Heading": 100,
+      "Speed": 195,
+      "State": "departure",
+      "ControllerFrequency": "1G",
+      "TrackingController": "1G"
+    }
+  },
+  "report": "2026-11-23/234006.170-3029"
+}

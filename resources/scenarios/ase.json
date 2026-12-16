@@ -1,0 +1,393 @@
+{
+  "tracon": "ASE",
+  "airports": {
+    "KEGE": {
+      "vfr": {
+        "random_routes": {
+          "rate": 10
+        }
+      }
+    },
+    "KASE": {
+      "vfr": {
+        "routes": [
+          {
+            "destination": "KEGE",
+            "name": "KASE-KEGE River Route",
+            "fleet": "GAturbine",
+            "waypoints": "N039.15.46.444,W106.53.17.653 N039.18.41.113,W106.56.22.910 N039.20.14.524,W106.59.34.621 N039.22.02.424,W107.02.02.030 N039.23.48.016,W107.05.57.467 N039.27.21.247,W107.06.07.080 N039.31.16.382,W107.03.31.129 N039.34.03.196,W107.00.03.845 N039.37.16.006,W106.58.33.674 N039.38.08.012,W106.57.19.132",
+            "rate": 40
+          }
+        ]
+      },
+      "approaches": {
+        "L15": {
+          "runway": "15",
+          "full_name": "Localizer DME Runway 15",
+          "type": "Localizer",
+          "waypoints": [
+            "AJAXX/iaf/a13600 LIFTT/if/a13600 TIKET/a12300 XTREM/a10800/faf KYACK/a10300 RAFTR/a9700 CEYAG",
+            "WOKUV/a14000/arc4DBL/iaf IVKEF/arc4DBL/iaf/a14000 ZAKOR/arc4DBL/a14000 LIFTT/if/a13600 TIKET/a12300 XTREM/a10800/faf KYACK/a10300 RAFTR/a9700 CEYAG",
+            "BULDG/a16500 WERNR/iaf/a14000 ZAKOR/arc4DBL/a14000 LIFTT/if/a13600 TIKET/a12300 XTREM/a10800/faf KYACK/a10300 RAFTR/a9700 CEYAG"
+          ]
+        },
+        "R15": {
+          "cifp_id": "RFNV",
+          "runway": "15"
+        },
+        "LDE": {
+          "runway": "15",
+          "full_name": "Localizer DME Echo Runway 15",
+          "type": "Localizer",
+          "waypoints": [
+            "DBL/iaf JARGU/if/a13400 KICER/a12900 FIMSO/a12300 DOYPE/a11700/faf CEYAG",
+            "AJAXX/iaf JARGU/if/a13400 KICER/a12900 FIMSO/a12300 DOYPE/a11700/faf CEYAG"
+          ]
+        },
+        "V33": {
+          "full_name": "Visual Approach Runway 33",
+          "runway": "33",
+          "type": "ChartedVisual",
+          "waypoints": ["GUILT/iaf/a10000 N039.06.26.924,W106.45.53.640/faf"]
+        }
+      },
+      "departure_routes": {
+        "33": {
+          "DBL": {
+            "cleared_altitude": 16000,
+            "sid": "LINDZ1",
+            "description": "LINDZ1.DBL"
+          },
+          "LINDZ": {
+            "cleared_altitude": 16000,
+            "sid": "LINDZ1",
+            "description": "LINDZ1.LINDZ"
+          },
+          "RLG": {
+            "cleared_altitude": 16000,
+            "sid": "LINDZ1",
+            "description": "LINDZ1.RLG"
+          },
+          "EKR": {
+            "cleared_altitude": 16000,
+            "sid": "LINDZ1",
+            "description": "LINDZ1.EKR"
+          },
+          "RIL": {
+            "cleared_altitude": 16000,
+            "sid": "LINDZ1",
+            "description": "LINDZ1.RIL"
+          },
+          "JNC": {
+            "cleared_altitude": 16000,
+            "sid": "LINDZ1",
+            "description": "LINDZ1.JNC"
+          }
+        }
+      },
+      "departures": [
+        {
+          "airlines": [
+            {
+              "fleet": "fastGA",
+              "icao": "N"
+            },
+            {
+              "icao": "SKW"
+            }
+          ],
+          "altitude": 23000,
+          "destination": "KDEN",
+          "waypoints": "LINDZ IDENE JNETT HAMIC SSKII/a20000-22000 BGDEE/a17000-21000/s250/delete",
+          "exit": "LINDZ"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "N",
+              "fleet": "fastGA"
+            }
+          ],
+          "altitude": 23000,
+          "destination": "KCYS",
+          "waypoints": "RLG KGXY/delete",
+          "exit": "RLG"
+        },
+        {
+          "airlines": [
+            {
+              "fleet": "fastGA",
+              "icao": "N"
+            }
+          ],
+          "altitude": 18000,
+          "destination": "KCOS",
+          "waypoints": "LINDZ KEEPP CLIMN MROON HBU/delete",
+          "exit": "LINDZ"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SKW"
+            },
+            {
+              "icao": "N",
+              "fleet": "fastGA"
+            }
+          ],
+          "altitude": 28000,
+          "destination": "KSLC",
+          "waypoints": "RIL HELPR/delete",
+          "exit": "RIL"
+        },
+        {
+          "airlines": [
+            {
+              "fleet": "fastGA",
+              "icao": "N"
+            }
+          ],
+          "altitude": 23000,
+          "destination": "KPUB",
+          "waypoints": "LINDZ KEEPP CLIMN MROON HBU PUB/delete",
+          "exit": "LINDZ"
+        }
+      ],
+      "exit_categories": {
+        "RLG": "Northeast",
+        "RIL": "Northwest",
+        "JNC": "West",
+        "EKR": "Northwest"
+      },
+      "tower_list": 1
+    }
+  },
+  "airspace": {
+    "boundaries": {
+      "ASE_APP_MAIN": [
+        "N039.10.27.401,W107.25.57.943",
+        "N039.29.35.885,W107.22.12.806",
+        "N039.29.33.509,W107.13.18.513",
+        "N039.33.49.010,W107.13.13.212",
+        "N039.31.59.970,W107.02.52.677",
+        "N039.32.01.714,W106.59.35.747",
+        "N039.31.58.789,W106.59.55.056",
+        "N039.37.17.956,W106.32.16.285",
+        "N039.31.27.561,W106.26.39.224",
+        "N039.08.34.311,W106.25.24.270",
+        "N039.01.57.306,W106.41.09.451",
+        "N039.01.59.792,W107.14.53.627",
+        "N039.10.12.501,W107.25.56.872",
+        "N039.10.27.401,W107.25.57.943"
+      ],
+      "RIL_SHELF": [
+        "N039.29.35.885,W107.22.12.806",
+        "N039.29.33.509,W107.13.18.513",
+        "N039.33.49.010,W107.13.13.212",
+        "N039.37.24.918,W107.13.13.817",
+        "N039.35.35.302,W107.18.09.733",
+        "N039.30.03.694,W107.22.07.423",
+        "N039.29.35.747,W107.22.12.504"
+      ],
+      "EGE_SHELF": [
+        "N039.33.49.010,W107.13.13.212",
+        "N039.31.59.970,W107.02.52.677",
+        "N039.32.01.714,W106.59.35.747",
+        "N039.31.58.789,W106.59.55.056",
+        "N039.37.17.956,W106.32.16.285",
+        "N039.42.06.031,W106.35.52.029",
+        "N039.37.24.918,W107.13.13.817"
+      ]
+    },
+    "volumes": {
+      "ASE_APP": [
+        {
+          "boundaries": ["ASE_APP_MAIN"],
+          "lower": 0,
+          "upper": 21000
+        },
+        {
+          "boundaries": ["RIL_SHELF"],
+          "lower": 15000,
+          "upper": 21000
+        },
+        {
+          "boundaries": ["EGE_SHELF"],
+          "lower": 16000,
+          "upper": 21000
+        }
+      ]
+    }
+  },
+  "inbound_flows": {
+    "LAWSN": {
+      "arrivals": [
+        {
+          "airports": ["KASE"],
+          "airlines": {
+            "KASE": [
+              {
+                "airport": "KDEN",
+                "fleet": "fastGA",
+                "icao": "N"
+              },
+              {
+                "airport": "KCOS",
+                "fleet": "fastGA",
+                "icao": "N"
+              },
+              {
+                "airport": "KOMA",
+                "fleet": "fastGA",
+                "icao": "N"
+              },
+              {
+                "airport": "KTEX",
+                "fleet": "fastGA",
+                "icao": "N"
+              }
+            ]
+          },
+          "assigned_altitude": 20000,
+          "cruise_altitude": 24000,
+          "initial_altitude": 23000,
+          "description": "Northeast (D01)",
+          "initial_controller": "C11",
+          "initial_speed": 300,
+          "flight_strip_route": "WERNR ZAKOR DBL KASE",
+          "waypoints": "N039.37.27.994,W106.08.45.942 N039.36.38.652,W106.14.29.403/ho WERNR ZAKOR DBL"
+        },
+        {
+          "airports": ["KASE"],
+          "airlines": {
+            "KASE": [
+              {
+                "airport": "KPUB",
+                "fleet": "fastGA",
+                "icao": "N"
+              },
+              {
+                "airport": "KAPA",
+                "fleet": "fastGA",
+                "icao": "N"
+              }
+            ]
+          },
+          "assigned_altitude": 20000,
+          "cruise_altitude": 24000,
+          "initial_altitude": 23000,
+          "description": "Northeast (D01 Sats)",
+          "initial_controller": "C11",
+          "initial_speed": 310,
+          "flight_strip_route": "DBL KASE",
+          "waypoints": "N039.35.22.311,W106.09.15.633 N039.34.38.901,W106.12.39.704/ho DBL"
+        }
+      ]
+    },
+    "HAREI": {
+      "arrivals": [
+        {
+          "airports": ["KASE"],
+          "airlines": {
+            "KASE": [
+              {
+                "airport": "KCOS",
+                "icao": "SKW"
+              },
+              {
+                "airport": "KOMA",
+                "icao": "EDV"
+              },
+              {
+                "airport": "KSAT",
+                "fleet": "fastGA",
+                "icao": "N"
+              }
+            ]
+          },
+          "assigned_altitude": 17000,
+          "cruise_altitude": 26000,
+          "initial_altitude": 21000,
+          "description": "Southeast",
+          "initial_controller": "C11",
+          "initial_speed": 300,
+          "flight_strip_route": "DBL KASE",
+          "waypoints": "N038.48.47.993,W106.20.40.521 N038.54.37.880,W106.25.46.847/ho DBL"
+        }
+      ]
+    },
+    "LOYYD": {
+      "arrivals": [
+        {
+          "airports": ["KASE"],
+          "airlines": {
+            "KASE": [
+              {
+                "airport": "KSLC",
+                "icao": "EDV"
+              },
+              {
+                "airport": "KLAX",
+                "icao": "DPJ"
+              },
+              {
+                "airport": "KHND",
+                "icao": "JIA"
+              },
+              {
+                "airport": "KSAN",
+                "icao": "SKW"
+              }
+            ]
+          },
+          "assigned_altitude": 20000,
+          "cruise_altitude": 23000,
+          "initial_altitude": 22000,
+          "description": "Southwest",
+          "initial_controller": "C11",
+          "initial_speed": 340,
+          "flight_strip_route": "KASE",
+          "waypoints": "N039.04.40.165,W107.42.49.949 N039.06.02.150,W107.37.57.301/ho LOYYD SKIER DBL KASE"
+        }
+      ]
+    }
+  },
+  "default_scenario": "VMC 15",
+  "name": "KASE",
+  "scenarios": {
+    "VMC 15": {
+      "airspace": {
+        "1A": ["ASE_APP"]
+      },
+      "arrival_runways": [
+        {
+          "airport": "KASE",
+          "runway": "15"
+        }
+      ],
+      "inbound_rates": {
+        "LAWSN": {
+          "KASE": 5
+        },
+        "HAREI": {
+          "KASE": 5
+        },
+        "LOYYD": {
+          "KASE": 5
+        }
+      },
+      "configuration": "STD",
+      "default_maps": ["ASE BASE"],
+      "departure_runways": [
+        {
+          "airport": "KASE",
+          "rate": 15,
+          "runway": "33"
+        }
+      ],
+      "wind": {
+        "direction": "205-265"
+      }
+    }
+  }
+}

@@ -1,0 +1,1026 @@
+// stars/commands.go
+// Copyright(c) vice contributors, licensed under the GNU Public License, Version 3.
+// SPDX: GPL-3.0-only
+
+package stars
+
+import (
+	"slices"
+	"strconv"
+	"strings"
+
+	av "github.com/mmp/vice/aviation"
+	"github.com/mmp/vice/client"
+	"github.com/mmp/vice/math"
+	"github.com/mmp/vice/platform"
+	"github.com/mmp/vice/renderer"
+	"github.com/mmp/vice/scope"
+	"github.com/mmp/vice/sim"
+	"github.com/mmp/vice/util"
+
+	"github.com/AllenDang/cimgui-go/imgui"
+)
+
+type CommandMode int
+
+const (
+	// Keyboard command entry modes; can be main or DCB menu for these; sp.dcbShowAux decides.
+	CommandModeNone CommandMode = iota
+	CommandModeInitiateControl
+	CommandModeTrackReposition
+	CommandModeTrackSuspend
+	CommandModeTerminateControl
+	CommandModeHandOff
+	CommandModeVFRPlan
+	CommandModeMultiFunc
+	CommandModeFMA_TSAS
+	CommandModeIFDT
+	CommandModeFlightData
+	CommandModeCollisionAlert
+	CommandModeMin
+	CommandModeTargetGen
+	CommandModeTargetGenLock
+	CommandModeReleaseDeparture
+	CommandModeRestrictionArea
+	CommandModeDrawRoute
+	CommandModeDrawWind
+	CommandModeMacro
+
+	// These correspond to buttons on the main DCB menu.
+	CommandModeRange
+	CommandModePlaceCenter
+	CommandModeRangeRings
+	CommandModePlaceRangeRings
+	CommandModeMaps
+	CommandModeWX
+	CommandModeBrite
+	CommandModeBriteSpinner
+	CommandModeLDR
+	CommandModeLDRDir
+	CommandModeCharSize
+	CommandModeCharSizeSpinner
+	CommandModeSite
+	CommandModePref
+	CommandModeSavePrefAs
+	CommandModeSSAFilter
+	CommandModeGITextFilter
+
+	// These correspond to buttons on the secondary DCB menu.
+	CommandModeVolume
+	CommandModeHistory
+	CommandModeHistoryRate
+	CommandModePTLLength
+	CommandModeDwell
+	CommandModeTPA
+)
+
+func (c CommandMode) PreviewString(sp *Scope) string {
+	switch c {
+	case CommandModeNone:
+		return ""
+	case CommandModeInitiateControl:
+		return "IC"
+	case CommandModeTrackReposition:
+		return "RP"
+	case CommandModeTrackSuspend:
+		return "SU"
+	case CommandModeTerminateControl:
+		return "TC"
+	case CommandModeHandOff:
+		return "HD"
+	case CommandModeVFRPlan:
+		return "VP"
+	case CommandModeMultiFunc:
+		return "F"
+	case CommandModeFlightData:
+		return "DA"
+	case CommandModeFMA_TSAS:
+		return "FMA/TSAS"
+	case CommandModeIFDT:
+		return "IP"
+	case CommandModeCollisionAlert:
+		return "CA"
+	case CommandModeMin:
+		return "MIN"
+	case CommandModeTargetGen:
+		return "TG"
+	case CommandModeTargetGenLock:
+		return "TG LOCK"
+	case CommandModeReleaseDeparture:
+		return "RD"
+	case CommandModeRestrictionArea:
+		return "AR"
+	case CommandModeDrawRoute:
+		return "DRAWROUTE"
+	case CommandModeDrawWind:
+		if sp.atmosGrid != nil {
+			return "WIND " + strconv.Itoa(int(sp.atmosGrid.AltitudeForIndex(sp.windDrawAltitudeIndex)))
+		} else {
+			return "WIND"
+		}
+	case CommandModeMacro:
+		return "AM"
+	case CommandModeRange:
+		return "RANGE"
+	case CommandModePlaceCenter:
+		return "CNTR"
+	case CommandModeRangeRings:
+		return "RR"
+	case CommandModePlaceRangeRings:
+		return "PLC RR"
+	case CommandModeMaps:
+		return "MAP"
+	case CommandModeWX:
+		return "WX"
+	case CommandModeBrite:
+		return ""
+	case CommandModeBriteSpinner:
+		return "BRT"
+	case CommandModeLDR:
+		return "LLL"
+	case CommandModeLDRDir:
+		return "LDR"
+	case CommandModeCharSize:
+		return ""
+	case CommandModeCharSizeSpinner:
+		return "CHAR"
+	case CommandModeSite:
+		return "SITE"
+	case CommandModePref:
+		return "PREF"
+	case CommandModeSavePrefAs:
+		return "PREF SET NAME"
+	case CommandModeSSAFilter:
+		return ""
+	case CommandModeGITextFilter:
+		return ""
+	case CommandModeVolume:
+		return "VOL"
+	case CommandModeHistory:
+		return "HIST"
+	case CommandModeHistoryRate:
+		return "HRATE"
+	case CommandModePTLLength:
+		return "PTL"
+	case CommandModeDwell:
+		return "DWELL"
+	case CommandModeTPA:
+		return ""
+	default:
+		panic("unhandled command mode")
+	}
+}
+
+// CommandClear specifies how command state should be cleared after execution.
+type CommandClear int
+
+const (
+	ClearAll   CommandClear = iota // Clear all command state (default zero value)
+	ClearInput                     // Clear user text input but stay in same command mode
+	ClearNone                      // Don't clear any command state
+)
+
+// CommandStatus is returned by command handlers to indicate behavior.
+// The zero value means: clear command state, no output.
+type CommandStatus struct {
+	Clear  CommandClear // how to clear command state after execution
+	Output string       // text to display in preview area
+
+	// CommandHandlers registers transient handlers that intercept subsequent
+	// input (keyboard Enter or scope click). Uses the same userCommand type
+	// as registerCommand, with cmd specifying the command spec (e.g., "",
+	// "[NUM]", "[POS]") and handlerFunc the handler function. Handlers are tried in
+	// order; first matching handler wins.
+	CommandHandlers []userCommand
+}
+
+func (sp *Scope) processKeyboardInput(ctx *scope.Context) {
+	if ctx.Keyboard == nil {
+		return
+	}
+
+	// Starting to type a new command dismisses a .find marker.
+	if ctx.Keyboard.Input != "" {
+		sp.dismissFind()
+	}
+
+	input := strings.ToUpper(ctx.Keyboard.Input)
+	if sp.commandMode == CommandModeMultiFunc && sp.multiFuncPrefix == "" && len(input) > 0 {
+		sp.multiFuncPrefix = string(input[0])
+		input = input[1:]
+	}
+
+	if len(input) > 0 && input[0] == sp.TgtGenKey { // [TGT GEN]
+		sp.setCommandMode(ctx, CommandModeTargetGen)
+		if !ctx.TCWIsPrivileged(ctx.UserTCW) {
+			ctx.Client.HoldRadioTransmissions()
+		}
+		input = input[1:]
+	}
+
+	if sp.commandMode == CommandModeTargetGen || sp.commandMode == CommandModeTargetGenLock {
+		if !ctx.TCWIsPrivileged(ctx.UserTCW) && (input != "" || len(ctx.Keyboard.Pressed) > 0) {
+			// As long as text is being entered, hold radio transmissions
+			// for the coming few seconds.
+			ctx.Client.HoldRadioTransmissions()
+		}
+	}
+
+	// Enforce the 32-character-per-line limit
+	if lines := strings.Fields(sp.previewAreaInput); len(lines) > 0 {
+		if len(lines[len(lines)-1]) > 32 {
+			lines[len(lines)-1] = lines[len(lines)-1][:32] // chop to 32 characters
+			sp.previewAreaInput = strings.Join(lines, " ")
+			sp.displayError(ErrCapacity, ctx, "")
+			return
+		}
+	}
+
+	sp.previewAreaInput += strings.ReplaceAll(input, "`", STARSTriangleCharacter)
+
+	ps := sp.currentPrefs()
+
+	for key := range ctx.Keyboard.Pressed {
+		switch key {
+		case imgui.KeyBackspace:
+			if len(sp.previewAreaInput) > 0 {
+				// We need to be careful to deal with UTF8 for the triangle...
+				r := []rune(sp.previewAreaInput)
+				sp.previewAreaInput = string(r[:len(r)-1])
+			} else {
+				sp.multiFuncPrefix = ""
+			}
+			if n := len(sp.drawRoutePoints); n > 0 {
+				sp.drawRoutePoints = sp.drawRoutePoints[:n-1]
+			}
+
+		case imgui.KeyEnd:
+			sp.setCommandMode(ctx, CommandModeMin)
+
+		case imgui.KeyEnter:
+			var status CommandStatus
+			var err error
+
+			// If there's an active spinner, it gets keyboard input first.
+			if sp.activeSpinner != nil {
+				mode, inputErr := sp.activeSpinner.KeyboardInput(sp.previewAreaInput)
+				if inputErr != nil {
+					err = inputErr
+				} else {
+					sp.setCommandMode(ctx, mode)
+				}
+			} else if len(sp.transientCommandHandlers) > 0 {
+				// Check if transient command handlers should intercept this input
+				status, err = sp.executeTransientCommandHandlers(ctx, sp.previewAreaInput,
+					nil, false, [2]float32{}, nil, scope.Transformations{})
+			} else if s, e, matched := sp.tryExecuteMacro(ctx, sp.previewAreaInput, false,
+				[2]float32{}, nil, scope.Transformations{}); matched {
+				status, err = s, e
+			} else {
+				status, err = sp.executeSTARSCommand(ctx, sp.previewAreaInput)
+			}
+
+			if err != nil {
+				sp.displayError(err, ctx, "")
+			} else {
+				// Install any new command handlers from the command result
+				if len(status.CommandHandlers) > 0 {
+					sp.transientCommandHandlers = status.CommandHandlers
+				}
+
+				switch status.Clear {
+				case ClearAll:
+					if sp.commandMode != CommandModeTargetGenLock {
+						sp.setCommandMode(ctx, CommandModeNone)
+						sp.maybeAutoHomeCursor(ctx)
+					} else {
+						sp.previewAreaInput = ""
+					}
+				case ClearInput:
+					sp.previewAreaInput = ""
+				case ClearNone:
+					// Don't clear anything
+				}
+				sp.previewAreaOutput = status.Output
+			}
+
+		case imgui.KeyEscape:
+			sp.movingList = ""
+			if sp.activeSpinner != nil {
+				sp.setCommandMode(ctx, sp.activeSpinner.ModeAfter())
+			} else {
+				sp.setCommandMode(ctx, CommandModeNone)
+			}
+
+		case imgui.KeyF1:
+			if ctx.Keyboard.KeyControl() {
+				// Beaconator; handled elsewhere
+			} else if ctx.Keyboard.KeyShift() { // F13
+				sp.setCommandMode(ctx, CommandModeReleaseDeparture)
+			} else { // INIT CNTL
+				sp.setCommandMode(ctx, CommandModeInitiateControl)
+			}
+
+		case imgui.KeyF2:
+			if ctx.Keyboard.KeyControl() { // CNTR
+				ps.UseUserCenter = false
+			} else { // TRK RPOS
+				sp.setCommandMode(ctx, CommandModeTrackReposition)
+			}
+
+		case imgui.KeyF3:
+			if ctx.Keyboard.KeyControl() { // MAPS
+				sp.setCommandMode(ctx, CommandModeMaps)
+			} else { // TRK SUSP
+				sp.setCommandMode(ctx, CommandModeTrackSuspend)
+			}
+
+		case imgui.KeyF4:
+			if ctx.Keyboard.KeyControl() {
+				sp.setCommandMode(ctx, CommandModeWX)
+			} else if ctx.Keyboard.KeyShift() { // F16
+				sp.setCommandMode(ctx, CommandModeMacro)
+			} else {
+				sp.setCommandMode(ctx, CommandModeTerminateControl)
+			}
+
+		case imgui.KeyF5:
+			if ctx.Keyboard.KeyControl() {
+				sp.setCommandMode(ctx, CommandModeBrite)
+			} else {
+				sp.setCommandMode(ctx, CommandModeHandOff)
+			}
+
+		case imgui.KeyF6:
+			if ctx.Keyboard.KeyControl() && ps.DisplayDCB {
+				sp.setCommandMode(ctx, CommandModeLDR)
+			} else {
+				sp.setCommandMode(ctx, CommandModeFlightData)
+			}
+
+		case imgui.KeyF7:
+			if ctx.Keyboard.KeyControl() && ps.DisplayDCB {
+				sp.setCommandMode(ctx, CommandModeCharSize)
+			} else {
+				sp.setCommandMode(ctx, CommandModeMultiFunc)
+			}
+
+		case imgui.KeyF8:
+			if ctx.Keyboard.KeyControl() && ps.DisplayDCB {
+				sp.dcbShowAux = !sp.dcbShowAux
+			} else {
+				sp.setCommandMode(ctx, CommandModeFMA_TSAS)
+			}
+
+		case imgui.KeyF9:
+			if ctx.Keyboard.KeyControl() {
+				sp.resetInputState(ctx.Platform)
+				ps.DisplayDCB = !ps.DisplayDCB
+			} else {
+				sp.setCommandMode(ctx, CommandModeVFRPlan)
+			}
+
+		case imgui.KeyF10:
+			if ctx.Keyboard.KeyControl() && ps.DisplayDCB {
+				sp.setCommandMode(ctx, CommandModeRangeRings)
+			} else {
+				sp.setCommandMode(ctx, CommandModeIFDT)
+			}
+
+		case imgui.KeyF11:
+			if ctx.Keyboard.KeyControl() && ps.DisplayDCB {
+				sp.setCommandMode(ctx, CommandModeRange)
+			} else {
+				sp.setCommandMode(ctx, CommandModeCollisionAlert)
+			}
+
+		case imgui.KeyF12:
+			if ctx.Keyboard.KeyControl() && ps.DisplayDCB {
+				sp.setCommandMode(ctx, CommandModePref)
+			} else {
+				sp.setCommandMode(ctx, CommandModeRestrictionArea)
+			}
+
+		case imgui.KeyF13:
+			if ctx.Keyboard.KeyControl() && ps.DisplayDCB {
+				sp.setCommandMode(ctx, CommandModeSite)
+			} else {
+				sp.setCommandMode(ctx, CommandModeReleaseDeparture)
+			}
+
+		case imgui.KeyF14:
+			if ctx.Keyboard.KeyControl() && ps.DisplayDCB {
+				sp.setCommandMode(ctx, CommandModeSite)
+			}
+
+		case imgui.KeyF15:
+			if imgui.IsKeyDown(imgui.KeyLeftShift) {
+				sp.setCommandMode(ctx, CommandModeTargetGenLock)
+			} else {
+				sp.setCommandMode(ctx, CommandModeTargetGen)
+			}
+
+		case imgui.KeyF16:
+			sp.setCommandMode(ctx, CommandModeMacro)
+
+		case imgui.KeyT:
+			if ctx.Keyboard.KeyControl() {
+				sp.TopDownMode = !sp.TopDownMode
+			}
+
+		case imgui.KeyUpArrow:
+			if sp.commandMode == CommandModeDrawWind && sp.atmosGrid != nil {
+				sp.windDrawAltitudeIndex++
+				sp.windDrawAltitudeIndex = min(sp.windDrawAltitudeIndex, sp.atmosGrid.Res[2]-1)
+			}
+
+		case imgui.KeyDownArrow:
+			if sp.commandMode == CommandModeDrawWind && sp.atmosGrid != nil {
+				sp.windDrawAltitudeIndex--
+				sp.windDrawAltitudeIndex = max(sp.windDrawAltitudeIndex, sp.minWindDrawAltitudeIndex(ctx))
+			}
+		}
+	}
+}
+
+func (sp *Scope) executeSTARSCommand(ctx *scope.Context, cmd string) (CommandStatus, error) {
+	if status, err, ok := sp.tryExecuteUserCommand(ctx, cmd, nil, false, [2]float32{}, scope.Transformations{}, nil, nil); ok {
+		return status, err
+	}
+	return CommandStatus{}, ErrCommandFormat
+}
+
+func (sp *Scope) tgtGenDefaultCallsign(ctx *scope.Context) av.ADSBCallsign {
+	if cs := ctx.Client.LastTTSCallsign(); cs != "" {
+		// If TTS is active, return the last TTS transmitter.
+		return cs
+	}
+	// Otherwise the most recent one the user selected.
+	return sp.targetGenLastCallsign
+}
+
+func (sp *Scope) runAircraftCommands(ctx *scope.Context, callsign av.ADSBCallsign, cmds string, multiple, clickedTrack bool) {
+	sp.targetGenLastCallsign = callsign
+	prevMode := sp.commandMode
+
+	ctx.Client.RunAircraftCommands(client.AircraftCommandRequest{
+		Callsign:     callsign,
+		Commands:     cmds,
+		Multiple:     multiple,
+		ClickedTrack: clickedTrack,
+	}, func(err error, remaining string) {
+		if err != nil {
+			sp.commandMode = prevMode // CommandModeTargetGen or TargetGenLock
+			sp.previewAreaInput = remaining
+			sp.displayError(err, ctx, "")
+		}
+	})
+}
+
+func (sp *Scope) autoReleaseDepartures(ctx *scope.Context) {
+	if sp.ReleaseRequests == nil {
+		sp.ReleaseRequests = make(map[av.ADSBCallsign]any)
+	}
+
+	ps := sp.currentPrefs()
+	releaseAircraft := ctx.Client.State.GetSTARSReleaseDepartures()
+
+	fa := ctx.FacilityAdaptation
+	for _, list := range fa.Lists.Coordination {
+		// Get the aircraft that should be included in this list.
+		deps := util.FilterSlice(releaseAircraft,
+			func(dep sim.ReleaseDeparture) bool {
+				return slices.Contains(list.Airports, dep.DepartureAirport)
+			})
+
+		cl, ok := ps.CoordinationLists[list.Id]
+		if !ok {
+			// This shouldn't happen, but...
+			continue
+		}
+
+		for _, dep := range deps {
+			if _, ok := sp.ReleaseRequests[dep.ADSBCallsign]; !ok {
+				// Haven't seen this one before
+				if cl.AutoRelease {
+					ctx.Client.ReleaseDeparture(dep.ADSBCallsign,
+						func(err error) { ctx.Lg.Errorf("%s: %v", dep.ADSBCallsign, err) })
+				}
+				// Note that we've seen it, whether or not it was auto-released.
+				sp.ReleaseRequests[dep.ADSBCallsign] = nil
+			}
+		}
+	}
+
+	// Clean up release requests for aircraft that have departed and aren't
+	// on the hold for release list.
+	for callsign := range sp.ReleaseRequests {
+		if !slices.ContainsFunc(releaseAircraft,
+			func(dep sim.ReleaseDeparture) bool { return dep.ADSBCallsign == callsign }) {
+			delete(sp.ReleaseRequests, callsign)
+		}
+	}
+}
+
+func (sp *Scope) executeSTARSClickedCommand(ctx *scope.Context, cmd string, mousePosition [2]float32,
+	ghosts []*av.GhostTrack, transforms scope.Transformations) (CommandStatus, error) {
+	trk, clickedGhost := sp.findClickedTrackAndGhost(ctx, mousePosition, transforms, ghosts)
+
+	if status, err, ok := sp.tryExecuteUserCommand(ctx, cmd, trk, true, mousePosition, transforms, clickedGhost, ghosts); ok {
+		return status, err
+	} else if cmd != "" {
+		return CommandStatus{}, ErrCommandFormat
+	}
+	return CommandStatus{}, nil
+}
+
+// executeTransientCommandHandlers processes transient command handlers for either
+// keyboard input (Enter press) or scope click.
+func (sp *Scope) executeTransientCommandHandlers(ctx *scope.Context, text string,
+	clickedTrack *sim.Track, hasClick bool, mousePosition [2]float32,
+	ghosts []*av.GhostTrack, transforms scope.Transformations) (CommandStatus, error) {
+
+	// For click input, find what was clicked
+	var trk *sim.Track
+	var clickedGhost *av.GhostTrack
+	if hasClick {
+		trk, clickedGhost = sp.findClickedTrackAndGhost(ctx, mousePosition, transforms, ghosts)
+	}
+	if clickedTrack != nil {
+		trk = clickedTrack
+	}
+
+	input := &CommandInput{
+		text:          text,
+		clickedTrack:  trk,
+		hasClick:      hasClick,
+		mousePosition: mousePosition,
+		transforms:    transforms,
+		clickedGhost:  clickedGhost,
+		ghosts:        ghosts,
+	}
+
+	status, err, handled := sp.dispatchCommand(ctx, sp.transientCommandHandlers, input)
+	if !handled {
+		return CommandStatus{}, ErrCommandFormat
+	}
+	return status, err
+}
+
+func (sp *Scope) consumeMouseEvents(ctx *scope.Context, ghosts []*av.GhostTrack, transforms scope.Transformations,
+	cb *renderer.CommandBuffer) {
+	if ctx.Mouse == nil {
+		return
+	}
+
+	mouse := ctx.Mouse
+	// Any click on the scope dismisses a .find marker.
+	if mouse.Clicked[platform.MouseButtonPrimary] || mouse.Clicked[platform.MouseButtonSecondary] ||
+		mouse.Clicked[platform.MouseButtonTertiary] || mouse.Released[platform.MouseButtonPrimary] ||
+		mouse.Released[platform.MouseButtonSecondary] || mouse.Released[platform.MouseButtonTertiary] {
+		sp.dismissFind()
+	}
+	ps := sp.currentPrefs()
+
+	if sp.activeSpinner == nil && !sp.LockDisplay {
+		// Handle dragging the scope center
+		if mouse.Dragging[platform.MouseButtonSecondary] || sp.commandMode == CommandModePlaceCenter {
+			delta := mouse.DragDelta
+			if delta[0] != 0 || delta[1] != 0 {
+				deltaLL := transforms.LatLongFromWindowV(delta)
+				ps.UserCenter = math.Sub2f(ps.UserCenter, deltaLL)
+				ps.UseUserCenter = true
+			}
+		}
+
+		// Consume mouse wheel
+		if mouse.Wheel[1] != 0 {
+			r := ps.Range
+			ps.Range += func() float32 {
+				if ctx.Keyboard != nil {
+					if ctx.Keyboard.KeyControl() {
+						return 3 * mouse.Wheel[1]
+					}
+				}
+				return mouse.Wheel[1]
+			}()
+			ps.Range = math.Clamp(ps.Range, 6, 256) // 4-33
+
+			// We want to zoom in centered at the mouse position; this affects
+			// the scope center after the zoom, so we'll find the
+			// transformation that gives the new center position.
+			mouseLL := transforms.LatLongFromWindowP(mouse.Pos)
+			scale := ps.Range / r
+			centerTransform := math.Identity3x3().
+				Translate(mouseLL[0], mouseLL[1]).
+				Scale(scale, scale).
+				Translate(-mouseLL[0], -mouseLL[1])
+
+			ps.UserCenter = centerTransform.TransformPoint(ps.UserCenter)
+			ps.UseUserCenter = true
+		}
+	}
+
+	// Shift-Control-click anywhere -> copy current mouse lat-long to the clipboard.
+	if ctx.Keyboard != nil && ctx.Keyboard.KeyShift() && ctx.Keyboard.KeyControl() &&
+		(ctx.Mouse.Released[platform.MouseButtonPrimary] || ctx.Mouse.Released[platform.MouseButtonSecondary]) {
+		mouseLatLong := transforms.LatLongFromWindowP(ctx.Mouse.Pos)
+		ctx.Platform.GetClipboard().SetClipboard(strings.ReplaceAll(mouseLatLong.DMSString(), " ", ""))
+	}
+
+	if sp.multiTrackSelection {
+		sp.highlightClosestTrack(ctx, transforms)
+	}
+
+	if ctx.Mouse.Released[platform.MouseButtonPrimary] {
+
+		if ctx.Keyboard != nil && ctx.Keyboard.KeyControl() {
+			if trk, _ := sp.tryGetClosestTrack(ctx, ctx.Mouse.Pos, transforms); trk != nil {
+				// Ctrl+click opens the flight plan editor only. It must
+				// not also select, highlight or run a command on the track.
+				if trk.FlightPlan != nil {
+					scope.RequestFlightPlanEditor(trk.ADSBCallsign)
+				}
+				return
+			}
+		}
+
+		// 2.8 Selecting tracks (p. 2-35): with Dwell off, a click among
+		// closely spaced tracks engages multi-track selection rather than
+		// selecting one of them. The click after that selects the
+		// highlighted track, which the click handling below finds as the
+		// closest one to the cursor.
+		if sp.multiTrackSelection {
+			sp.multiTrackSelection = false
+			sp.multiTrackHighlight = ""
+		} else if ps.DwellMode == DwellModeOff && sp.multipleTracksNear(ctx, ctx.Mouse.Pos, transforms) {
+			sp.multiTrackSelection = true
+			sp.highlightClosestTrack(ctx, transforms)
+			sp.previewAreaOutput = "MULTIPLE TRK"
+			return
+		}
+
+		// If transient command handlers have been registered, give them the click.
+		var status CommandStatus
+		var err error
+		if len(sp.transientCommandHandlers) > 0 {
+			status, err = sp.executeTransientCommandHandlers(ctx, sp.previewAreaInput, nil, true, ctx.Mouse.Pos, ghosts, transforms)
+		} else if s, e, matched := sp.tryExecuteMacro(ctx, sp.previewAreaInput, true,
+			ctx.Mouse.Pos, ghosts, transforms); matched {
+			status, err = s, e
+		} else {
+			status, err = sp.executeSTARSClickedCommand(ctx, sp.previewAreaInput, ctx.Mouse.Pos, ghosts, transforms)
+		}
+
+		if err != nil {
+			sp.displayError(err, ctx, "")
+		} else {
+			// Install any new command handlers from the command result
+			if len(status.CommandHandlers) > 0 {
+				sp.transientCommandHandlers = status.CommandHandlers
+			}
+
+			switch status.Clear {
+			case ClearAll:
+				if sp.commandMode != CommandModeTargetGenLock {
+					sp.resetInputState(ctx.Platform)
+				} else {
+					sp.previewAreaInput = ""
+				}
+			case ClearInput:
+				sp.previewAreaInput = ""
+			case ClearNone:
+				// Don't clear anything
+			}
+			sp.maybeAutoHomeCursor(ctx)
+			sp.previewAreaOutput = status.Output
+		}
+	}
+
+	if ctx.Mouse.Released[platform.MouseButtonTertiary] {
+		// 6.20 Toggle track highlight (implied)
+		// TODO? ILL FNCT if in p/o or h/o to us, ILL TRK if it's suspended
+		if trk, _ := sp.tryGetClosestTrack(ctx, ctx.Mouse.Pos, transforms); trk != nil {
+			if state := sp.TrackState[trk.ADSBCallsign]; state != nil {
+				state.IsSelected = !state.IsSelected
+			}
+		}
+	}
+
+	if ctx.Mouse.Down[platform.MouseButtonTertiary] {
+		// 4.9.28: Show list frames when middle button held and not over a track
+		trk, _ := sp.tryGetClosestTrack(ctx, ctx.Mouse.Pos, transforms)
+		sp.showListFrames = trk == nil
+	} else {
+		sp.showListFrames = false
+	}
+
+	if !ctx.Client.State.Paused {
+		switch sp.currentPrefs().DwellMode {
+		case DwellModeOff:
+			sp.dwellAircraft = ""
+
+		case DwellModeOn:
+			if trk, _ := sp.tryGetClosestTrack(ctx, ctx.Mouse.Pos, transforms); trk != nil {
+				sp.dwellAircraft = trk.ADSBCallsign
+			} else {
+				sp.dwellAircraft = ""
+			}
+
+		case DwellModeLock:
+			if trk, _ := sp.tryGetClosestTrack(ctx, ctx.Mouse.Pos, transforms); trk != nil {
+				sp.dwellAircraft = trk.ADSBCallsign
+			}
+			// Otherwise leave sp.dwellAircraft as is
+		}
+	}
+
+}
+
+// SelectedAircraft returns the first selected track's callsign, for the
+// flight plan editor opened with Ctrl+F.
+func (sp *Scope) SelectedAircraft() (av.ADSBCallsign, bool) {
+	for _, cs := range util.SortedMapKeys(sp.TrackState) {
+		if st := sp.TrackState[cs]; st != nil && st.IsSelected {
+			return cs, true
+		}
+	}
+	return "", false
+}
+
+func (sp *Scope) setCommandMode(ctx *scope.Context, mode CommandMode) {
+	sp.resetInputState(ctx.Platform)
+	sp.commandMode = mode
+
+	if mode == CommandModeTargetGen || mode == CommandModeTargetGenLock {
+		ctx.Client.HoldRadioTransmissions()
+	}
+}
+
+func (sp *Scope) resetInputState(pl platform.Platform) {
+	sp.previewAreaInput = ""
+	sp.previewAreaOutput = ""
+	sp.commandMode = CommandModeNone
+	sp.multiFuncPrefix = ""
+
+	sp.wipRBL = nil
+	sp.wipRestrictionArea = nil
+
+	sp.transientCommandHandlers = nil
+	sp.activeSpinner = nil
+
+	sp.drawRoutePoints = nil
+
+	sp.multiTrackSelection = false
+	sp.multiTrackHighlight = ""
+
+	pl.EndCaptureMouse()
+	pl.StopMouseDeltaMode()
+}
+
+// installCommandHandlers sets transient command handlers for the next keyboard Enter or scope click.
+// This is used by DCB code that needs to set handlers directly (not via CommandStatus).
+func (sp *Scope) installCommandHandlers(handlers []userCommand) {
+	sp.transientCommandHandlers = handlers
+}
+
+// saveEntry returns a function that puts the current preview area entry
+// back. A command that issues an asynchronous request calls it before the
+// request so that, if the request fails, the entry stays under the error
+// message for the user to edit or clear, as it does for a synchronous error.
+func (sp *Scope) saveEntry() func() {
+	mode, prefix, input := sp.commandMode, sp.multiFuncPrefix, sp.previewAreaInput
+	return func() {
+		sp.commandMode, sp.multiFuncPrefix, sp.previewAreaInput = mode, prefix, input
+	}
+}
+
+func (sp *Scope) displayError(err error, ctx *scope.Context, acid sim.ACID) {
+	if err != nil { // it should be, but...
+		sp.playOnce(ctx.Platform, AudioCommandError)
+		se := GetError(err, ctx.Lg)
+		sp.previewAreaOutput = se.Error()
+
+		if se == ErrDuplicateACID {
+			sp.previewAreaOutput += " " + string(acid)
+			if trk, ok := ctx.Client.State.GetTrackByACID(acid); ok && trk.IsAssociated() {
+				sp.previewAreaOutput += "\nFLIGHT ACTIVE AT " + string(trk.FlightPlan.TrackingController)
+			} else if idx := slices.IndexFunc(ctx.Client.State.UnassociatedFlightPlans,
+				func(fp *sim.FlightPlan) bool {
+					return fp.ACID == acid
+				}); idx != -1 {
+				fp := ctx.Client.State.UnassociatedFlightPlans[idx]
+				if fp.TrackingController != "" {
+					sp.previewAreaOutput += "\nFLIGHT INACTIVE AT " + string(fp.TrackingController)
+				}
+			}
+		}
+	}
+}
+
+func (sp *Scope) maybeAutoHomeCursor(ctx *scope.Context) {
+	ps := sp.currentPrefs()
+	if ps.AutoCursorHome {
+		sp.hideMouseCursor = true
+
+		if ps.CursorHome[0] == 0 && ps.CursorHome[1] == 0 {
+			c := ctx.DrawExtent.Center()
+			// Make sure we have integer coordinates so we don't spuriously
+			// mismatch the mouse position and instantly unhide.
+			ps.CursorHome = [2]float32{math.Floor(c[0]), math.Floor(c[1])}
+		}
+
+		ctx.SetMousePosition(ps.CursorHome)
+	}
+}
+
+// returns the controller responsible for the aircraft given its altitude
+// and route.
+func calculateAirspace(ctx *scope.Context, trk *sim.Track) (string, error) {
+	area := ctx.UserController().Area
+	if tcp, ok := ctx.FacilityAdaptation.AirspaceAwarenessController(area, trk.FlightPlan); ok {
+		return tcp, nil
+	}
+	return "", ErrIllegalPosition
+}
+
+// lookupControllerByTCP resolves a TCP identifier to a controller.
+// Handles: triangle prefix (external facility), single char (same sector expansion),
+// and two char (same facility or ERAM).
+// userSectorId is required for single-char expansion (e.g., "K" -> "2K" if user is in sector 2).
+func lookupControllerByTCP(controllers map[sim.ControlPosition]*av.Controller, id string, userSectorId string) *av.Controller {
+	findController := func(pred func(*av.Controller) bool) *av.Controller {
+		for _, ctrl := range controllers {
+			if pred(ctrl) {
+				return ctrl
+			}
+		}
+		return nil
+	}
+
+	haveTrianglePrefix := strings.HasPrefix(id, STARSTriangleCharacter)
+	id = strings.TrimPrefix(id, STARSTriangleCharacter)
+
+	if len(id) == 0 {
+		return nil
+	}
+
+	if haveTrianglePrefix {
+		// Triangle prefix: ∆N4P format - facility identifier + position
+		if len(id) == 3 {
+			return findController(func(ctrl *av.Controller) bool {
+				return ctrl.Position == id[1:] && ctrl.FacilityIdentifier == string(id[0])
+			})
+		}
+		return nil
+	}
+
+	// Single char: expand using user's sector (e.g., "K" -> "2K" if user is "2J")
+	if len(id) == 1 && len(userSectorId) >= 2 {
+		if ctrl := findController(func(ctrl *av.Controller) bool {
+			return ctrl.FacilityIdentifier == "" &&
+				ctrl.Position[0] == userSectorId[0] &&
+				ctrl.Position[1] == id[0]
+		}); ctrl != nil {
+			return ctrl
+		}
+	}
+
+	// Two chars: same facility lookup
+	if len(id) == 2 {
+		if ctrl := findController(func(ctrl *av.Controller) bool {
+			return ctrl.Position == id && ctrl.FacilityIdentifier == ""
+		}); ctrl != nil {
+			return ctrl
+		}
+	}
+
+	// Fallback: ERAM facility
+	return findController(func(ctrl *av.Controller) bool {
+		return ctrl.ERAMFacility && string(ctrl.PositionId()) == id
+	})
+}
+
+// lookupControllerWithAirspace resolves a TCP identifier to a controller,
+// with support for ARTCC airspace awareness ("C" identifier).
+// Use this when the TCP might be "C" and you have an aircraft context.
+func lookupControllerWithAirspace(ctx *scope.Context, id string, trk *sim.Track) *av.Controller {
+	if id == "C" {
+		tcp, err := calculateAirspace(ctx, trk)
+		if err != nil {
+			return nil
+		}
+		if ctrl, ok := ctx.Client.State.Controllers[sim.ControlPosition(tcp)]; ok {
+			return ctrl
+		}
+		return nil
+	}
+
+	return lookupControllerByTCP(ctx.Client.State.Controllers, id, ctx.UserController().Position)
+}
+
+// trackSelectionRadius returns how close in pixels the cursor must be to a
+// track to select it: the 0.2" default Dwell Distance (DWLDIS) at 100
+// pixels per inch. The DMS manual gives no separate size for the
+// multi-track selection area, so that uses it as well.
+func trackSelectionRadius(ctx *scope.Context) float32 {
+	return 20 * ctx.DrawPixelScale
+}
+
+func (sp *Scope) trackCursorDistance(trk *sim.Track, mousePosition [2]float32, transforms scope.Transformations) float32 {
+	pw := transforms.WindowFromLatLongP(sp.TrackState[trk.ADSBCallsign].track.Location)
+	return math.Distance2f(pw, mousePosition)
+}
+
+func (sp *Scope) tryGetClosestTrack(ctx *scope.Context, mousePosition [2]float32, transforms scope.Transformations) (*sim.Track, float32) {
+	var trk *sim.Track
+	distance := trackSelectionRadius(ctx) // don't consider anything farther away
+
+	for i := range sp.visibleTracks {
+		t := &sp.visibleTracks[i]
+		if dist := sp.trackCursorDistance(t, mousePosition, transforms); dist < distance {
+			trk = t
+			distance = dist
+		}
+	}
+
+	return trk, distance
+}
+
+// multipleTracksNear reports whether more than one track is within the
+// track selection radius of the given position.
+func (sp *Scope) multipleTracksNear(ctx *scope.Context, mousePosition [2]float32, transforms scope.Transformations) bool {
+	near := func(trk sim.Track) bool {
+		return sp.trackCursorDistance(&trk, mousePosition, transforms) < trackSelectionRadius(ctx)
+	}
+	i := slices.IndexFunc(sp.visibleTracks, near)
+	return i != -1 && slices.ContainsFunc(sp.visibleTracks[i+1:], near)
+}
+
+// highlightClosestTrack sets the multi-track selection highlight to the
+// track closest to the cursor, if any is within the selection radius.
+func (sp *Scope) highlightClosestTrack(ctx *scope.Context, transforms scope.Transformations) {
+	sp.multiTrackHighlight = ""
+	if trk, _ := sp.tryGetClosestTrack(ctx, ctx.Mouse.Pos, transforms); trk != nil {
+		sp.multiTrackHighlight = trk.ADSBCallsign
+	}
+}
+
+func (sp *Scope) tryGetClosestGhost(ctx *scope.Context, ghosts []*av.GhostTrack, mousePosition [2]float32,
+	transforms scope.Transformations) (*av.GhostTrack, float32) {
+	var ghost *av.GhostTrack
+	distance := trackSelectionRadius(ctx) // don't consider anything farther away
+
+	for _, g := range ghosts {
+		pw := transforms.WindowFromLatLongP(g.Position)
+		dist := math.Distance2f(pw, mousePosition)
+		if dist < distance {
+			ghost = g
+			distance = dist
+		}
+	}
+
+	return ghost, distance
+}
+
+// findClickedTrackAndGhost finds the closest track and ghost to the mouse position,
+// returning the track and the ghost if it's closer than the track.
+func (sp *Scope) findClickedTrackAndGhost(ctx *scope.Context, mousePosition [2]float32,
+	transforms scope.Transformations, ghosts []*av.GhostTrack) (*sim.Track, *av.GhostTrack) {
+	trk, trkDistance := sp.tryGetClosestTrack(ctx, mousePosition, transforms)
+	ghost, ghostDistance := sp.tryGetClosestGhost(ctx, ghosts, mousePosition, transforms)
+
+	var clickedGhost *av.GhostTrack
+	if ghost != nil && ghostDistance < trkDistance {
+		clickedGhost = ghost
+	}
+
+	return trk, clickedGhost
+}
+
+// Returns the cardinal-ordinal direction associated with the numbpad keys,
+// interpreting 5 as the center; (nil, true) is returned for '5' and
+// (nil, false) is returned for an invalid key.
+func (sp *Scope) numpadToDirection(key int) (*math.CardinalOrdinalDirection, bool) {
+	if key < 1 || key > 9 {
+		return nil, false
+	}
+	if key == 5 {
+		return nil, true
+	}
+	if sp.FlipNumericKeypad {
+		dirs := [9]math.CardinalOrdinalDirection{
+			math.NorthWest, math.North, math.NorthEast,
+			math.West, math.CardinalOrdinalDirection(-1), math.East,
+			math.SouthWest, math.South, math.SouthEast,
+		}
+		return &dirs[key-1], true
+	} else {
+		dirs := [9]math.CardinalOrdinalDirection{
+			math.SouthWest, math.South, math.SouthEast,
+			math.West, math.CardinalOrdinalDirection(-1), math.East,
+			math.NorthWest, math.North, math.NorthEast,
+		}
+		return &dirs[key-1], true
+	}
+}

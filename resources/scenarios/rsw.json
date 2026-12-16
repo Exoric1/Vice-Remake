@@ -1,0 +1,345 @@
+{
+  "tracon": "RSW",
+  "fixes": {
+    "CSHEL8": "26.541311,-81.758803",
+    "SCUBY": "26.435422,-81.921311"
+  },
+  "airports": {
+    "KRSW": {
+      "approaches": {
+        "I6": { "cifp_id": "I6" },
+        "RZ6": { "cifp_id": "RZ6" },
+        "RY24": { "cifp_id": "RY24" },
+        "RZ24": { "cifp_id": "RZ24" }
+      },
+      "departure_routes": {
+        "6": {
+          "CSHEL": {
+            "cleared_altitude": 4000,
+            "sid": "CSHEL8",
+            "description": "CSHEL8",
+            "initial_heading": 60,
+            "waypoint_actions": { "CSHEL": "h347" }
+          },
+          "CHARO,ROGAN,DYLYN,LUCYS,RACNO,DIDDY": {
+            "cleared_altitude": 4000,
+            "sid": "ALICO7",
+            "description": "ALICO7",
+            "waypoints": "KRSW-24/h058/a4000"
+          },
+          "MOOKY": {
+            "cleared_altitude": 3000,
+            "sid": "MOOKY6",
+            "description": "MOOKY6",
+            "waypoints": "KRSW-24/h100/a3000"
+          },
+          "SCUBY,AABER,GOODY,FEMID": {
+            "cleared_altitude": 3000,
+            "sid": "SCUBY8",
+            "description": "SCUBY8"
+          }
+        },
+        "24": {
+          "CSHEL": {
+            "cleared_altitude": 4000,
+            "sid": "CSHEL8",
+            "description": "CSHEL8"
+          },
+          "CHARO,ROGAN,DYLYN,LUCYS,RACNO,DIDDY": {
+            "cleared_altitude": 4000,
+            "sid": "ALICO7",
+            "description": "ALICO7",
+            "waypoints": "26.5168,-81.7891/a3000+ 26.5175,-81.8250/h310"
+          },
+          "MOOKY": {
+            "cleared_altitude": 3000,
+            "sid": "MOOKY6",
+            "description": "MOOKY6",
+            "waypoints": "KRSW-6/h238/a3000"
+          },
+          "SCUBY,AABER,GOODY,FEMID": {
+            "cleared_altitude": 3000,
+            "sid": "SCUBY8",
+            "description": "SCUBY8"
+          }
+        }
+      },
+      "departures": [
+        {
+          "airlines": [{ "icao": "DAL" }, { "icao": "AAL" }, { "icao": "UAL" }, { "icao": "SWA" }],
+          "destination": "KATL",
+          "exit": "CSHEL",
+          "scratchpad": "CSH",
+          "waypoints": "CSHEL DCT"
+        },
+        {
+          "airlines": [{ "icao": "AAL" }],
+          "destination": "KDFW",
+          "exit": "MOOKY",
+          "scratchpad": "MOO",
+          "waypoints": "MOOKY DCT"
+        },
+        {
+          "airlines": [{ "icao": "SWA" }],
+          "destination": "KHOU",
+          "exit": "MOOKY",
+          "scratchpad": "MOO",
+          "waypoints": "MOOKY DCT"
+        },
+        {
+          "airlines": [{ "icao": "SWA" }],
+          "destination": "KMSY",
+          "exit": "MOOKY",
+          "scratchpad": "MOO",
+          "waypoints": "MOOKY DCT"
+        },
+        {
+          "airlines": [{ "icao": "SWA" }],
+          "destination": "KSTL",
+          "exit": "MOOKY",
+          "scratchpad": "MOO",
+          "waypoints": "MOOKY DCT"
+        },
+        {
+          "airlines": [{ "icao": "AAL" }],
+          "destination": "KMCO",
+          "exit": "CSHEL",
+          "scratchpad": "CSH",
+          "waypoints": "CSHEL JOKRS4"
+        },
+        {
+          "airlines": [{ "icao": "JBU" }, { "icao": "DAL" }],
+          "destination": "KJFK",
+          "exit": "CHARO",
+          "scratchpad": "CHA",
+          "waypoints": "CHARO DCT"
+        },
+        {
+          "airlines": [{ "icao": "JBU" }, { "icao": "UAL" }],
+          "destination": "KEWR",
+          "exit": "CHARO",
+          "scratchpad": "CHA",
+          "waypoints": "CHARO DCT"
+        },
+        {
+          "airlines": [{ "icao": "DAL" }],
+          "destination": "KBOS",
+          "exit": "ROGAN",
+          "scratchpad": "ROG",
+          "waypoints": "ROGAN DCT"
+        },
+        {
+          "airlines": [{ "icao": "AAL" }],
+          "destination": "KPHL",
+          "exit": "ROGAN",
+          "scratchpad": "ROG",
+          "waypoints": "ROGAN DCT"
+        },
+        {
+          "airlines": [{ "icao": "DAL" }],
+          "destination": "KDTW",
+          "exit": "DYLYN",
+          "scratchpad": "DYL",
+          "waypoints": "DYLYN DCT"
+        },
+        {
+          "airlines": [{ "icao": "UAL" }],
+          "destination": "KORD",
+          "exit": "LUCYS",
+          "scratchpad": "LUC",
+          "waypoints": "LUCYS DCT"
+        },
+        {
+          "airlines": [{ "icao": "SWA" }],
+          "destination": "KBWI",
+          "exit": "RACNO",
+          "scratchpad": "RAC",
+          "waypoints": "RACNO DCT"
+        },
+        {
+          "airlines": [{ "icao": "SWA" }],
+          "destination": "KMDW",
+          "exit": "DIDDY",
+          "scratchpad": "DID",
+          "waypoints": "DIDDY DCT"
+        },
+        {
+          "airlines": [{ "icao": "MXY" }],
+          "destination": "KACY",
+          "exit": "CSHEL",
+          "scratchpad": "CSH",
+          "waypoints": "CSHEL DCT"
+        },
+        {
+          "airlines": [{ "icao": "AAL" }],
+          "destination": "KMIA",
+          "exit": "AABER",
+          "scratchpad": "MIA",
+          "waypoints": "AABER FROGZ FROGZ"
+        },
+        {
+          "airlines": [{ "icao": "SWA" }],
+          "destination": "KFLL",
+          "exit": "AABER",
+          "scratchpad": "FLL",
+          "waypoints": "AABER TEEKY TEEKY"
+        },
+        {
+          "airlines": [{ "icao": "EJA" }],
+          "destination": "KEYW",
+          "exit": "GOODY",
+          "scratchpad": "EYW",
+          "waypoints": "GOODY KARTR"
+        },
+        {
+          "airlines": [{ "icao": "AAL" }],
+          "destination": "MUHA",
+          "exit": "GOODY",
+          "scratchpad": "HAV",
+          "waypoints": "GOODY KARTR EYW CANOA ENTRY5"
+        },
+        {
+          "airlines": [{ "icao": "AAL" }],
+          "destination": "TNCM",
+          "exit": "FEMID",
+          "scratchpad": "SXM",
+          "waypoints": "FEMID Y290 HAGIT Y290 SLUGO"
+        }
+      ],
+      "exit_categories": {
+        "CSHEL": "CSHEL8",
+        "MOOKY": "MOOKY",
+        "SCUBY": "SCUBY",
+        "CHARO": "ALICO",
+        "LUCYS": "ALICO",
+        "DYLYN": "ALICO",
+        "RACNO": "ALICO",
+        "DIDDY": "ALICO",
+        "AABER": "SCUBY",
+        "GOODY": "SCUBY",
+        "FEMID": "SCUBY",
+        "ROGAN": "ALICO"
+      },
+      "tower_list": 1
+    }
+  },
+  "inbound_flows": {
+    "SHFTY6": {
+      "arrivals": [
+        {
+          "spawn": "BUNGE",
+          "waypoint_actions": { "BUNGE": "ho" },
+          "flight_strip_route": "DCT",
+          "star": "SHFTY6",
+          "cruise_altitude": 30000,
+          "initial_controller": "C47",
+          "initial_altitude": 16000,
+          "initial_speed": 250,
+          "airports": ["KRSW"],
+          "airlines": {
+            "KRSW": [
+              { "icao": "DAL", "airport": "KATL" },
+              { "icao": "AAL", "airport": "KCLT" },
+              { "icao": "UAL", "airport": "KORD" },
+              { "icao": "SWA", "airport": "KMDW" },
+              { "icao": "JBU", "airport": "KJFK" },
+              { "icao": "DAL", "airport": "KDTW" },
+              { "icao": "MXY", "airport": "KACY" }
+            ]
+          }
+        }
+      ]
+    },
+    "PUMPP2": {
+      "arrivals": [
+        {
+          "waypoints": "PIE/ho SRQ/a13000+ PUMPP TYNEE/a3000",
+          "runway_waypoints": {
+            "KRSW": {
+              "6": "TYNEE/h150",
+              "24": "TYNEE/h150"
+            }
+          },
+          "flight_strip_route": "DCT",
+          "star": "PUMPP2",
+          "cruise_altitude": 12000,
+          "initial_controller": "C07",
+          "initial_altitude": 13000,
+          "initial_speed": 180,
+          "airports": ["KRSW"],
+          "airlines": {
+            "KRSW": [
+              { "icao": "SIL", "airport": "KEYW" },
+              { "icao": "SIL", "airport": "KFLL" },
+              { "icao": "SIL", "airport": "KMIA" },
+              { "icao": "SIL", "airport": "KTPA" }
+            ]
+          }
+        }
+      ]
+    },
+    "TYNEE4": {
+      "arrivals": [
+        {
+          "waypoints": "FRZBE/ho JOSFF/a11000 JEVES TYNEE",
+          "runway_waypoints": {
+            "KRSW": {
+              "6": "TYNEE SAANN/h149",
+              "24": "TYNEE PASTR LLMER SPNKE COOPR/a4000+/flyover/t058"
+            }
+          },
+          "flight_strip_route": "DCT",
+          "star": "TYNEE4",
+          "cruise_altitude": 22000,
+          "initial_controller": "C07",
+          "initial_altitude": 12000,
+          "initial_speed": 250,
+          "airports": ["KRSW"],
+          "airlines": {
+            "KRSW": [
+              { "icao": "AAL", "airport": "KMIA" },
+              { "icao": "DAL", "airport": "KLGA" },
+              { "icao": "JBU", "airport": "KEWR" }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "default_scenario": "Runway 06",
+  "name": "KRSW",
+  "scenarios": {
+    "Runway 06": {
+      "configuration": "RSW",
+      "wind": { "direction": "050-070", "speed": "7-9" },
+      "arrival_runways": [{ "airport": "KRSW", "runway": "6" }],
+      "departure_runways": [
+        { "airport": "KRSW", "rate": 10, "runway": "6", "category": "CSHEL8" },
+        { "airport": "KRSW", "rate": 1, "runway": "6", "category": "ALICO" },
+        { "airport": "KRSW", "rate": 1, "runway": "6", "category": "MOOKY" },
+        { "airport": "KRSW", "rate": 1, "runway": "6", "category": "SCUBY" }
+      ],
+      "inbound_rates": {
+        "SHFTY6": { "KRSW": 3 },
+        "PUMPP2": { "KRSW": 1 },
+        "TYNEE4": { "KRSW": 6 }
+      }
+    },
+    "Runway 24": {
+      "configuration": "RSW",
+      "wind": { "direction": "230-250", "speed": "7-9" },
+      "arrival_runways": [{ "airport": "KRSW", "runway": "24" }],
+      "departure_runways": [
+        { "airport": "KRSW", "rate": 10, "runway": "24", "category": "CSHEL8" },
+        { "airport": "KRSW", "rate": 2, "runway": "24", "category": "ALICO" },
+        { "airport": "KRSW", "rate": 2, "runway": "24", "category": "MOOKY" },
+        { "airport": "KRSW", "rate": 2, "runway": "24", "category": "SCUBY" }
+      ],
+      "inbound_rates": {
+        "SHFTY6": { "KRSW": 3 },
+        "PUMPP2": { "KRSW": 1 },
+        "TYNEE4": { "KRSW": 6 }
+      }
+    }
+  }
+}

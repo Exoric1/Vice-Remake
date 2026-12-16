@@ -1,0 +1,378 @@
+{
+  "tracon": "BIL",
+  "airports": {
+    "KBIL": {
+      "approaches": {
+        "I8R": {
+          "cifp_id": "I28R"
+        },
+        "I0L": {
+          "cifp_id": "IY10L"
+        },
+        "R25": {
+          "cifp_id": "R25"
+        },
+        "R7": {
+          "cifp_id": "R7"
+        },
+        "R10L": {
+          "cifp_id": "R10L"
+        },
+        "RY28R": {
+          "cifp_id": "RY28R"
+        },
+        "RZ28R": {
+          "cifp_id": "RZ28R"
+        }
+      },
+      "departure_routes": {
+        "10L": {
+          "GTF,LWT,GGW,MLS,DPR,RAP,CZI,SHR,BOY,DNW,COD,LVM,BZN,DBS,HIA,HLN,LAYLY,ANJLA,NELKS,ARMTY,GAITZ,HSTIN": {
+            "assigned_altitude": 7000,
+            "waypoints": "KBIL-28R/h102"
+          }
+        },
+        "28R": {
+          "GTF,LWT,GGW,MLS,DPR,RAP,CZI,SHR,BOY,DNW,COD,LVM,BZN,DBS,HIA,HLN,LAYLY,ANJLA,NELKS,ARMTY,GAITZ,HSTIN": {
+            "assigned_altitude": 7000,
+            "waypoints": "KBIL-10L/h282"
+          }
+        }
+      },
+      "departures": [
+        {
+          "airlines": [
+            {
+              "icao": "KAP"
+            }
+          ],
+          "destination": "KMLS",
+          "exit": "LAYLY",
+          "waypoints": "LAYLY",
+          "scratchpad": "LAY"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "KAP"
+            }
+          ],
+          "destination": "KGDV",
+          "exit": "ANJLA",
+          "waypoints": "ANJLA",
+          "scratchpad": "ANJ"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "KAP"
+            }
+          ],
+          "destination": "KSDY",
+          "exit": "LAYLY",
+          "waypoints": "LAYLY",
+          "scratchpad": "LAY"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "KAP"
+            }
+          ],
+          "destination": "K4U6",
+          "exit": "LAYLY",
+          "waypoints": "LAYLY",
+          "scratchpad": "LAY"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SKW"
+            }
+          ],
+          "destination": "KSLC",
+          "exit": "NELKS",
+          "waypoints": "NELKS SYMPL JAC CARTR2",
+          "scratchpad": "NEL"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "SKW"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "BOY",
+          "waypoints": "BOY TOFUU FLATI5",
+          "scratchpad": "BOY"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "QXE"
+            }
+          ],
+          "destination": "KPDX",
+          "exit": "ARMTY",
+          "waypoints": "BIL ARMTY ASHUW HIA J16 PDT JKNOX HHOOD6",
+          "scratchpad": "ARM"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "QXE"
+            }
+          ],
+          "destination": "KSEA",
+          "exit": "ARMTY",
+          "waypoints": "BIL ARMTY ASHUW HLN J136 MLP GLASR",
+          "scratchpad": "ARM"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL"
+            }
+          ],
+          "destination": "KDEN",
+          "exit": "GAITZ",
+          "waypoints": "BIL GAITZ GRYNS TOFUU FLATI5",
+          "scratchpad": "GAI"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "ENY"
+            }
+          ],
+          "destination": "KDFW",
+          "exit": "SHR",
+          "waypoints": "SHR BFF GLD EXHAS MMB HOFFF VKTRY2",
+          "scratchpad": "SHR"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "DAL"
+            },
+            {
+              "icao": "SKW"
+            }
+          ],
+          "destination": "KMSP",
+          "exit": "MLS",
+          "waypoints": "MLS JELRO Q156 UFFDA TORGY4",
+          "scratchpad": "MLS"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "UAL"
+            },
+            {
+              "icao": "AAL"
+            }
+          ],
+          "destination": "KORD",
+          "exit": "HSTIN",
+          "waypoints": "HSTIN ZZIPR FYTTE7",
+          "scratchpad": "HST"
+        },
+        {
+          "airlines": [
+            {
+              "icao": "ASA"
+            }
+          ],
+          "destination": "KSEA",
+          "exit": "ARMTY",
+          "waypoints": "BIL ARMTY ASHUW HLN J136 MLP GLASR",
+          "scratchpad": "ARM"
+        }
+      ],
+      "tower_list": 1
+    }
+  },
+  "inbound_flows": {
+    "BGHRN3": {
+      "arrivals": [
+        {
+          "spawn": "CUSGA@0.5",
+          "star": "BGHRN3",
+          "initial_controller": "C39",
+          "initial_altitude": 15000,
+          "initial_speed": 270,
+          "airports": ["KBIL"],
+          "airlines": {
+            "KBIL": [
+              {
+                "icao": "SKW",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "UAL",
+                "airport": "KDEN"
+              },
+              {
+                "icao": "EJA",
+                "airport": "KAPA"
+              },
+              {
+                "icao": "ENY",
+                "airport": "KDFW"
+              }
+            ]
+          },
+          "waypoint_actions": {
+            "BGHRN": "dvs"
+          }
+        }
+      ]
+    },
+    "CRAZI4": {
+      "arrivals": [
+        {
+          "spawn": "LOKOW@0.8",
+          "star": "CRAZI4",
+          "initial_controller": "C15",
+          "initial_altitude": 16000,
+          "initial_speed": 270,
+          "airports": ["KBIL"],
+          "airlines": {
+            "KBIL": [
+              {
+                "icao": "QXE",
+                "airport": "KSEA"
+              },
+              {
+                "icao": "QXE",
+                "airport": "KPDX"
+              }
+            ]
+          },
+          "waypoint_actions": {
+            "LOKOW@0.9": "dvs"
+          }
+        }
+      ]
+    },
+    "KUSTR3": {
+      "arrivals": [
+        {
+          "spawn": "CONUK@0.85",
+          "star": "KUSTR3",
+          "initial_controller": "C39",
+          "initial_altitude": 17000,
+          "initial_speed": 250,
+          "airports": ["KBIL"],
+          "airlines": {
+            "KBIL": [
+              {
+                "icao": "ACA",
+                "airport": "CYWG"
+              }
+            ]
+          },
+          "waypoint_actions": {
+            "FSYTH": "dvs"
+          }
+        }
+      ]
+    },
+    "YLSTN3": {
+      "arrivals": [
+        {
+          "spawn": "JEKUG@0.9",
+          "star": "YLSTN3",
+          "initial_controller": "C15",
+          "initial_altitude": 15000,
+          "initial_speed": 250,
+          "airports": ["KBIL"],
+          "airlines": {
+            "KBIL": [
+              {
+                "icao": "SKW",
+                "airport": "KSLC"
+              }
+            ]
+          },
+          "waypoint_actions": {
+            "YLSTN": "dvs"
+          }
+        }
+      ]
+    }
+  },
+  "default_scenario": "West Flow",
+  "name": "BIL",
+  "scenarios": {
+    "West Flow": {
+      "arrival_runways": [
+        {
+          "airport": "KBIL",
+          "runway": "28R"
+        }
+      ],
+      "inbound_rates": {
+        "CRAZI4": {
+          "KBIL": 5
+        },
+        "BGHRN3": {
+          "KBIL": 5
+        },
+        "KUSTR3": {
+          "KBIL": 5
+        },
+        "YLSTN3": {
+          "KBIL": 5
+        }
+      },
+      "configuration": "STD",
+      "departure_runways": [
+        {
+          "airport": "KBIL",
+          "rate": 10,
+          "runway": "28R"
+        }
+      ],
+      "wind": {
+        "direction": "250-310"
+      },
+      "default_maps": ["STARS-BIL_MVA__Minimum Vectoring Altitudes", "STARS-BIL_W-FLOW__West Flow Map"]
+    },
+    "East Flow": {
+      "arrival_runways": [
+        {
+          "airport": "KBIL",
+          "runway": "10L"
+        }
+      ],
+      "inbound_rates": {
+        "CRAZI4": {
+          "KBIL": 5
+        },
+        "BGHRN3": {
+          "KBIL": 5
+        },
+        "KUSTR3": {
+          "KBIL": 5
+        },
+        "YLSTN3": {
+          "KBIL": 5
+        }
+      },
+      "configuration": "STD",
+      "departure_runways": [
+        {
+          "airport": "KBIL",
+          "rate": 10,
+          "runway": "10L"
+        }
+      ],
+      "wind": {
+        "direction": "70-130"
+      },
+      "default_maps": ["STARS-BIL_MVA__Minimum Vectoring Altitudes", "STARS-BIL_E-FLOW__East Flow Map"]
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "ZAB": {
+    "Latitude": 34.5,
+    "Longitude": -108.0169,
+    "Name": "Albuquerque Center",
+    "Radius": 600
+  },
+  "ZAN": {
+    "Latitude": 70.0,
+    "Longitude": -157.6066,
+    "Name": "Anchorage Center",
+    "Radius": 1530
+  },
+  "ZAU": {
+    "Latitude": 42.0,
+    "Longitude": -89.0283,
+    "Name": "Chicago Center",
+    "Radius": 506
+  },
+  "ZBW": {
+    "Latitude": 43.5,
+    "Longitude": -72.0203,
+    "Name": "Boston Center",
+    "Radius": 536
+  },
+  "ZDC": {
+    "Latitude": 36.5,
+    "Longitude": -78.0113,
+    "Name": "Washington Center",
+    "Radius": 484
+  },
+  "ZDV": {
+    "Latitude": 40.0,
+    "Longitude": -105.032,
+    "Name": "Denver Center",
+    "Radius": 623
+  },
+  "ZFW": {
+    "Latitude": 33.0,
+    "Longitude": -97.5211,
+    "Name": "Fort Worth Center",
+    "Radius": 581
+  },
+  "ZHN": {
+    "Latitude": 21.5,
+    "Longitude": -158.0034,
+    "Name": "Honolulu Center",
+    "Radius": 484
+  },
+  "ZHU": {
+    "Latitude": 28.0,
+    "Longitude": -89.5392,
+    "Name": "Houston Center",
+    "Radius": 944
+  },
+  "ZID": {
+    "Latitude": 38.5,
+    "Longitude": -85.0207,
+    "Name": "Indianapolis Center",
+    "Radius": 485
+  },
+  "ZJX": {
+    "Latitude": 31.0,
+    "Longitude": -82.0121,
+    "Name": "Jacksonville Center",
+    "Radius": 571
+  },
+  "ZKC": {
+    "Latitude": 37.5,
+    "Longitude": -96.032,
+    "Name": "Kansas City Center",
+    "Radius": 623
+  },
+  "ZLA": {
+    "Latitude": 34.0,
+    "Longitude": -118.0194,
+    "Name": "Los Angeles Center",
+    "Radius": 605
+  },
+  "ZLC": {
+    "Latitude": 43.0,
+    "Longitude": -109.0481,
+    "Name": "Salt Lake Center",
+    "Radius": 590
+  },
+  "ZMA": {
+    "Latitude": 22.5,
+    "Longitude": -74.0119,
+    "Name": "Miami Center",
+    "Radius": 906
+  },
+  "ZME": {
+    "Latitude": 34.0,
+    "Longitude": -90.5226,
+    "Name": "Memphis Center",
+    "Radius": 577
+  },
+  "ZMP": {
+    "Latitude": 44.0,
+    "Longitude": -92.5979,
+    "Name": "Minneapolis Center",
+    "Radius": 787
+  },
+  "ZNY": {
+    "Latitude": 37.0,
+    "Longitude": -70.0276,
+    "Name": "New York Center",
+    "Radius": 640
+  },
+  "ZOA": {
+    "Latitude": 37.5,
+    "Longitude": -121.5229,
+    "Name": "Oakland Center",
+    "Radius": 562
+  },
+  "ZOB": {
+    "Latitude": 41.5,
+    "Longitude": -82.0203,
+    "Name": "Cleveland Center",
+    "Radius": 470
+  },
+  "ZSE": {
+    "Latitude": 44.0,
+    "Longitude": -121.0529,
+    "Name": "Seattle Center",
+    "Radius": 632
+  },
+  "ZTL": {
+    "Latitude": 34.0,
+    "Longitude": -84.0192,
+    "Name": "Atlanta Center",
+    "Radius": 554
+  },
+  "ZAE": {
+    "Name": "Academy Center",
+    "Latitude": 33.0,
+    "Longitude": -97.5211,
+    "Name": "Fort Worth Center",
+    "Radius": 581
+  }
+}

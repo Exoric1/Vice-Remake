@@ -58,7 +58,7 @@ jobs:
           set -o pipefail
           jq -r '.[].hash' manifest.json | sort -u > /tmp/vice-resource-hashes.txt
           echo "Checking $(wc -l < /tmp/vice-resource-hashes.txt) resource hashes"
-          xargs -P 16 -I{} sh -c 'code=$(curl --retry 2 --retry-all-errors -sS -o /dev/null -w "%{http_code}" -I "https://vice-resources.pharr.org/{}"); if [ "$code" != "200" ]; then echo "Missing resource {} ($code)" >&2; exit 1; fi' < /tmp/vice-resource-hashes.txt
+          xargs -P 16 -n 1 sh -c 'code=$(curl --retry 2 --retry-all-errors -sS -o /dev/null -w "%{http_code}" -I "https://vice-resources.pharr.org/$1"); if [ "$code" != "200" ]; then echo "Missing resource $1 ($code)" >&2; exit 1; fi' _ < /tmp/vice-resource-hashes.txt
 
       - name: Build universal macOS binaries
         run: |

@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Release tag to build (for example v2026.12.16)'
+        description: 'Release tag to build (for example v2026.12.16.1)'
         required: true
-        default: 'v2026.12.16'
+        default: 'v2026.12.16.1'
 
 permissions:
   contents: write
@@ -52,6 +52,13 @@ jobs:
           go run ./cmd/bundleresources -no-upload
           mkdir -p util
           cp manifest.json util/manifest.json
+
+      - name: Verify resources are published
+        run: |
+          set -o pipefail
+          jq -r '.[].hash' manifest.json | sort -u > /tmp/vice-resource-hashes.txt
+          echo "Checking $(wc -l < /tmp/vice-resource-hashes.txt) resource hashes"
+          xargs -P 16 -I{} sh -c 'code=$(curl --retry 2 --retry-all-errors -sS -o /dev/null -w "%{http_code}" -I "https://vice-resources.pharr.org/{}"); if [ "$code" != "200" ]; then echo "Missing resource {} ($code)" >&2; exit 1; fi' < /tmp/vice-resource-hashes.txt
 
       - name: Build universal macOS binaries
         run: |

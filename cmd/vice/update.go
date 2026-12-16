@@ -26,7 +26,7 @@ import (
 
 // RemakeVersion is stamped by the release workflow to the tag being built.
 // It identifies the installed app version for the updater.
-var RemakeVersion = "v2026.12.16"
+var RemakeVersion = "v2026.12.16.1"
 
 // remakeAPIBaseURL is a variable so tests can point the updater at a fake
 // GitHub API server.

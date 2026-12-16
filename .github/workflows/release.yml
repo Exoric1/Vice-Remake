@@ -53,11 +53,11 @@ jobs:
           mkdir -p util
           cp manifest.json util/manifest.json
 
-      - name: Run updater tests
-        run: go test ./cmd/vice -run 'TestRemake|TestSelectRemake|TestFetchRemake|TestExtractMacUpdate|TestWriteMacUpdate' -count=1
-
       - name: Build universal macOS binaries
         run: ./build.sh --release --universal
+
+      - name: Run updater tests
+        run: go test ./cmd/vice -run 'TestRemake|TestSelectRemake|TestFetchRemake|TestExtractMacUpdate|TestWriteMacUpdate' -count=1
 
       - name: Create and ad-hoc sign apps
         run: ./osx/make-apps.sh
